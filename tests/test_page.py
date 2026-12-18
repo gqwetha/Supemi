@@ -66,14 +66,6 @@ def test_henna_fallback_says_once_a_week(lib30):
     assert "at most once a week" in outcome.text and "1 times" not in outcome.text
 
 
-def test_goal_counts(lib30):
-    """Only goals a card claims, with their counts; length retention has no claim."""
-    counts = dict(page.goal_counts(lib30))
-    assert "length_retention" not in counts
-    assert counts == {"moisture": 2, "scalp_care": 3, "softness_shine": 1, "cleansing": 1, "strength": 1}
-    assert list(counts) == [g for g in page.GOAL_LABELS if g in counts]
-
-
 def test_swap_keeps_shorter_time(lib30, profile):
     """Swap after Shorter routine keeps the shorter time, and Shorter after Swap
     keeps the card out."""
@@ -124,6 +116,60 @@ def test_step_counts(lib30):
     assert counts == {"pre_wash": 8, "cleanse": 2, "condition": 9, "hydrate": 1, "moisturize": 1,
                       "seal": 11, "scalp_care": 7}
     assert "condition" in lib30.entries["aloe"].rules.routine_steps
+
+
+def test_step_counts_follow_the_type(lib30):
+    """With a type chosen, only the steps its cards serve are offered, so Type and
+    Routine step together never leave an empty list."""
+    for kind in page.TYPE_LABELS:
+        for step, n in page.step_counts(lib30, [kind]):
+            assert n == sum(e.ingredient_type == kind and step in e.rules.routine_steps
+                            for e in lib30.entries.values()) > 0
+    assert dict(page.step_counts(lib30, ["butter"])) == {"seal": 1}
+
+
+def test_word_forms():
+    """Common endings come off, but never below 4 letters, except a plural "s"."""
+    assert "seal" in page.word_forms("sealing") and "itch" in page.word_forms("itchy")
+    assert "oil" in page.word_forms("oils") and page.word_forms("grey") == {"grey"}
+    assert page.word_forms("dry") == {"dry"}
+
+
+def test_search_cards(lib30):
+    """The search finds words from each part of a card, in any letter case, and
+    needs every searched word on the card."""
+    entries = sorted(lib30.entries.values(), key=page.card_name)
+    names = lambda q: [page.card_name(e) for e in page.search_cards(entries, q, lib30)]
+    assert names("") == [page.card_name(e) for e in entries]
+    assert names("Dandruff") == ["Aloe vera", "Avocado oil", "Fenugreek", "Neem leaf"]     # traditions, claims
+    assert len(names("Palestine")) == 6                                                  # tradition names
+    assert names("sealing") == names("seal") and len(names("seal")) == 11 + 1            # step label, aloe recipe
+    assert names("peanut") == ["Fenugreek"]                                              # cautions
+    assert names("swallow") == ["Amla", "Neem leaf"]          # "swallowed" in a finding, neem's caution
+    assert names("rosemary scalp") == ["Rosemary essential oil"]
+    assert names("zzz") == []
+
+
+def test_hair_type_words():
+    """Words that describe every user's hair come out of the search; other words keep their order."""
+    assert page.hair_type_words("curls") == ("", True)
+    assert page.hair_type_words("Type 4 coily hair, split ends") == ("hair, split ends", True)
+    assert page.hair_type_words("4C dandruff") == ("dandruff", True)
+    assert page.hair_type_words("dandruff") == ("dandruff", False)
+    assert page.hair_type_words("coconut oil") == ("coconut oil", False)
+
+
+def test_plain_markdown():
+    """Markdown signs in a search are shown as typed, and plain words are unchanged."""
+    assert page.plain_markdown("split ends") == "split ends"
+    assert page.plain_markdown("**bold** [x](y)") == r"\*\*bold\*\* \[x\]\(y\)"
+
+
+def test_search_skips_source_passages(lib30):
+    """A word only in a source passage, not on the card the tab shows, finds nothing."""
+    aloe = lib30.entries["aloe"]
+    assert "komarika" not in page.card_words(aloe, lib30)
+    assert page.search_cards([aloe], "Komarika", lib30) == []
 
 
 def test_full_minutes_lets_the_routine_grow(lib30, profile):

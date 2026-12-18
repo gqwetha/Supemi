@@ -365,30 +365,35 @@ def ask_tab() -> None:
 
 def library_tab() -> None:
     entries = sorted(LIB.entries.values(), key=page.card_name)
-    top_left, top_right = st.columns(2)
-    low_left, low_right = st.columns(2)
-    kinds = top_left.multiselect("Type", list(page.TYPE_LABELS), format_func=page.TYPE_LABELS.get)
-    steps = dict(page.step_counts(LIB))
-    step = top_right.selectbox("Routine step", [None, *steps],
-                               format_func=lambda s: f"{page.STEP_LABELS[s]} ({steps[s]})" if s else "Any step")
-    counts = dict(page.goal_counts(LIB))
-    goal = low_left.selectbox("Goal named in a sourced claim", [None, *counts],
-                              format_func=lambda g: f"{page.GOAL_LABELS[g]} ({counts[g]})" if g else "Any goal")
-    peoples = sorted({t.people_or_region for e in entries for t in e.traditions})
-    people = low_right.selectbox("Tradition", [None, *peoples], format_func=lambda p: p or "Any tradition")
+    query = st.text_input("Search the cards",
+                          placeholder='A word on any card, such as "dandruff", "Palestine" or "seal"')
+    left, right = st.columns(2)
+    kinds = left.multiselect("Type", list(page.TYPE_LABELS), format_func=page.TYPE_LABELS.get)
+    steps = dict(page.step_counts(LIB, kinds))      # only the steps the chosen types serve
+    step = right.selectbox("Routine step", [None, *steps],
+                           format_func=lambda s: f"{page.STEP_LABELS[s]} ({steps[s]})" if s else "Any step")
     shown = [e for e in entries
              if (not kinds or e.ingredient_type in kinds)
-             and (step is None or step in e.rules.routine_steps)
-             and (goal is None or any(c.goal == goal for c in e.claims))
-             and (people is None or any(t.people_or_region == people for t in e.traditions))]
-    if not shown:
-        st.markdown("**No card meets all your filters.** Clear 1 to see more.")
+             and (step is None or step in e.rules.routine_steps)]
+    words, hair_type = page.hair_type_words(query)
+    found = page.search_cards(shown, words, LIB)
+    typed = page.plain_markdown(words)             # the search as typed, never read as Markdown
+    if hair_type:
+        st.caption("Every card is for curly and coily hair.")
+    if not found and page.search_cards(entries, words, LIB):
+        st.markdown(f"**No card of the type or step you chose mentions {typed}.** "
+                    "Clear a filter to see the cards that do.")
         return
-    st.caption(f"{len(shown)} of {len(entries)} cards. Every card comes from the library files, with no AI call.")
-    for e in shown:
-        with st.expander(f"{page.card_name(e)} ({e.botanical_name})"):
-            steps = ", ".join(page.STEP_LABELS[s] for s in e.rules.routine_steps)
-            st.markdown(f"**{page.TYPE_LABELS[e.ingredient_type][:-1]}.** Routine step: {steps}. "
+    if not found:
+        st.markdown(f"**No card mentions {typed}.** Each card describes 1 ingredient and what its sources "
+                    "found. The Routine Builder takes your hair and your goals and builds a routine from "
+                    "these cards.")
+        return
+    st.caption(f"{len(found)} of {len(entries)} cards. Every card comes from the library files, with no AI call.")
+    for e in found:
+        with st.expander(f"{page.card_name(e)} ({e.botanical_name})", key=f"card_{e.id}"):   # stays open when filters change
+            step_names = ", ".join(page.STEP_LABELS[s] for s in e.rules.routine_steps)
+            st.markdown(f"**{page.TYPE_LABELS[e.ingredient_type][:-1]}.** Routine step: {step_names}. "
                         f"At most {page.how_often(e.rules.max_per_week)}.")
             for t in e.traditions:
                 st.markdown(f"- **Tradition, {t.people_or_region}:** {t.practice}")

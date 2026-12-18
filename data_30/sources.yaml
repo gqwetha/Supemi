@@ -27,10 +27,10 @@
   url: https://tisserandinstitute.org/safety/safety-guidelines/
 - source_id: infused-oil_olive-herbs-6-months_2023
   citation: "Flavored virgin olive oil with rosemary and basil, 6-month storage study. Antioxidants 2023."
-  url: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9952243/
+  url: https://pmc.ncbi.nlm.nih.gov/articles/PMC9952243/
 - source_id: infused-oil_flaxseed-herbs-6-months_2021
   citation: "Flaxseed oil infused with spices and herbs, 6-month storage study. 2021."
-  url: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8156761/
+  url: https://pmc.ncbi.nlm.nih.gov/articles/PMC8156761/
 - source_id: reetha_sang-tropical-herbs_2023
   citation: "Sang et al. 2023. Tropical plants for hair care. Heliyon."
   url: https://pmc.ncbi.nlm.nih.gov/articles/PMC10685248/
@@ -108,7 +108,7 @@
   url: https://www.ema.europa.eu/en/documents/herbal-monograph/european-union-herbal-monograph-mentha-x-piperita-l-aetheroleum-revision-1_en.pdf
 - source_id: peppermint_cir_2023
   citation: "Cosmetic Ingredient Review. 2023. Safety assessment of Mentha piperita (peppermint)-derived ingredients. International Journal of Toxicology 42(Suppl 3):117-143."
-  url: https://cir-reports.cir-safety.org/
+  url: https://doi.org/10.1177/10915818231205837
 - source_id: shared_aad-healthy-hair-tips
   citation: "American Academy of Dermatology. Tips for healthy hair."
   url: https://www.aad.org/public/everyday-care/hair-scalp-care/hair/healthy-hair-tips

@@ -15,7 +15,7 @@ rules:
   max_per_week: 7
   max_days_in_a_row: 14
   minutes: 5
-  note: The EMA allows skin use up to 3 times a day, and not continuously for more than 2 weeks. The routine uses it at most once a day.
+  note: The European Medicines Agency allows skin use up to 3 times a day, and not continuously for more than 2 weeks. The routine uses it at most once a day.
   source_ids: [peppermint_ema-monograph_2020]
 dilution:
   leave_on_pct: 5

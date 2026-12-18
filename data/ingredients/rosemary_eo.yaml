@@ -19,7 +19,7 @@ rules:
   routine_steps: [scalp_care]
   max_per_week: 7
   minutes: 5
-  note: The EMA allows skin use 2 to 3 times a day; the routine uses it at most once a day.
+  note: The European Medicines Agency allows skin use 2 to 3 times a day; the routine uses it at most once a day.
   source_ids: [rosemary_ema-monograph_2024]
 dilution:
   leave_on_pct: 6
@@ -28,7 +28,7 @@ cautions:
   avoid_if: [pregnancy, breastfeeding, broken_or_irritated_skin]
   patch_test: true
   notes:
-    - text: The EMA limit of 6 to 10% covers muscle and joint pain in adults, not the scalp. The library uses the low end, 6%.
+    - text: The European Medicines Agency's limit of 6 to 10% covers muscle and joint pain in adults, not the scalp. The library uses the low end, 6%.
       source_id: rosemary_ema-monograph_2024
     - text: Do not apply to broken or irritated skin.
       source_id: rosemary_ema-monograph_2024

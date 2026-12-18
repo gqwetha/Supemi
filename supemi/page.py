@@ -7,8 +7,11 @@
 #   - KITCHEN_NOTES, HABITS, SAMPLES, STARTERS : fixed text for the page
 #   - card_name(entry), how_often(times), minutes_text(minutes),
 #     plain_counts(text)       : "1 times a week" in library text as "once a week"
-#   - goal_counts(lib)         : each goal at least 1 card claims, with its card count
-#   - step_counts(lib)         : each routine step with the number of cards that serve it
+#   - step_counts(lib, kinds)  : each routine step with the number of cards that serve it
+#   - card_words(entry, lib), word_forms(word),
+#     search_cards(entries, query, lib) : the Library tab's search box
+#   - hair_type_words(query)   : the search without words such as "curls" or "type 4"
+#   - plain_markdown(text)     : typed text shown as it is, with no Markdown effect
 #   - ingredient_groups(lib), kitchen_tools(lib) : the lists before intake
 #   - recipe_lines(recipe), cup_count(amount, measure), recipe_tools(recipe),
 #     caution_lines(entry, lib), habit_links(lib, ids),
@@ -60,8 +63,6 @@ TYPE_LABELS = {"herb": "Herbs", "carrier_oil": "Carrier oils", "essential_oil": 
                "butter": "Butters", "cleanser_clay": "Natural cleansers", "grain_rinse": "Grain rinses"}
 STEP_LABELS = {"pre_wash": "Pre-wash", "cleanse": "Cleanse", "condition": "Condition", "hydrate": "Hydrate",
                "moisturize": "Moisturize", "seal": "Seal", "scalp_care": "Scalp care"}
-GOAL_LABELS = {"moisture": "Moisture", "length_retention": "Length retention", "scalp_care": "Scalp care",
-               "softness_shine": "Softness and shine", "cleansing": "Cleansing", "strength": "Strength"}
 EVIDENCE_LABELS = {
     "studied_in_people": ("Studied in people",
                           "A study tested it on people, and the card names who took part."),
@@ -186,18 +187,73 @@ def plain_counts(text: str) -> str:
     return COUNT_WORDS.sub(lambda m: how_often(float(m.group(1))), text)
 
 
-def goal_counts(lib: Library) -> list[tuple[str, int]]:
-    """Each goal that at least 1 card names in a claim, with the number of such cards,
-    in the order of GOAL_LABELS. A goal no card claims is left out."""
-    counts = [(g, sum(any(c.goal == g for c in e.claims) for e in lib.entries.values()))
-              for g in GOAL_LABELS]
-    return [(g, n) for g, n in counts if n]
-
-
-def step_counts(lib: Library) -> list[tuple[str, int]]:
-    """Each routine step with the number of cards that list it, in the order of STEP_LABELS."""
-    counts = [(s, sum(s in e.rules.routine_steps for e in lib.entries.values())) for s in STEP_LABELS]
+def step_counts(lib: Library, kinds: list[str] | None = None) -> list[tuple[str, int]]:
+    """Each routine step with the number of cards that list it, in the order of STEP_LABELS.
+    With kinds, only cards of those types count, so a step no such card lists is left out."""
+    entries = [e for e in lib.entries.values() if not kinds or e.ingredient_type in kinds]
+    counts = [(s, sum(s in e.rules.routine_steps for e in entries)) for s in STEP_LABELS]
     return [(s, n) for s, n in counts if n]
+
+
+SEARCH_WORD = re.compile(r"[a-z0-9]+")
+ENDINGS = [("ies", "y"), ("ing", ""), ("ed", ""), ("es", ""), ("s", ""), ("y", "")]
+
+
+def card_words(entry: Entry, lib: Library) -> set[str]:
+    """Every word the Library tab shows on a card: its names, type, routine steps,
+    traditions, findings, preparation and cautions. Source passages are left out,
+    because the tab does not show them."""
+    parts = [card_name(entry), *entry.common_names, entry.botanical_name, TYPE_LABELS[entry.ingredient_type],
+             *(STEP_LABELS[s] for s in entry.rules.routine_steps)]
+    for t in entry.traditions:
+        parts += [t.people_or_region, t.practice]
+    for c in entry.claims:
+        parts += [c.finding, c.population or ""]
+    parts += [*entry.preparation, *(text for text, _ in caution_lines(entry, lib))]
+    return set(SEARCH_WORD.findall(" ".join(parts).lower()))
+
+
+def word_forms(word: str) -> set[str]:
+    """The word, and the word with a common ending taken off, such as "seal" for
+    "sealing" and "itch" for "itchy". A form shorter than 4 letters is dropped, except
+    for a plural "s", so "grey" never becomes "gre" while "oils" becomes "oil"."""
+    forms = {word}
+    for end, new in ENDINGS:
+        stem = word[:-len(end)] + new
+        if word.endswith(end) and len(stem) >= (3 if end == "s" else 4):
+            forms.add(stem)
+    return forms
+
+
+HAIR_TYPE = re.compile(r"\b(type\s*[34][a-c]?|[34][a-c]|curl\w*|coil\w*|kink\w*|textured)\b", re.I)
+
+
+def hair_type_words(query: str) -> tuple[str, bool]:
+    """The search with words that describe every user's hair, such as "curls",
+    "coily" or "type 4", taken out, and whether any were there. Every card is
+    for curly and coily hair, so those words would otherwise find nothing."""
+    rest = " ".join(HAIR_TYPE.sub(" ", query).split())
+    return rest, rest != " ".join(query.split())
+
+
+MARKDOWN_SIGNS = re.compile(r"([\\`*_{}\[\]()#+\-.!<>|~$])")
+
+
+def plain_markdown(text: str) -> str:
+    """Typed text with a backslash before every Markdown sign, so the page shows it as typed."""
+    return MARKDOWN_SIGNS.sub(r"\\\1", text)
+
+
+def search_cards(entries: list[Entry], query: str, lib: Library) -> list[Entry]:
+    """The cards on which every searched word begins a word on the card, in any of
+    its word_forms(). An empty search keeps every card."""
+    wanted = [word_forms(w) for w in SEARCH_WORD.findall(query.lower())]
+    found = []
+    for e in entries:
+        words = card_words(e, lib)
+        if all(any(w.startswith(f) for f in forms for w in words) for forms in wanted):
+            found.append(e)
+    return found
 
 
 def minutes_text(minutes: float) -> str:

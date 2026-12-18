@@ -15,7 +15,7 @@ rules:
 cautions:
   patch_test: true
   notes:
-    - text: Flaxseed gel on hair is a community practice. No study of it on hair or skin was found; the EMA monograph covers flaxseed taken by mouth.
+    - text: Flaxseed gel on hair is a community practice. No study of it on hair or skin was found; the European Medicines Agency's report covers flaxseed taken by mouth.
       source_id: flaxseed_ema_monograph
 sources:
   - source_id: flaxseed_ema_monograph

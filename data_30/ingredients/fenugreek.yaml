@@ -4,7 +4,7 @@ botanical_name: Trigonella foenum-graecum
 ingredient_type: herb
 traditions:
   - people_or_region: Sri Lanka, traditional and Ayurveda practitioners
-    practice: Fenugreek seeds steeped in water and used against dandruff.
+    practice: Fenugreek seeds steeped in water and used for dandruff.
     source_id: shared_gamage-sri-lanka-survey_2021
 claims:
   - goal: scalp_care
@@ -26,9 +26,9 @@ cautions:
   notes:
     - text: Fenugreek is a legume. Anyone allergic to peanut, soy or other legumes should avoid it.
       source_id: fenugreek_ema_monograph
-    - text: The EMA lists allergic reactions, including facial swelling and wheezing, after use on the skin.
+    - text: The European Medicines Agency lists allergic reactions, including facial swelling and wheezing, after use on the skin.
       source_id: fenugreek_ema_monograph
-    - text: The EMA advises against use during pregnancy or breastfeeding, because data are limited and animal studies found effects on fertility.
+    - text: The European Medicines Agency advises against use during pregnancy or breastfeeding, because data are limited and animal studies found effects on fertility.
       source_id: fenugreek_ema_monograph
 scent: A maple-like smell that can linger in the hair.
 sources:
