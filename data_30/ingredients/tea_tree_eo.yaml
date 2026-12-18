@@ -12,7 +12,7 @@ rules:
   - scalp_care
   max_per_week: 7
   minutes: 5
-  note: 'EMA: up to 3 times a day for skin use; the card keeps it to once a day.'
+  note: The European Medicines Agency allows skin use up to 3 times a day; the card keeps it to once a day.
   source_ids:
   - teatree_ema-monograph_2015
 dilution:

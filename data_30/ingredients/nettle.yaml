@@ -22,7 +22,7 @@ rules:
 cautions:
   patch_test: true
   notes:
-  - text: Dried leaf only. The EMA covers drinking the tea; no skin safety data found.
+  - text: Dried leaf only. The European Medicines Agency's report covers drinking the tea; no skin safety data found.
     route: oral
     source_id: nettle_ema-leaf-monograph_2010
 sources:
