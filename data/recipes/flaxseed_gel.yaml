@@ -1,0 +1,21 @@
+id: flaxseed_gel
+name: Flaxseed gel
+routine_steps: [pre_wash, moisturize]
+ingredients:
+  - {entry_id: flaxseed, label: whole flaxseed, amount: 1, unit: tbsp}
+  - {entry_id: water, label: water, amount: 10, unit: tbsp}
+measure: {amount: 1, unit: tbsp}
+equipment: [measuring_spoons, strainer_or_cloth, glass_jars_with_lids]
+method:
+  - Start the night before. Measure 1 tbsp of seeds and 10 tbsp of water into a jar.
+  - Close the jar and let the seeds soak for about 16 hours, shaking it now and then.
+  - Strain the gel through a cloth and squeeze out as much as possible.
+  - Before washing, work some gel through the hair and loosen tangles with the fingers or a wide-tooth comb.
+  - After washing, smooth some gel over damp hair to style it.
+prep_minutes: 10
+use_minutes: 10
+shelf_life_days: 3
+storage: Keeps up to 3 days in the fridge in a closed jar. Throw it out if it smells sour or looks cloudy.
+max_per_week: 1
+amount_basis: community_practice
+source_ids: [flaxseed_mucilage_2025, shared_aad-healthy-hair-tips]

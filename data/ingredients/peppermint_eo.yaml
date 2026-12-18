@@ -1,0 +1,70 @@
+id: peppermint_eo
+common_names: [Peppermint essential oil]
+botanical_name: Mentha x piperita
+ingredient_type: essential_oil
+claims:
+  - finding: In mice, 3% peppermint oil in jojoba oil, applied to shaved skin once a day, 6 days a week for 4 weeks, grew more hair than saline, jojoba oil alone or 3% minoxidil. The study was in mice only.
+    evidence: lab_or_animal_only
+    card_only: true
+    source_id: peppermint_oh-mice_2014
+preparation:
+  - Always dilute it in a carrier oil such as jojoba. Never use it undiluted, in water or in a spray bottle.
+  - Massage a little of the blend into the scalp.
+rules:
+  routine_steps: [scalp_care]
+  max_per_week: 7
+  max_days_in_a_row: 14
+  minutes: 5
+  note: The EMA allows skin use up to 3 times a day, and not continuously for more than 2 weeks. The routine uses it at most once a day.
+  source_ids: [peppermint_ema-monograph_2020]
+dilution:
+  leave_on_pct: 5
+  source_id: peppermint_cir_2023
+cautions:
+  avoid_if: [pregnancy, breastfeeding, broken_or_irritated_skin]
+  patch_test: true
+  notes:
+    - text: Do not use it for more than 2 weeks in a row.
+      source_id: peppermint_ema-monograph_2020
+    - text: Do not apply to broken or irritated skin.
+      source_id: peppermint_ema-monograph_2020
+    - text: Not recommended during pregnancy or breastfeeding.
+      source_id: peppermint_ema-monograph_2020
+    - text: Essential oils do not mix with water. Undiluted droplets can irritate the skin.
+      source_id: shared_tisserand-safety-guidelines
+scent: A strong menthol smell that tingles on the scalp.
+sources:
+  - source_id: peppermint_ema-monograph_2020
+    used_for: [safety, frequency]
+    passages:
+      - |-
+        Children under 2 years of age, because menthol can induce reflex apnoea and laryngospasm.
+      - |-
+        In the absence of sufficient data, the use during pregnancy and lactation is not recommended.
+      - |-
+        Peppermint oil should not be applied on broken or irritated skin.
+      - |-
+        not ... continuously for more than 2 weeks
+  - source_id: peppermint_cir_2023
+    used_for: [safety]
+    passages:
+      - |-
+        These data indicate that the highest maximum use concentration of M piperita (Peppermint) Oil in cosmetics increased from 3% in 1997 to 5% (in face and neck leave-on products) in 2017.
+      - |-
+        The Panel concluded that M piperita (Peppermint) Oil, Extract, Leaf, and leaf-derived ingredients are safe in cosmetics in the present practices of use and concentration when formulated to be non-sensitizing
+  - source_id: shared_tisserand-safety-guidelines
+    used_for: [safety]
+    passages:
+      - |-
+        Essential oils do not mix with water, they float in tiny droplets on the surface
+      - |-
+        Whenever essential oils are 'mixed' with water without a dispersing agent, there is a risk of irritation, since undiluted droplets of essential oil attach to the skin
+  - source_id: peppermint_oh-mice_2014
+    used_for: [research]
+    passages:
+      - |-
+        All animals were randomized into 4 groups based on different topical applications: saline (SA), jojoba oil (JO), 3% minoxidil (MXD), and 3% peppermint oil (PEO, diluted in jojoba oil).
+      - |-
+        Each compound (100 μl) was topically applied to the shaved dorsal area once a day, 6 days a week, for 4 weeks.
+      - |-
+        At week 4, PEO showed hair growth about 92%, whereas MXD about 55% (Fig. 1).

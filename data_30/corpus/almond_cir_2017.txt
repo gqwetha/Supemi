@@ -1,0 +1,38 @@
+Source: Cosmetic Ingredient Review. 2017. Safety assessment of plant-derived fatty acid oils. International Journal of Toxicology 36(Suppl 3):51-129.
+Link: https://journals.sagepub.com/doi/10.1177/1091581817740569
+
+1. Int J Toxicol. 2017 Nov/Dec;36(3_suppl):51S-129S. doi:
+10.1177/1091581817740569.
+
+Safety Assessment of Plant-Derived Fatty Acid Oils.
+
+Burnett CL(1), Fiume MM(2), Bergfeld WF(3), Belsito DV(3), Hill RA(3), Klaassen 
+CD(3), Liebler D(3), Marks JG Jr(3), Shank RC(3), Slaga TJ(3), Snyder PW(3), 
+Alan Andersen F(4).
+
+Author information:
+(1)1 Cosmetic Ingredient Review Scientific Analyst/Writer, Cosmetic Ingredient 
+Review, Washington, DC, USA.
+(2)2 Cosmetic Ingredient Review Senior Director, Cosmetic Ingredient Review, 
+Washington, DC, USA.
+(3)3 Cosmetic Ingredient Review Expert Panel Member, Cosmetic Ingredient Review, 
+Washington, DC, USA.
+(4)4 Cosmetic Ingredient Review Former Director, Cosmetic Ingredient Review, 
+Washington, DC, USA.
+
+The Cosmetic Ingredient Review Expert Panel (Panel) assessed the safety of 244 
+plant-derived fatty acid oils as used in cosmetics. Oils are used in a wide 
+variety of cosmetic products for their skin conditioning, occlusive, emollient, 
+and moisturizing properties. Since many of these oils are edible, and their 
+systemic toxicity potential is low, the review focused on potential dermal 
+effects. The Panel concluded that the 244 plant-derived fatty acid oils are safe 
+as used in cosmetics.
+
+DOI: 10.1177/1091581817740569
+PMID: 29243540 [Indexed for MEDLINE]
+
+## Passages quoted on the Supemi cards
+
+Human test table row: 46% sweet almond oil in a cuticle softener, 106 subjects, modified Draize assay applied neat and occluded, result "Not a dermal irritant or sensitizer".
+
+The Panel concluded that the 244 plant-derived fatty acid oils included in this review are safe in the present practices of use and concentration described in this safety assessment.

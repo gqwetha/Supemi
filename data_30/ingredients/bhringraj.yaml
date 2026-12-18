@@ -1,0 +1,65 @@
+id: bhringraj
+common_names:
+- bhringraj
+- false daisy
+botanical_name: Eclipta prostrata
+ingredient_type: herb
+traditions:
+- people_or_region: Sri Lanka (traditional and Ayurveda practitioners)
+  practice: Leaves used for healthy hair, as an oil or juice
+  source_id: shared_gamage-sri-lanka-survey_2021
+- people_or_region: Nepal and India (ethnomedicinal review)
+  practice: Juice of the plant taken by mouth or applied to the scalp for the hair
+  source_id: bhringraj_timalsina-review_2021
+claims:
+- finding: Given by mouth to mice, 4 per group, for 14 days, and compared with topical minoxidil; the study looked at the hair cycle in mice, not in people.
+  evidence: lab_or_animal_only
+  route: oral
+  card_only: true
+  source_id: bhringraj_eclipta-anagen-mice_2019
+preparation:
+- Infuse dried bhringraj leaf in sesame oil, using the infused-oil method.
+- Infuse only dried herbs, so no water reaches the oil; keep the oil cool and dark and use within 6 months.
+rules:
+  routine_steps:
+  - pre_wash
+  - scalp_care
+  max_per_week: 0.5
+  minutes: 20
+  note: Hot oil treatment, twice a month (AAD).
+  source_ids:
+  - shared_aad-black-hair-tips
+cautions:
+  patch_test: true
+  notes:
+  - text: No skin safety study found; the safety data are from rats given the extract by mouth.
+    route: oral
+    source_id: bhringraj_yadav-toxicity_2017
+sources:
+- source_id: shared_gamage-sri-lanka-survey_2021
+  used_for:
+  - tradition
+  passages:
+  - 'Table 2 row: Eclipta prostrata, False daisy, Keekirindiya, Leaves, S, H, HH, SD, AG, OI, JU'
+- source_id: bhringraj_timalsina-review_2021
+  used_for:
+  - tradition
+  passages:
+  - The juice of E. prostrata is taken orally or applied locally to promote hair growth
+- source_id: bhringraj_eclipta-anagen-mice_2019
+  used_for:
+  - research
+  passages:
+  - 'C57BL/6N mice were divided into four groups ( n = 4) as follows: control (topical treatment of normal saline), topical 3% minoxidil to the dorsal skin of mice for 14 days, and low (1 mg/day) and high (10 mg/day) doses of EP orally administered once a day for 14 days.'
+- source_id: bhringraj_yadav-toxicity_2017
+  used_for:
+  - safety
+  passages:
+  - rats were randomly divided into five groups, with 5 animals per group.
+  - Four other groups were orally treated by gavage with different doses of AEEA (500, 1000, 1500, and 2000 mg/kg) suspended in water with 1% gum acacia.
+  - Analysis of these parameters shows that AEEA does not produce any adverse effect on liver and kidney function.
+- source_id: shared_aad-black-hair-tips
+  used_for:
+  - frequency
+  passages:
+  - Use a hot oil treatment twice a month. This adds additional moisture and elasticity to your hair.

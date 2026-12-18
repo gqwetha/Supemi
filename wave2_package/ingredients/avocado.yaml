@@ -1,0 +1,53 @@
+id: avocado
+common_names:
+- avocado oil
+botanical_name: 'Persea americana (CIR name: Persea gratissima)'
+ingredient_type: carrier_oil
+traditions:
+- people_or_region: Cameroon, Venda (South Africa) and Tanzania
+  practice: Oil macerated from the fruit applied to the scalp for hair care, dandruff and moisture
+  source_id: shared_ajao-sadgrove_2024
+- people_or_region: West Bank, Palestine
+  practice: Oil rubbed into the hair, alone or mixed with olive, coconut or aloe
+  source_id: shared_zaid-west-bank-survey_2017
+preparation:
+- Warm a little oil between the palms and massage into the scalp and hair before washing, or smooth a few drops over damp hair to seal.
+rules:
+  routine_steps:
+  - pre_wash
+  - seal
+  max_per_week: 7
+  minutes: 20
+  note: Hot oil treatment twice a month (AAD); as a sealant, as needed between washes (Mayo 2021).
+  source_ids:
+  - shared_aad-black-hair-tips
+  - shared_mayo-callender-traction_2021
+cautions:
+  patch_test: true
+sources:
+- source_id: shared_ajao-sadgrove_2024
+  used_for:
+  - tradition
+  passages:
+  - 'General hair care, baldness, dandruff, and hair moisturizer: oil macerated from the fruit is applied to the scalp and used for hair care in Cameroon.'
+- source_id: shared_zaid-west-bank-survey_2017
+  used_for:
+  - tradition
+  - method
+  passages:
+  - Apply to hair by rubbing (can mix with other oils like, olive, coconut, aloe).
+- source_id: almond_cir_2017
+  used_for:
+  - safety
+  passages:
+  - Persea gratissima (avocado) oil was not an irritant or sensitizer when human participants were patch tested with cosmetic formulations containing up to 10.7% Persea gratissima (avocado) oil or in patch tests using 100% Persea gratissima (avocado) oil.
+- source_id: shared_aad-black-hair-tips
+  used_for:
+  - frequency
+  passages:
+  - Use a hot oil treatment twice a month. This adds additional moisture and elasticity to your hair.
+- source_id: shared_mayo-callender-traction_2021
+  used_for:
+  - frequency
+  passages:
+  - Process of applying a pomade or oil to the scalp after washing hair and throughout the week

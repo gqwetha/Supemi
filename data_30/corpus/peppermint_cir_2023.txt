@@ -1,0 +1,43 @@
+Source: Cosmetic Ingredient Review. 2023. Safety assessment of Mentha piperita (peppermint)-derived ingredients. International Journal of Toxicology 42(Suppl 3):117-143.
+Link: https://doi.org/10.1177/10915818231205837
+
+1. Int J Toxicol. 2023 Dec;42(3_suppl):117S-143S. doi: 10.1177/10915818231205837.
+ Epub 2023 Oct 6.
+
+Amended Safety Assessment of Mentha piperita (Peppermint)-Derived Ingredients as 
+Used in Cosmetics.
+
+Johnson W(1), Bergfeld WF(2), Belsito DV(2), Hill RA(3), Klaassen CD(2), Liebler 
+DC(3), Marks JG(3), Shank RC(3), Slaga TJ(2), Snyder PW(2), Fiume M(4), Heldreth 
+B(5).
+
+Author information:
+(1)Cosmetic Ingredient Review Former Senior Scientific Analyst/Writer.
+(2)Expert Panel for Cosmetic Ingredient Safety Member.
+(3)Expert Panel for Cosmetic Ingredient Safety Former Member.
+(4)Cosmetic Ingredient Review Senior Director.
+(5)Cosmetic Ingredient Review Executive Director.
+
+The Expert Panel for Cosmetic Ingredient Safety (Panel) reviewed the safety of M 
+piperita (peppermint)-derived ingredients. The Panel reviewed data relevant to 
+the safety of these ingredients. Because final product formulations may contain 
+multiple botanicals, each containing the same constituent(s) of concern, 
+formulators are advised to be aware of these constituents and avoid reaching 
+levels that may be hazardous to consumers. Industry should continue to use good 
+manufacturing practices to limit impurities that could be present in botanical 
+ingredients. The Panel concluded that M piperita (Peppermint) Oil, Extract, 
+Leaf, and leaf-derived ingredients are safe in cosmetics in the present 
+practices of use and concentration when formulated to be non-sensitizing, and 
+that the available data are insufficient for determining that M piperita 
+(Peppermint) Flower/Leaf/Stem Extract, M piperita (Peppermint) Flower/Leaf/Stem 
+Water, and M piperita (Peppermint) Meristem Cell Culture are safe under the 
+intended conditions of use in cosmetic formulations.
+
+DOI: 10.1177/10915818231205837
+PMID: 37800357 [Indexed for MEDLINE]
+
+## Passages quoted on the Supemi cards
+
+These data indicate that the highest maximum use concentration of M piperita (Peppermint) Oil in cosmetics increased from 3% in 1997 to 5% (in face and neck leave-on products) in 2017.
+
+The Panel concluded that M piperita (Peppermint) Oil, Extract, Leaf, and leaf-derived ingredients are safe in cosmetics in the present practices of use and concentration when formulated to be non-sensitizing

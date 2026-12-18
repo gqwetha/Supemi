@@ -1,0 +1,49 @@
+id: rice_water
+common_names: [Rice water]
+botanical_name: Oryza sativa
+ingredient_type: grain_rinse
+traditions:
+  - people_or_region: Japan, court women of the Heian period
+    practice: Rice washing water, called yusuru, used when combing the hair each day.
+    source_id: rice_inamasu_2010
+claims:
+  - goal: softness_shine
+    finding: In a lab test on hair samples, rice washing water reduced friction and added elasticity, but left a powdery film that dulled the shine. The authors worked at Kracie Home Products, a hair care company.
+    evidence: lab_or_animal_only
+    source_id: rice_inamasu_2010
+preparation:
+  - Wash rice for 3 minutes in 5 times its volume of water, and keep the water.
+  - Pour it over clean hair, then rinse it out well, since leftover starch leaves a powdery film.
+rules:
+  routine_steps: [hydrate]
+  max_per_week: 1
+  minutes: 10
+  note: On wash day, after washing.
+  source_ids: [shared_aad-black-hair-tips]
+cautions:
+  patch_test: true
+  notes:
+    - text: Allergy to raw rice is rare, with isolated cases reported.
+      source_id: rice_cir_2006
+sources:
+  - source_id: rice_inamasu_2010
+    used_for: [tradition, research, method]
+    passages:
+      - |-
+        「平安時代の宮廷女性は身の丈余るすべらかし（垂髪）といわれる美しいロングヘアであり，毎日の櫛通しには泔（ゆする：米のとぎ汁）を使用していたと記録にある。」 Translation: Records show that court women of the Heian period, whose floor-length hair was called suberakashi, used yusuru (rice washing water) when combing their hair each day.
+      - |-
+        「ゆするには毛髪表面の摩擦を低減する効果（Fig.─1），および，弾性の付与効果（Fig.─2）がみられた。しかしながら処理により毛束表面に粉ふきがみられツヤが低下し（Fig.─3）」 Translation: Yusuru reduced friction on the hair surface and added elasticity. However, a powdery residue formed on the hair and shine dropped.
+      - |-
+        「5 倍量の精製水で 3 分間洗米を行い，そのとぎ汁をゆする（米のとぎ汁）として評価に使用した。」 Translation: rice was washed for 3 minutes in 5 times its volume of purified water, and that water was tested.
+      - |-
+        「ゆする中に含まれる水不溶性のデンプンなどが毛髪表面上に析出し，ツヤを損ねている」 Translation: insoluble starch in the rice water settles on the hair and dulls it.
+  - source_id: rice_cir_2006
+    used_for: [safety]
+    passages:
+      - |-
+        Rice bran protein hydrolysates are not acutely toxic, are not skin or ocular irritants in animals, are not skin sensitizers in guinea pig maximization tests, and are not irritating or sensitizing in clinical tests. Isolated cases of allergy to raw rice have been reported, but rice, in general, is considered nonallergenic.
+  - source_id: shared_aad-black-hair-tips
+    used_for: [frequency]
+    passages:
+      - |-
+        Use conditioner. Use conditioner every time you wash your hair.

@@ -1,0 +1,15 @@
+id: shea_seal
+name: Shea butter seal
+routine_steps: [seal]
+ingredients:
+  - {entry_id: shea, label: shea butter, amount: 0.25, unit: tsp}
+equipment: [measuring_spoons]
+method:
+  - Warm the butter between the palms and smooth it over the hair ends.
+prep_minutes: 0
+use_minutes: 3
+shelf_life_days: 0
+storage: Keep the butter in a closed jar, in a cool place.
+max_per_week: 7
+amount_basis: community_practice
+source_ids: [shared_mayo-callender-traction_2021]

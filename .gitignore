@@ -1,0 +1,9 @@
+# Keys and local files never leave this machine
+.streamlit/secrets.toml
+.env
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+.ipynb_checkpoints/

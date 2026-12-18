@@ -1,0 +1,39 @@
+id: castor
+common_names: [Castor oil]
+botanical_name: Ricinus communis
+ingredient_type: carrier_oil
+traditions:
+  - people_or_region: African, Caribbean and Indigenous American traditions
+    practice: A staple in hair and scalp care, particularly among communities with textured hair.
+    source_id: castor_cureus-review_2026
+preparation:
+  - Castor oil is very thick. Mix a small share into a thinner oil such as jojoba, then smooth it over the hair ends.
+rules:
+  routine_steps: [seal]
+  max_per_week: 7
+  minutes: 2
+  note: As needed between washes.
+  source_ids: [shared_mayo-callender-traction_2021]
+cautions:
+  patch_test: true
+  notes:
+    - text: People with skin conditions from their work may react to castor oil.
+      source_id: castor_cir_2007
+sources:
+  - source_id: castor_cureus-review_2026
+    used_for: [tradition]
+    passages:
+      - |-
+        In African, Caribbean, and Indigenous American traditions, castor oil has been a staple in hair and scalp care, particularly among communities with textured hair types
+  - source_id: castor_cir_2007
+    used_for: [safety]
+    passages:
+      - |-
+        Castor oil does not contain ricin because ricin does not partition into the oil.
+      - |-
+        Castor oil is not a significant skin irritant, sensitizer, or photosensitizer in human clinical tests, but patients with occupational dermatoses may have a positive reaction to castor oil or Ricinoleic Acid.
+  - source_id: shared_mayo-callender-traction_2021
+    used_for: [frequency]
+    passages:
+      - |-
+        Glossary row "Greasing scalp": "Process of applying a pomade or oil to the scalp after washing hair and throughout the week"

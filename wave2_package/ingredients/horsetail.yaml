@@ -1,0 +1,39 @@
+id: horsetail
+common_names:
+- horsetail
+botanical_name: Equisetum arvense
+ingredient_type: herb
+traditions:
+- people_or_region: Europe
+  practice: Extract used in hair tonics
+  source_id: shared_allam-herbal-hair-review_2025
+preparation:
+- Steep dried horsetail in hot water, cool and strain.
+- Use as a final rinse on wash day.
+rules:
+  routine_steps:
+  - condition
+  max_per_week: 1
+  minutes: 10
+  note: 'Wash-day rinse (AAD: conditioner every wash).'
+  source_ids:
+  - shared_aad-black-hair-tips
+cautions:
+  patch_test: true
+sources:
+- source_id: shared_allam-herbal-hair-review_2025
+  used_for:
+  - tradition
+  passages:
+  - 'Horsetail Extract : Used in hair tonics'
+- source_id: horsetail_cir_2026
+  used_for:
+  - safety
+  passages:
+  - The Panel reviewed data relevant to the safety of these ingredients in cosmetic formulations, and concluded that the five Equisetum arvense-derived ingredients are safe in cosmetics in the present practices of use and concentration described in this safety assessment.
+  - Cosmetic products containing Equisetum arvense-derived ingredients may be applied to the skin/hair
+- source_id: shared_aad-black-hair-tips
+  used_for:
+  - frequency
+  passages:
+  - Use conditioner. Use conditioner every time you wash your hair.

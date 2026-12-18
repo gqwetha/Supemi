@@ -1,0 +1,20 @@
+id: hibiscus_oil
+name: Hibiscus-infused coconut oil
+routine_steps: [pre_wash]
+ingredients:
+  - {entry_id: hibiscus, label: dried hibiscus leaves and flowers, amount: 0.25, unit: cups}
+  - {entry_id: coconut, label: coconut oil, amount: 0.5, unit: cups}
+equipment: [measuring_cup, small_pot_or_kettle, heatproof_jar_or_bowl, strainer_or_cloth, glass_jars_with_lids]
+method:
+  - Put the dried hibiscus leaves and flowers and the coconut oil in a heatproof jar.
+  - Set the jar in a pot of warm water, a double boiler, and keep the water warm but not boiling for about 1 hour, stirring now and then. Keep water out of the oil.
+  - Strain the oil through a cloth into a clean, dry glass jar and close the lid.
+  - To use, melt 1 to 2 tbsp and work it through the hair before washing.
+prep_minutes: 70
+use_minutes: 15
+shelf_life_days: 180
+storage: Keeps up to 6 months in a cool, dark place, in a closed jar.
+max_per_week: 0.5
+amount_basis: community_practice
+source_ids: [shared_gamage-sri-lanka-survey_2021, shared_aad-black-hair-tips]
+shelf_life_source_ids: [infused-oil_olive-herbs-6-months_2023, infused-oil_flaxseed-herbs-6-months_2021]

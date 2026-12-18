@@ -1,0 +1,21 @@
+id: marula_sealing_drops
+name: Marula sealing drops
+routine_steps:
+- seal
+ingredients:
+- entry_id: marula
+  label: marula oil
+  amount: 0.5
+  unit: tsp
+equipment:
+- measuring_spoons
+method:
+- Smooth over damp hair after washing to seal in moisture.
+prep_minutes: 0
+use_minutes: 2
+shelf_life_days: 0
+storage: use straight from the bottle
+max_per_week: 7
+amount_basis: community_practice
+source_ids:
+- shared_mayo-callender-traction_2021

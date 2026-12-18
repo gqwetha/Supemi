@@ -1,0 +1,17 @@
+id: hibiscus_rinse
+name: Hibiscus rinse
+routine_steps: [condition]
+ingredients:
+  - {entry_id: hibiscus, label: dried hibiscus leaves and flowers, amount: 2, unit: tbsp}
+  - {entry_id: water, label: water, amount: 2, unit: cups}
+equipment: [measuring_spoons, measuring_cup, small_pot_or_kettle, heatproof_jar_or_bowl, strainer_or_cloth, glass_jars_with_lids]
+method:
+  - Pour just-boiled water over the dried leaves and flowers and let them steep for 15 minutes.
+  - Strain, and let the rinse cool.
+  - After washing, pour it over the hair, work it through, then rinse with plain water.
+prep_minutes: 20
+use_minutes: 5
+shelf_life_days: 3
+storage: Keeps up to 3 days in the fridge in a closed jar. Throw it out if it smells sour or looks cloudy.
+max_per_week: 1
+amount_basis: community_practice

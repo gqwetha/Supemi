@@ -1,0 +1,46 @@
+id: jojoba
+common_names: [Jojoba oil]
+botanical_name: Simmondsia chinensis
+ingredient_type: carrier_oil
+traditions:
+  - people_or_region: Native peoples of the Sonoran Desert
+    practice: Jojoba used as a hair styling oil.
+    source_id: jojoba_ua-arboretum_web
+claims:
+  - goal: moisture
+    finding: A review describes jojoba oil as close in structure to the skin's own sebum, with a smoothing effect on dry skin. The review covers skin, not hair.
+    evidence: lab_or_animal_only
+    source_id: jojoba_review-toxicity_2021
+preparation:
+  - Smooth a few drops over the hair ends, or use it as the base oil for an essential oil scalp blend.
+rules:
+  routine_steps: [seal, scalp_care]
+  max_per_week: 7
+  minutes: 2
+  note: As needed between washes.
+  source_ids: [shared_mayo-callender-traction_2021]
+cautions:
+  patch_test: true
+  notes:
+    - text: The only safety data found come from feeding jojoba oil to mice.
+      source_id: jojoba_review-toxicity_2021
+sources:
+  - source_id: jojoba_ua-arboretum_web
+    used_for: [tradition]
+    passages:
+      - |-
+        The O’odham made a paste from the nut used as an antioxidant salve on burns . Natives also used it for a hair styling oil
+  - source_id: jojoba_review-toxicity_2021
+    used_for: [tradition, research, safety]
+    passages:
+      - |-
+        Jojoba was widely used by Native Americans in the Sonora desert (California) as a foodstuff in the form of cooked fruits and in oil form as a therapeutic for multiple ailments
+      - |-
+        This character is due to its high molecular weight and low viscosity, and structural similarity with skin sebum, leading to a smoothing effect on dry skins and the inhibition of excess flaking of epidermal cells
+      - |-
+        No acute toxicity was found when crude jojoba oil was fed to mice; i.e., the LD 50 is more than 160 g/Kg.
+  - source_id: shared_mayo-callender-traction_2021
+    used_for: [frequency]
+    passages:
+      - |-
+        Glossary row "Greasing scalp": "Process of applying a pomade or oil to the scalp after washing hair and throughout the week"

@@ -1,0 +1,17 @@
+id: rosemary_scalp_oil
+name: Rosemary scalp oil
+routine_steps: [scalp_care]
+ingredients:
+  - {entry_id: jojoba, label: jojoba oil, amount: 1, unit: tsp}
+  - {entry_id: rosemary_eo, label: rosemary essential oil, amount: 1, unit: drops}
+equipment: [measuring_spoons, mixing_bowl_and_spoon]
+method:
+  - Mix the drop of rosemary oil into the jojoba oil in a small bowl.
+  - Massage the blend into the scalp and leave it on.
+prep_minutes: 0
+use_minutes: 5
+shelf_life_days: 0
+storage: Mix just before use.
+max_per_week: 7
+amount_basis: community_practice
+source_ids: [rosemary_ema-monograph_2024]

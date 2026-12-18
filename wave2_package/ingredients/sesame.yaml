@@ -1,0 +1,70 @@
+id: sesame
+common_names:
+- sesame oil
+- til oil
+- gingelly oil
+botanical_name: Sesamum indicum
+ingredient_type: carrier_oil
+traditions:
+- people_or_region: Sri Lanka (traditional and Ayurveda practitioners)
+  practice: Seeds used for healthy hair
+  source_id: shared_gamage-sri-lanka-survey_2021
+- people_or_region: India
+  practice: Til oil, one of the hair oils commonly used in India
+  source_id: shared_mysore-arghya_2022
+- people_or_region: West Bank, Palestine
+  practice: Oil rubbed into the hair, alone or mixed with castor, olive and coconut oils
+  source_id: shared_zaid-west-bank-survey_2017
+preparation:
+- Warm a little oil between the palms and massage into the scalp and hair before washing, or smooth a few drops over damp hair to seal.
+rules:
+  routine_steps:
+  - pre_wash
+  - seal
+  max_per_week: 7
+  minutes: 20
+  note: Hot oil treatment twice a month (AAD); as a sealant, as needed between washes (Mayo 2021).
+  source_ids:
+  - shared_aad-black-hair-tips
+  - shared_mayo-callender-traction_2021
+cautions:
+  allergens:
+  - sesame
+  patch_test: true
+  notes:
+  - text: People already allergic to sesame oil reacted to its components in patch tests.
+    source_id: almond_cir_2017
+sources:
+- source_id: shared_gamage-sri-lanka-survey_2021
+  used_for:
+  - tradition
+  passages:
+  - 'Table 2 row: Sesamum indicum, Gingelly, Thel-thala, Seeds, S, H, HH, HE'
+- source_id: shared_mysore-arghya_2022
+  used_for:
+  - tradition
+  passages:
+  - The article reviews hair oils commonly used in India which are listed in Text Box 1
+  - Sesame oil It is also known as til oil in India. It is indigenous to India
+- source_id: shared_zaid-west-bank-survey_2017
+  used_for:
+  - tradition
+  - method
+  passages:
+  - Apply by rubbing, can mix with other oils (Castor, olive and coconut)
+- source_id: almond_cir_2017
+  used_for:
+  - safety
+  passages:
+  - 'Table row: 25% Sesamum indicum (sesame) seed oil, 108 subjects, HRIPT applied neat: Not an irritant or a sensitizer'
+  - Patients with contact allergy to Sesamum indicum (sesame) seed oil were patch tested, and most had positive reactions to sesamol, sesamin, and sesamolin.
+- source_id: shared_aad-black-hair-tips
+  used_for:
+  - frequency
+  passages:
+  - Use a hot oil treatment twice a month. This adds additional moisture and elasticity to your hair.
+- source_id: shared_mayo-callender-traction_2021
+  used_for:
+  - frequency
+  passages:
+  - Process of applying a pomade or oil to the scalp after washing hair and throughout the week

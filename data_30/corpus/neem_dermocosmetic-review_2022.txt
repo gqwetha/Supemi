@@ -1,0 +1,78 @@
+Source: Gopinath H, Karthikeyan K. 2022. Neem in dermatology. Indian Journal of Dermatology.
+Link: https://pmc.ncbi.nlm.nih.gov/articles/PMC8906293/
+
+Neem in Dermatology: Shedding Light on the Traditional Panacea
+
+## Introduction
+
+The neem tree is commonly used as a traditional panacea for skin ailments in India. For thousands of years, the neem tree has been used as a shield against both agricultural pests and cutaneous infections or infestations. The persistent popularity of neem in skin, hair, and dental care is reflected in the wide range of neem-based personal care products [Figure 1] in the Indian market. Indian dermatologists face neem in diverse situations: from neonates placed on a bed of neem leaves to octogenarians who rely on neem chew-sticks for oral hygiene. The traditional uses of neem are being re-explored. Commercial neem formulations are being used as an alternative to synthetic pesticides in several countries. A foreign patent on the antifungal properties of neem sparked India's landmark “biopiracy” battle. We briefly review the relevance of the neem tree in Indian dermatology practice.
+
+## The Tree and Its Chemistry
+
+The neem tree (Azadirachta indica) or the Indian lilac belongs to the family Meliaceae and genus Azadirachta. It is widely distributed in the arid areas of several tropical and subtropical countries. It usually grows to a height of 15–20 m and has pinnate leaves (20–40 cm long), asymmetric leaflets (3–8 cm long), and white fragrant flowers. The fruits are round to oval, yellowish green to yellow, olive-like drupes [Figure 2a].
+
+Neem has abundant, complex, and diverse phytochemicals. More than 400 phytochemicals have been identified. It contains isoprenoids (diterpenoids and triterpenoids) and non-isoprenoids [Table 1]. Neem is a rich source of a group of phytochemicals known as tetranortriterpenoids (limonoids). Limonoids (named after limonin, the first bitter tetranortripenoid isolated from citrus fruits) are responsible for the bitter taste of neem. Limonoids contain 4,4,8-trimethyl-17-furanylsteroidal skeleton, which can be substituted with other functional groups. Mature seed kernels [Figure 2b] and the initial stages of the pericarp contain the highest limonoid content.
+
+Composition of neem*
+
+Isoprenoids	Non-isoprenoids	 	Diterpenoids (margolone, margolonone, isomargonolone)	Carbohydrates	 	Triterpenoids	Proteins	 	 Protolimonoids	Sulphur compounds	 	 Mononortripenoids	Phenolics	 	 Dinortripenoids	Flavonoids (rutin, quercitin, kaempferol, 	 	 Trinortripenoids	isorhamnetin, myricetin, and nimbaflavone)	 	 Tetranortripenoid or limonoids (azadirone, azadiradione, epoxyazadiradione, 17β hydroxyazadiradione , gedunin, 7-deacetylgedunin, azadirachtin, salannin, nimbin, nimbidin, nimolicinol, vilasinin, vepinin, mahmoodin, nimbolide).	 Flavonoglycosides	 		 Coumarins	 		 Dihydrochalcone	 		 Tannins (gallocatechin, epicatechin, catechin, and epigallocatechin).	 	 Pentanortripenoids	Hydrocarbons	 	 Hexanortripenoids	Acids (oxalic acid, ascorbic acid)	 	 Octanortripenoids	Fatty acids and their derivatives (glycerides and methyl esters of oleic, stearic, palmitic and linoleic, arachidic, behenic, lignoceric, and myristic acids)	 	 Nanonortripenoids		 	Sesquiterpenoids		 	Sterols
+
+*Examples listed in brackets
+
+## Tradition
+
+Neem is mentioned in ancient Ayurvedic texts (1500 BCE–400 BCE). Its sanskrit name 'nimba' refers to its ability to bestow health. In the African Kiswahili language, the neem tree is known as 'mwarubaini' or 40 cures as it is believed to cure 40 diseases. It holds an important place in Indian festivals, epics, and folklore. A combination of bitter neem flowers or young neem leaves and sweet jaggery (representing the bittersweet nature of life) is consumed on the Hindu new year in some Indian states. Neem and turmeric are integral to the Mariamman temple festival in Tamil Nadu. The combination is believed to offer protection from diseases such as chicken pox, small pox, measles, and cholera.
+
+The neem tree is often referred to as 'the village pharmacy' in India. The bark, wood, sap, leaves, flowers, fruits, seeds, and oil of the neem tree are used for varied medicinal purposes. Neem is incorporated into several polyherbal Ayurvedic preparations. Siddha, Unani-Tibb, and Homeopathy practitioners also use neem. Tender neem leaves were incorporated in the diet to reduce skin diseases. Infants are often given neem oil to prevent disease. Mechanically extracted oil obtained from neem seed kernels is dark, bitter, and has a garlicky pungent smell due to sulphur compounds.
+
+Although there is no evidence of efficacy, neem is extensively used for medicinal purposes in India. Neem was used as a primitive antiseptic agent. Neonates are placed on a bed of neem leaves. Patients with chicken pox are also placed on a bed of neem leaves and bathed in neem water (personal observation). Neem branches are hung in the house during illness and outside labor rooms. Neem leaves were heated and tied on limbs prior to removing guinea worms. A decoction made of neem leaves is used for douching the vagina post-delivery. Neem twigs are chewed on to form a fibrous brush that maintains oral hygiene. Neem leaf paste or oil is used for acne, eczema, impetigo, ulcers, pustules, snake and scorpion bites, chicken pox, measles, scaly scalp, psoriasis, pruritus, dermatophytosis, leprosy, pediculosis, and scabies [Figure 3a–e]. Neem leaves are burnt as a protection from insects. The neem tree is also used for abdominal pain, spermatorrhea, leucorrhea, dysmenorrhea, fever, intestinal worms, joint pains, constipation, and hemorrhoids.
+
+Neem is traditionally used as a pesticide and fertilizer in agriculture. Dried neem leaves are placed in stored grains and cereals to ward off insects. Neem is also used to treat cattle wounds and infestations.
+
+## Tradition to Science
+
+## Agriculture
+
+A report describing the sparing of neem trees in a locust swarm increased the global research on neem. Neem, at varying concentrations, has shown activity against more than 400 insects. It acts through multiple complex mechanisms, which include insect repellent, disrupting moulting, antifeedant, oviposition deterrence, inhibition of growth, mating disruption, and chemo-sterilization. It acts slowly unlike the quick knockdown effect of synthetic pesticides. It is a re-emerging broad spectrum biopesticide. It also acts on some fungi and nematodes. Commercial pesticides have azadirachtin (from neem seed kernels) as the main active ingredient. The multiple compounds and the multiple modes of action make the risk of resistance lower. It is also being used for the control of ectoparasites in animal husbandry.
+
+## Dermatology
+
+Several traditional medicinal uses of neem are congruous with in vitro or animal studies. The potential uses of neem in dermatology are summarized in [Table 2]. However, the scarcity of human trials has obscured its role in modern medicine.
+
+Neem in dermatology: Potential areas for further research
+
+Onychotillomania (due to bitter taste)	 	Insect repellent, myiasis*, pediculocidal, scabicidal**, tungiasis***	 	Antifungal (eg. dermatophytes, Candida albicans, Aspergillus spp.), antibacterial, antiviral (eg. herpes simplex virus-1 and coxsackie B4 virus), antimalarial, antileishmanial (Leishmania donovani)	 	Immunomodulatory	 	Wound-healing	 	Psoriasis	 	Anti-inflammatory, antioxidant, analgesic, antipyretic, antiarthritic, antifibrotic	 	Anti-cancer	 	Melanogenesis inhibiting activity, protection against UV-B damage	 	Anti-androgenic, antifertility, spermicidial
+
+*A combination of neem and Hypericum perforatum oil in myiasis of domestic animals. **A combination of neem and turmeric was used in scabies. ***A combination of neem oil and coconut oil was used in tungiasis
+
+Neem may be beneficial in cutaneous infections and wound healing. Nimbolide and neem leaf extract have demonstrated inhibitory effects on biofilms of methicillin resistant Staphylococcus aureus and Pseudomonas aeruginosa, respectively. Incorporation of neem leaf extract into calcium alginate fibers increased its antimicrobial activity. Neem extract gel has been reported to be effective in reducing peridontopathic bacteria and improve chronic periodontitis. A combination of neem and Hypericum perforatum oil was reported to be useful in ulcers, burns, and acute radiodermatitis.
+
+Neem may be beneficial in arthropod-related dermatoses. It is being explored in the control of malaria and African trympanosomiasis. Neem seed extract has been reported to reduce response to human odors, have an antifeedant effect, and reduce the longevity of Anopheles coluzzii. However, 20% neem oil was shown to be less effective and provide a shorter duration of protection compared to DEET (N, N-diethyl-1, 3- methylbenzamide). Azadirachtin and saponins are the repellent compounds. Due to insufficient evidence, it is not recommended for disease protection. It may provide some protection against nuisance bites. Thus, the spectrum of susceptible arthropods, the active ingredients in neem and their effective concentrations, need to be explored further.
+
+Neem limonoids such as azadirachtin, gedunin, and nimbolide target multiple pathways in cancer by anti-proliferative, pro-apoptotic, anti-inflammatory, anti-angiogenic effects, and inhibition of tumor invasion. A methanolic neem leaf extract was found to have antiproliferative, anti-inflammatory, and pro-apoptotic effects via modulation of the NF-kB pathway. Quercetin, a flavonoid phenolic compound, had the highest inhibitory effect on the TNF-α induced activation of NF-kB pathway. Neem was reported to be useful in psoriasis in a study on 50 patients. Forty-four patients completed the study. Oral neem capsules (aqueous neem leaf extract) combined with topical crude tar (5%) and salicylic acid (3%) in petrolatum showed significant reduction in PASI in comparison to a combination of placebo and the same tar and salicylic acid ointment. No adverse effects were reported. However, the lack of rigorous controlled trials precludes its use. Gallic acid, epicatechin, and catechin from the bark have antioxidant activity. The antioxidant effects may depend on the total phenol content. Nimbolide had antifibrotic and anti-inflammatory effects in a murine model of bleomycin-induced scleroderma. Nimbidin had anti-inflammatory and antiarthritic effects in rats.
+
+The limonoids azadiradione and gedunin can inhibit human pancreatic amylase and may be useful in postprandial hyperglycemia. In addition, neem compounds have been reported to have anti-gastric ulcer, hepatoprotective, cardioprotective, nephroprotective, neuroprotective, or anxiolytic properties.
+
+## Adverse effects
+
+Neem oil ingestion has resulted in the death of several children. A few cases of toxic encephalopathy and a case of toxic optic neuropathy has been reported in adults. Neem oil ingestion can cause vomiting, drowsiness, diarrhea, seizures, metabolic acidosis, altered sensorium, Reye-like syndrome, nephrotoxicity, and hepatotoxicity. Neem and Morinda coreia leaves were reported as a possible cause of pseudotumor cerbri in a nine-month-old infant. Neem was also reported as a possible cause of hemolytic anemia in a 35-year-old man with glucose-6-phosphate dehydrogenase deficiency. Neem leaf poisoning has been implicated in ventricular fibrillation and cardiac arrest. It may cause hypoglycemia, and has to be used with caution in patients on anti-hyperglycemic agents. Neem leaf or oil ingestion is contraindicated in pregnancy, lactation, and children under 12 years. The long-term effects of neem is also not clear. Contamination with fungal flora, aflatoxins and other compounds may also play a role in the toxicity of neem-based home remedies.
+
+There have been some reports of allergic contact dermatitis to neem oil. Airborne allergic contact dermatitis has been reported with the use of neem oil insect repellent in the garden. Allergic contact stomatitis has been reported after the ingestion of neem leaves. Jadhav reported a case series of lip leukoderma secondary to the use of neem twigs for oral hygiene. Three of the seven patients developed delayed depigmentation when patch tested with powdered neem leaves and neem twig scrapings. Plant phenols and catechols may competitively inhibit tyrosinase and produce melanocytotoxicity in some predisposed individuals. However, the exact compounds and the mechanisms of cutaneous adverse effects remain unclear.
+
+## Challenges posed by neem in modern dermatology
+
+Neem contains complex multifunctional compounds, which can have variable stability and penetration. Neem extracts are being incorporated into several skin and personal care products. However, the ingredient labels often mention the vague term “neem extract.” The active ingredients and their concentration can vary based on genetic variability, the part of tree used, growing, storage, and processing conditions. The method of extraction (such as acetone, aqueous, methanolic, ethanolic, chloroform, acetonitrile extracts) is important as each method gives different compounds with different concentrations. The widespread use of refined neem preparations, which are based on a small number of compounds, might induce resistance. Research on neem is still largely based on in vitro or animal models. Other challenges include toxicity, contamination, regulation, and low commercial interest (knowledge in the public domain cannot be patented).
+
+Although there are several challenges, newer technologies are improving the outlook towards natural products. Metabolomics can provide accurate data on the metabolites in natural products. Nuclear magnetic resonance spectroscopy and high-resolution mass spectrometry (often in combination with liquid chromatography) provide comprehensive metabolic profiles. Dereplication is done to exclude known compounds. Regulatory guidelines have been developed for heterogenous mixtures from natural products. Although several natural products can affect the microbiome, research on such interactions is still in its infancy.
+
+## Conclusions
+
+Although the neem tree is an important ethnomedicinal tree in India, it is still uncharted and untapped by modern dermatologists. The widespread use of neem and reports of toxicity warrant further research into both the traditional uses and safety profile of neem. The neem tree may offer intriguing prospects in the management of infections, wounds, pigmentation, inflammation, and arthropod-related dermatoses. It is imperative that we begin to explore and understand this bitter tree a little better.
+
+## Financial support and sponsorship
+
+Nil.
+
+## Conflicts of interest
+
+There are no conflicts of interest.

@@ -1,0 +1,70 @@
+id: rosemary_eo
+common_names: [Rosemary essential oil]
+botanical_name: Rosmarinus officinalis
+ingredient_type: essential_oil
+traditions:
+  - people_or_region: European traditions
+    practice: Rosemary oil massaged into the scalp.
+    source_id: shared_allam-herbal-hair-review_2025
+claims:
+  - finding: In a 6-month trial, men with pattern hair loss used rosemary oil or 2% minoxidil on the scalp. Hair count rose in both groups, with no significant difference between them. Scalp itching was more frequent in the minoxidil group.
+    evidence: studied_in_people
+    population: 100 men aged 18 to 49 with pattern hair loss, 50 in each group
+    card_only: true
+    source_id: rosemary_bin-rubaian-review_2024
+preparation:
+  - Always dilute it in a carrier oil such as jojoba. Never use it undiluted, in water or in a spray bottle.
+  - Massage a little of the blend into the scalp.
+rules:
+  routine_steps: [scalp_care]
+  max_per_week: 7
+  minutes: 5
+  note: The EMA allows skin use 2 to 3 times a day; the routine uses it at most once a day.
+  source_ids: [rosemary_ema-monograph_2024]
+dilution:
+  leave_on_pct: 6
+  source_id: rosemary_ema-monograph_2024
+cautions:
+  avoid_if: [pregnancy, breastfeeding, broken_or_irritated_skin]
+  patch_test: true
+  notes:
+    - text: The EMA limit of 6 to 10% covers muscle and joint pain in adults, not the scalp. The library uses the low end, 6%.
+      source_id: rosemary_ema-monograph_2024
+    - text: Do not apply to broken or irritated skin.
+      source_id: rosemary_ema-monograph_2024
+    - text: Not recommended during pregnancy or breastfeeding.
+      source_id: rosemary_ema-monograph_2024
+    - text: Essential oils do not mix with water. Undiluted droplets can irritate the skin.
+      source_id: shared_tisserand-safety-guidelines
+scent: Strong and herbal.
+sources:
+  - source_id: rosemary_ema-monograph_2024
+    used_for: [safety, frequency]
+    passages:
+      - |-
+        The product is a traditional herbal medicinal product for use in specified indications exclusively based upon long-standing use.
+      - |-
+        6-10% in semi-solid dosage forms, 2-3 times daily
+      - |-
+        The use in children and adolescents under 18 years of age is not recommended
+      - |-
+        Do not apply to broken or irritated skin.
+      - |-
+        In the absence of sufficient data, the use during pregnancy and lactation is not recommended.
+  - source_id: shared_allam-herbal-hair-review_2025
+    used_for: [tradition]
+    passages:
+      - |-
+        Table 2, "European Traditions": "Rosemary Oil : Massaged into the scalp"
+  - source_id: rosemary_bin-rubaian-review_2024
+    used_for: [research]
+    passages:
+      - |-
+        In a single-blind, randomized clinical trial, 100 male patients aged 18–49 years with AGA were randomly divided to receive topical rosemary oil (n = 50) or minoxidil 2% (n = 50) for 6 months. Both groups had a significant increase in hair count at the 6-month (P < 0.05). No significant difference was found between the study groups regarding hair count (>0.05). However, scalp itching was more frequent in the minoxidil group compared to the other group treated with rosemary oil. (P < 0.05).
+  - source_id: shared_tisserand-safety-guidelines
+    used_for: [safety]
+    passages:
+      - |-
+        Essential oils do not mix with water, they float in tiny droplets on the surface
+      - |-
+        Whenever essential oils are 'mixed' with water without a dispersing agent, there is a risk of irritation, since undiluted droplets of essential oil attach to the skin

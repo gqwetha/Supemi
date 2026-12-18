@@ -1,0 +1,74 @@
+id: henna
+common_names:
+- henna
+botanical_name: Lawsonia inermis
+ingredient_type: herb
+traditions:
+- people_or_region: Arabs (Middle Eastern practice)
+  practice: Used as a natural dye and scalp conditioner
+  source_id: shared_allam-herbal-hair-review_2025
+- people_or_region: Sri Lanka (traditional and Ayurveda practitioners)
+  practice: Leaves used for grey hair and healthy hair, as an infusion
+  source_id: shared_gamage-sri-lanka-survey_2021
+- people_or_region: West Bank, Palestine
+  practice: Milled leaves kneaded with warm water, left on 30 minutes, then washed out
+  source_id: shared_zaid-west-bank-survey_2017
+preparation:
+- Mix pure henna leaf powder with warm water into a paste.
+- Apply, leave on for 30 minutes, then wash out.
+rules:
+  routine_steps:
+  - condition
+  max_per_week: 1
+  minutes: 30
+  note: No henna-specific frequency source; capped at the AAD wash frequency, once a week, as an upper bound.
+  source_ids:
+  - shared_aad-black-hair-tips
+cautions:
+  allergens:
+  - henna
+  - ppd
+  - black henna
+  patch_test: true
+  notes:
+  - text: Use pure henna leaf powder only, never "black henna", which can contain PPD, the main cause of henna allergy.
+    source_id: henna_gupta-indian-dermatoses_2015
+  - text: Henna colors the hair.
+    source_id: shared_allam-herbal-hair-review_2025
+  - text: Test the color before using; stop if a rash, redness, swelling, burning or itching appears.
+    source_id: shared_aad-coloring-tips
+sources:
+- source_id: shared_allam-herbal-hair-review_2025
+  used_for:
+  - tradition
+  - safety
+  passages:
+  - 'Henna : Used as a natural dye and scalp conditioner'
+  - Henna conditions hair while coloring it naturally
+- source_id: shared_gamage-sri-lanka-survey_2021
+  used_for:
+  - tradition
+  passages:
+  - 'Table 2 row: Lawsonia inermis, Henna, Marathondi, Leaves, H, GH, HH, IN'
+- source_id: shared_zaid-west-bank-survey_2017
+  used_for:
+  - tradition
+  - method
+  passages:
+  - Mill the leaves, then knead the powder with warm water and apply for 30 min, then wash
+- source_id: henna_gupta-indian-dermatoses_2015
+  used_for:
+  - safety
+  passages:
+  - In most cases, allergic reactions are caused by coloring agents like para-phenylenediamine (PPD) ("Black henna"), diaminotoluenes and diaminobenzenes which are added to pure henna for quicker drying and deeper color intensity.
+  - In one study, the prevalence of patch test positivity to PPD among beauticians and hairdressers was 35%, whereas it was only 3% to pure henna.
+- source_id: shared_aad-coloring-tips
+  used_for:
+  - safety
+  passages:
+  - Test store-bought hair color before using. Follow manufacturer's instructions. If you develop a rash or redness, swelling, burning or itching, you are having an allergic reaction to the die.
+- source_id: shared_aad-black-hair-tips
+  used_for:
+  - frequency
+  passages:
+  - Wash your hair once a week or every other week. This will help prevent build-up of hair care products, which can be drying to the hair.

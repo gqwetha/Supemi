@@ -1,0 +1,40 @@
+id: flaxseed
+common_names: [Flaxseed, Linseed]
+botanical_name: Linum usitatissimum
+ingredient_type: herb
+preparation:
+  - Soak whole flaxseed in water, stirring now and then, until the water thickens into a gel.
+  - Strain the seeds out through a cloth.
+  - Before washing, work the gel through the hair to loosen tangles. After washing, use it as a styling gel.
+rules:
+  routine_steps: [pre_wash, moisturize]
+  max_per_week: 1
+  minutes: 10
+  note: On wash day, once before washing to detangle and once after washing to style.
+  source_ids: [shared_aad-black-hair-tips, shared_aad-healthy-hair-tips]
+cautions:
+  patch_test: true
+  notes:
+    - text: Flaxseed gel on hair is a community practice. No study of it on hair or skin was found; the EMA monograph covers flaxseed taken by mouth.
+      source_id: flaxseed_ema_monograph
+sources:
+  - source_id: flaxseed_ema_monograph
+    used_for: [safety]
+    passages:
+      - |-
+        Herbal medicinal product for the treatment of habitual constipation
+  - source_id: flaxseed_mucilage_2025
+    used_for: [method]
+    passages:
+      - |-
+        Five grams of dried flax seeds were soaked in 50 mL of MilliQ water with continuous agitation for 16 hours.
+  - source_id: shared_aad-black-hair-tips
+    used_for: [frequency]
+    passages:
+      - |-
+        Wash your hair once a week or every other week. This will help prevent build-up of hair care products, which can be drying to the hair.
+  - source_id: shared_aad-healthy-hair-tips
+    used_for: [method]
+    passages:
+      - |-
+        Hair is delicate when it's wet, so use a wide-tooth comb instead of a brush to detangle wet hair. If you have thick, curly hair, the best time to comb is in the shower before rinsing out your conditioner.

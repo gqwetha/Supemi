@@ -1,0 +1,37 @@
+id: shea
+common_names: [Shea butter]
+botanical_name: Vitellaria paradoxa
+ingredient_type: butter
+traditions:
+  - people_or_region: West Africa
+    practice: Shea butter used as a body and hair cream.
+    source_id: shea_fao_web
+preparation:
+  - Warm a small amount between the palms and smooth it over the hair ends.
+  - To mix it with an oil, soften firm butters such as shea in a double boiler, then mix with the oil. Keep water out of the butter and oil.
+rules:
+  routine_steps: [seal]
+  max_per_week: 7
+  minutes: 3
+  note: As needed between washes.
+  source_ids: [shared_mayo-callender-traction_2021]
+cautions:
+  patch_test: true
+sources:
+  - source_id: shea_fao_web
+    used_for: [tradition]
+    passages:
+      - |-
+        Shea butter is also used extensively as an edible oil, body and hair cream in West Africa
+  - source_id: shea_cir_2024
+    used_for: [safety]
+    passages:
+      - |-
+        No sensitization was observed in multiple HRIPTs with products containing Butyrospermum Parkii (Shea) Butter. Concentrations tested were up to 60%.
+      - |-
+        The Panel concluded that these ingredients are safe in the present practices of use and concentration when formulated to be non-sensitizing.
+  - source_id: shared_mayo-callender-traction_2021
+    used_for: [frequency]
+    passages:
+      - |-
+        Glossary row "Greasing scalp": "Process of applying a pomade or oil to the scalp after washing hair and throughout the week"

@@ -1,0 +1,210 @@
+Source: Chaikul P et al. 2021. Phyllanthus emblica branch extract gel, single closed patch test. Journal of Traditional and Complementary Medicine.
+Link: https://pmc.ncbi.nlm.nih.gov/articles/PMC8427479/
+
+Phyllanthus emblica L. (amla) branch: A safe and effective ingredient against skin aging
+
+Background and aim
+
+Skin aging influences the changes in skin, including skin dryness, wrinkle, and irregular pigmentation. Amla (Phyllanthus emblica L.) branch has shown several benefits, but not the anti-skin aging. The study aimed to evaluate the anti-skin aging efficacy of amla branch.
+
+Experimental procedure
+
+Amla branches were standardized the phenolic acids. The extract was investigated anti-skin aging activities, including antioxidant, anti-tyrosinase, anti-melanogenesis, and matrix metalloproteinase-2 inhibitory assays. Topical gel containing extract was prepared and evaluated the skin irritation by a single closed patch test. Randomized, double-blind, placebo-control study was performed in 20 volunteers for 84 consecutive days. The tested skin was evaluated by Chromameter® CR 400, Dermalab® USB, Mexameter® MX 18, Corneometer® CM 825, and Visioscan® VC 98.
+
+Results
+
+Amla branch extract, a dark brown powder, consisted a variety of phenolic acids, mainly sinapic and ferulic acids. The extract exhibited the potent antioxidant and tyrosinase inhibitory activities in vitro assays and the melanin suppression through inhibition of tyrosinase and tyrosinase-related protein-2 activities, the strong antioxidant, and the potent matrix metalloproteinase-2 in cellular assays at 0.1 mg/mL. Topical gel containing 0.1% extract was a stable and safe formulation. Clinical study was proved the superior anti-skin aging efficacy, including the lightening skin color, the enhanced skin elasticity and hydration, and the skin wrinkle reduction.
+
+Conclusion
+
+The study results suggested that amla branch is a rich source of bioactive compounds and can be a potential ingredient for utilization in anti-skin aging products.
+
+Graphical abstract
+
+Highlights
+
+Amla branches were standardized and investigated the anti-skin aging activities.
+
+Sinapic and ferulic acids were major phenolics in extract.
+
+In vitro and cellular assays exhibited the melanogenesis and matrix metalloproteinase-2 suppression, and antioxidant.
+
+Clinical study proved the lightening skin color, the enhanced skin elasticity and hydration, and skin wrinkle reduction.
+
+Study revealed that amla branch is a source of bioactive compounds for utilization as an anti-skin aging ingredient.
+
+## Introduction
+
+Phyllanthus emblica L. (amla), a medicinal plant in family Phyllanthaceae, has generally been cultivated in tropical and subtropical countries, including China, India, Sri Lanka, and Thailand. It has been used for treatment of illnesses in traditional medicines, including Indian traditional healthcare system, Tibetan medicine, Sri Lankan medicine, Chinese herbal medicine, and Thai medicinal system. Amla demonstrates several biological activities, including antioxidant, anti-cancer activity, anti-diabetic activity, anti-inflammatory activity, anti-microbial activity, treatment of gastric ailments, adaptogenic activity, rejuvenating, and promoting health and longevity (details of each activity shown in Table A). Also, it is a rich source of nutrients, such as amino acids, vitamin C, carbohydrates, alkaloids, and phenolic acids. All parts of amla, particularly fruit, have been studied and reported to possess a variety of pharmacological activities in prevention and treatment of diseases. Due to the fluctuations in fruit productivity and time of fruiting, other parts of amla have been investigated to use as the substituent for fruit. Amla branch has been studied and shown as a promising part for utilization in natural healthcare products, including food, health, and cosmetic products. The ethanolic extract of amla branch and its fractions exhibit the potent cytotoxicity against cancerous cells, including human leukemia (HL-60) and human hepatocellular carcinoma (SMMC-7721) cells. The branch extract also possesses the protective effect on testicular damage in valproic acid-induced rats, the antioxidant, the anti-melanogenesis, the anti-inflammatory, the anti-microbial, and the antimutagenic activities in vitro and cellular assays. According to literature, the free radicals and inflammation play the important role in skin aging via upregulation of matrix metalloproteinases (MMPs), thereby resulting in the degradation of connective tissue, tissue remodeling, and processes that orchestrate many of the degenerative processes associated with aging. However, the efficacy of amla branch extract against skin aging has not been reported so far.
+
+Skin aging is a multifactorial process resulted from intrinsic and extrinsic factors. Intrinsic factors are associated with the influences of genetic, hormones, and metabolic slowdown, whereas extrinsic factors include the exposure to solar radiation, pollutants, and lifestyle behaviors. Both factors have influenced the changes in skin appearances, including skin dryness, laxity, dynamic and static wrinkles, and irregular pigmentation. As the current global human lifespan dramatically increases, people have paid attention to the aging-related issues, including anti-aging strategies, food supplement, and application of anti-aging products, for eradication of aging signs and living long with satisfactory health and well-being. The global anti-aging industry has gained the worth at 292 billion US dollars in 2015 and the market trend tends to be a robust growth. Currently, the natural origin ingredients and formulations have gained the increasing interest, because of consideration on health, environmental awareness, and safety of synthetic chemicals.
+
+In this study, amla branch was standardized and evaluated the anti-skin aging activities, including anti-melanogenesis, antioxidant, and matrix metalloproteinase (MMP)-2 inhibitory assays in vitro and cellular tests. Topical gel containing extract was also prepared and performed the safety test. The clinical efficacy study of gel containing extract was evaluated in 20 volunteers in a randomized, double-blind, placebo-control trial.
+
+## Materials and methods
+
+## Preparation and standardization of extract
+
+Amla branches were harvested at Mae Fah Luang University, Chiang Rai, Thailand. The voucher specimen (PE_BR MFU18) was deposited for further reference at our laboratory herbarium at Mae Fah Luang University, Chiang Rai. The extraction was performed as previously described with some modification. The branches were cleansed and dried in hot air oven at 45 ± 2 °C for 24 h. The dried branches were ground and then macerated with 50% ethanol for 24 h. The proportion of branch powder and solvent was 1:5 (w/v). The extract was filtered and concentrated by using a rotary evaporator and a spray drier, respectively. The extraction was performed for 3 times and calculated for an extraction yield.
+
+## Analysis of total phenolic contents (TPC)
+
+A serial dilution of standard gallic acid and extract were mixed with water, Folin-Ciocalteu reagent, and Na2CO3, respectively. The mixture was mixed and incubated for 1 h. The absorbance was measured. TPC of extract was calculated and expressed as mg of gallic acid equivalent per g of extract (mg GAE/g extract). The measurement was performed in triplicate.
+
+## Analysis of phenolic profile by ultra-performance liquid chromatography (UPLC)
+
+UPLC analysis was performed on an ACQUITY H-Class system equipped with an ACQUITY UPLC PDA eλ detector using a BEH C18 1.7 μm column (2.1✕100 mm). Gallic, protocatechuic, chlorogenic, caffeic, syringic, p-coumaric, ferulic, sinapic, and rosmarinic acids, vanillin, and quercetin at various concentrations in acetonitrile were used to prepare the calibration curve. The sample was separated by a gradient mobile phase consisting of acetonitrile (A) and 3% acetic acid (AcOH) (B). The eluent was set as follows: 0 min 100% B, 1.5 min 95% B, 3 min 85% B, 5 min 80% B, and 8 min 70% B at a flow rate of 0.6 mL/min. The characterization of phenolic acids in extract (1 mg/mL) was performed in triplicate.
+
+## In vitro assays
+
+## Antioxidant activity
+
+The antioxidant activity was performed by DPPH scavenging assay, ABTS scavenging assay, and ferric reducing ability of plasma (FRAP), and used vitamin C as a standard. The antioxidant value obtained from DPPH and ABTS scavenging assays was presented as the concentration required to scavenge 50% of free radicals (IC50), whereas that from FRAP was expressed as mg FeSO4/mg extract. Each assay was performed in triplicate.
+
+## Anti-tyrosinase activity
+
+Anti-tyrosinase activity was evaluated by dopachrome formation method with l-dopa as the substrate. A serial dilution of extract and kojic acid, a standard, was prepared and mixed with a mixture of phosphate buffer and mushroom tyrosinase. l-dopa was added into mixture and incubated for 20 min. The absorbance was measured. The concentration that was able to deactivate enzyme at 50% (IC50) was calculated. The assay was performed in triplicate.
+
+## Cellular assays
+
+## Cell culture
+
+B16F10 melanoma cells (ATCC® CRL-6475™) and human skin fibroblasts (PromoCell® at the 15th-18th passages) were cultured in DMEM supplemented with 10% fetal bovine serum and 1% penicillin/streptomycin solution in a humidified incubator at 37 °C with 5% carbon dioxide. Cells were harvested to perform each experiment in triplicate.
+
+## Cytotoxicity assay
+
+The assay was evaluated by sulforhodamine B (SRB) method. Briefly, cells were seeded and incubated for 24 h. Cells were then treated with different concentrations of samples. After 72 h, cells were fixed and stained with SRB. The excess dye was washed away, and the bound dye was solubilized in tris buffer to measure absorbance. The percent of cell viability was calculated in compared to solvent control.
+
+## Analysis of anti-skin aging activities
+
+## Melanogenesis assay
+
+The assay was consisted of melanin content measurement and activities of tyrosinase and tyrosinase-related protein (TRP)-2. Briefly, B16F10 melanoma cells were plated and treated with noncytotoxic concentrations of samples for 72 h. Cells were then detached to determine melanin content and enzyme activities. The total protein content was performed by the Bradford protein assay for calculation of actual melanin content and enzyme activities. The percent of relative ratio of melanin content and enzyme activities was calculated in compared to solvent control.
+
+## Antioxidant assay
+
+The cellular antioxidant was evaluated as previous method. Briefly, human skin fibroblasts were seeded and treated with noncytotoxic concentrations of samples. After 24 h incubation, all samples were replaced with fresh medium containing 150 μM hydrogen peroxide and further incubated for 4 h. The cells were then fixed and evaluated the cell viability by SRB assay.
+
+## MMP-2 inhibitory assay
+
+Human skin fibroblasts were seeded and incubated overnight. The culture medium was replaced with fresh medium without serum supplement. The greatest noncytotoxic concentration of samples was added and incubated for 72 h. The culture medium was collected to analyze the enzyme activity by SDS-PAGE zymography with gelatin as the substrate. The zymographic bands were determined with the Bio-Rad Gel Doc Imaging System. The percent of MMP-2 inhibitory activity was calculated in compared to solvent control.
+
+## Topical gel formulations
+
+Base gel composing of water, propylene glycol, glycerin, hydroxyethyl cellulose and liquid germall™ plus and PE gel consisting of 0.1% extract incorporated into base gel (data shown in Table B) were prepared. Both base and PE gels were performed the physicochemical properties, including pH, viscosity, and physical appearance, at initial and after stability test by 7 cycles of heating-cooling cycle.
+
+## Clinical assays
+
+## Ethical conduction
+
+The study protocol in healthy volunteers was followed the guidelines of Declaration of Helsinki and was approved by The Mae Fah Luang University Ethics Committee with registered approval no. REH-62117.
+
+## Volunteer recruitment
+
+Twenty healthy Thai volunteers aged 25–50 years old showing mild to moderate clinical signs of skin aging with no existing skin conditions and history of allergic reactions were screened to enroll according to the inclusion and exclusion criteria. All procedures were described to all volunteers, and the informed consent statements were signed prior to conducting the test.
+
+## Safety test
+
+The safety test was performed by a single closed patch application. The samples, including base gel, PE gel, and deionized water, were applied to the volar forearm of volunteers for 24 h. After patch removal, the skin reaction, which was assessed at 30 min and 24 h, was focused on degree of skin erythema and edema, and graded as following score: 0 = no reaction, 0.5 = very slight reaction (barely visible), 1.0 = slight reaction, 2.0 = obvious reaction, and 3.0 = significant reaction. The mean irritation index (MII) of each sample was calculated and degree of irritation was categorized based on the MII value as nonirritating (MII<0.2), slightly irritating (0.2≤MII<0.5), moderately irritating (0.5≤MII<1), and strongly irritating (MII≥1).
+
+## Analysis of clinical anti-skin aging efficacy
+
+Twenty healthy volunteers who had not shown skin reactions in safety test were included in a randomized, double-blind, placebo-control study. Regarding the inter-individual variability, all volunteers were randomly assigned to apply two formulations, base and PE gel, to each half of their faces twice daily after face cleansing in morning and evening for 84 consecutive days. During study, any skin treatment on treated areas was prohibited as well as smoking and liquor drinking. The tested skin was also protected against strong sun radiation and any skin insulting. All volunteers washed their faces and then rested for 30 min in a waiting room. The measurement was performed in the climate-controlled room at 20 ± 2 °C and 40–60% relative humidity. The tested skin was evaluated the CIE L∗a∗b∗ color system by Chromameter® CR 400 (Konica Minolta, Japan), the melanin index by Mexameter® MX 18, the skin elasticity by Dermalab® USB elasticity probe (Cortex Technology, Denmark), the skin hydration by Corneometer® CM 825, and the skin wrinkles (SEw) by Visioscan® VC 98 (Courage and Khazaka, Germany) at baseline and after 14, 28, 42, 56, 70, and 84 days of application. The comparison of clinical assessment was performed between baseline and the post-application evaluation and presented as the percent change. Upon the final assessment, all volunteers were requested to complete the questionnaires for subjective satisfaction assessment.
+
+## Statistical analysis
+
+Data were presented as means ± standard error of mean (S.E.) of three independent experiments. In vitro and cellular data were compared using one-way analysis of variance (ANOVA) and the least significant difference test (LSD), whereas clinical efficacy data were analyzed by one-way repeated measures ANOVA and Independent t-test. A p-value <0.05 was considered statistically significant.
+
+## Results and discussion
+
+## Preparation and standardization of extract
+
+TPC and in vitro assays.
+
+Table 1
+
+Parameter	PE extract	Standard	 	Total phenolic content (mg GAE/g extract)	673.96 ± 3.68	–	 	Antioxidant activity	 	 DPPH assay (IC50; μg/mL)	3.65 ± 0.27	Vitamin C: 2.98 ± 0.08∗	 	 ABTS assay (IC50; μg/mL)	2.83 ± 0.12∗	Vitamin C: 3.15 ± 0.05	 	 FRAP (mg FeSO4/mg extract)	9.08 ± 0.05	–	 	Anti-tyrosinase activity (IC50; μg/mL)	310.34 ± 3.84	Kojic acid: 30.82 ± 1.99∗∗
+
+∗ and ∗∗ indicate the significant difference at p-value<0.05 and 0.001, respectively.
+
+Amla branch extract was dark brown powder with an extraction yield of 10.40 ± 0.20% (w/w). TPC and analysis of phen olic profile presents in Table 1 and Fig. 1, respectively. Sinapic and ferulic acids were the major bioactive components in extract, along with the presence of eight minor phenolics. Since phenolic compounds play the main role in plant biological activities, the determination of phenolic content is an important criterion for plant quality. The study reported that TPC of different amla fruit cultivars are in the range of 239.6–274.3 mg GAE/100 g dry matter and the major phenolics in fruit extract are gallic and tannic acids. Interestingly, TPC and the major phenolics of branch extract were different from those of fruit extract. The variation in content and phenolic acids in plant may be influenced by the difference in genetic, maturity, stages and agronomic conditions, and activity of polyphenoloxidase enzyme among the plant cultivars.
+
+Sinapic acid, the major constituent, along with other phenolics in extract have reported the benefit effects on human health, including anti-carcinogen and anti-inflammation. Accordingly, the biological activities of branch extract against skin aging were performed.
+
+## In vitro assays
+
+Table 1 presents TPC and in vitro assays. Amla branch extract exhibited the potent free radical scavenging and the tyrosinase inhibitory activities. The ability of extract for combating radicals and inhibiting tyrosinase may be attributed to the phenolics. The study reported that plant antioxidant activity depends on TPC, and position and availability of free hydroxyl groups to scavenge radicals. Additionally, the high phenolic content is associated with strong antioxidant by electron transfer mechanism and tyrosinase inhibitory activity. Ferulic and p-coumaric acids have demonstrated to act as the competitive tyrosinase inhibitors. To investigate the factors affecting skin aging, including antioxidant, anti-melanogenesis, and MMP inhibition, the amla branch extract was evaluated the anti-skin aging activity in the cellular assays compared with sinapic acid, a major phenolic constituent.
+
+## Cellular assays
+
+## Cytotoxicity assay
+
+Since the cytotoxic concentration of treated samples influenced the anti-skin aging activity, the cytotoxicity assay was performed to obtain the noncytotoxic concentrations. Fig. 2 presents the viability of cells treated with extract, sinapic acid, theophylline, kojic acid, and vitamin C. The similar cell viability results were observed in B16F10 melanoma cells and human skin fibroblasts. The noncytotoxic concentrations of extract, sinapic acid, theophylline, kojic acid, and vitamin C, which demonstrated cell viability greater than 80%, were found in the range of 0.0001–0.1 mg/mL. The decreased cell viability was observed when treated with the increased concentration. The cytotoxic concentration of 1 mg/mL extract, sinapic acid, theophylline, and kojic acid resulted in the decreased cell viability to 16.67 ± 0.20, 7.24 ± 0.51, 67.04 ± 0.69, and 71.02 ± 1.69%, respectively, in B16F10 melanoma cells. For human skin fibroblasts, the cytotoxic concentration of 1 mg/mL extract, sinapic acid, and vitamin C treatment reduced the cell viability to 59.35 ± 3.48, 57.49 ± 0.93, and 75.23 ± 1.87%, respectively.
+
+The cytotoxicity of extract was in agreement with that of sinapic acid, a main component in extract. Sinapic acid and its derivatives have demonstrated the anticancer effect, while other phenolics in extract, including ferulic, p-coumaric, and gallic acids, have also reported to inhibit cell proliferation, particularly cancerous cells. The cytotoxicity of theophylline, kojic acid, and vitamin C, which were used as the controls in the further assays, was in agreement with previous studies. The extract, sinapic acid, and controls at noncytotoxic concentrations (0.0001–0.1 mg/mL), that demonstrated the cell viability greater than 80%, were further tested the anti-skin aging activities.
+
+## Analysis of anti-skin aging activities
+
+## Melanogenesis assay
+
+Fig. 3 presents the melanogenesis assay of extract and sinapic acid compared with theophylline and kojic acid. Due to the interference color of the brownish-red extract, at 0.01–0.1 mg/mL, in the end point measurement of melanin content analysis, so, only 0.0001 and 0.001 mg/mL amla branch extract were analyzed the effect on melanin content. The remarkable decline in melanin content and melanogenic enzyme activities was observed in a concentration-dependent manner. Theophylline stimulated the melanin content and enzyme activities, whereas kojic acid suppressed the pigment and enzyme activities. Regarding melanogenesis suppression, the activity of amla branch extract, sinapic acid and kojic acid was mediated through suppression of tyrosinase and TRP-2 activities. In addition, extract at the greatest tested concentration significantly suppressed the melanin content and the melanogenic enzyme activities greater than sinapic acid and kojic acid.
+
+Melanogenesis, a pigment biosynthesis in melanocytes, involves at least 3 melanogenic enzymes, including tyrosinase, TRP-1 and TRP-2. Tyrosinase is known as a key enzyme in the pathway. With aging, the irregular pigmentation is associated with the uneven distribution of pigment cells, greater α-dihydroxyphenylalanine (dopa) positivity in sun-exposed skin, a local loss of melanocytes, and a modification in interaction between melanocytes and keratinocytes. According to study results, melanogenesis suppression of extract may be attributed to the synergistic effect of phenolic acids. Sinapic acid slightly inhibits the enzymatic oxidation of l-dopa, whereas other phenolics, including ferulic, p-coumaric, and gallic acids, are reported to inhibit the melanogenic enzyme activities. Theophylline, a pigment stimulating agent, induces pigment by activation of cyclic adenosine monophosphate and increasing of dopa- and gamma-glutamyl transpeptidase-reactive cells, whereas kojic acid, a skin lightening agent, reduces pigment through complex formation of enzyme and inhibitor, resulting in enzyme malfunction.
+
+## Antioxidant assay
+
+To evaluate the protective effect of antioxidant against free radical-induced cytotoxicity, cells were treated with extract, sinapic acid, and vitamin C prior to induction of cell damage. Hydrogen peroxide is used to cause damage by cell membrane leakage and DNA damage. Fig. 4 demonstrates the antioxidant activity of extract, sinapic acid, and vitamin C compared with solvent control and oxidative control (H2O2). Cells treated with hydrogen peroxide (oxidative control) significantly decreased cell viability to 74.98 ± 0.99%, indicating cytotoxicity. In contrast, cells treated with antioxidants exhibited the greater cell viabilities than oxidative control. The cell viabilities of 0.01 mg/mL extract, sinapic acid, and vitamin C were 93.24 ± 0.88, 95.89 ± 6.52, and 93.48 ± 4.33%, respectively, which were comparable to solvent control.
+
+Currently, free radicals are associated with the causes of several disorders, including hyperpigmentation and skin aging. Free radicals, that are produced by endogenous metabolic processes and exogenous factors, such as sun irradiation and pollution, are largely attributed to a complex cascade of cellular oxidative damage. Strategies for manipulating the generated free radicals have been extensively studied. Antioxidant, one of several strategies, can deactivate and slow down the damaging reactions induced by free radicals. The ability of extract for radical scavenging, which was in agreement with in vitro assays, may be attributed to phenolic acids. Vitamin C, a known antioxidant, is mediated activity by reacting with aqueous peroxyl radicals and restoring the antioxidant properties of vitamin E.
+
+## MMP-2 inhibitory assay
+
+MMPs, the zinc-dependent endopeptidases, can degrade extracellular matrices and lead to the turnover and remodeling of tissue. In aging skin, the increased expression of MMPs results in the breakdown of fibrils, including collagen, gelatin, and elastin, and subsequently causes skin laxity and wrinkles. Among several classes of MMPs, MMP-2 takes its role in cleavage of dermal extracellular matrices, including basement membrane glycoproteins and proteoglycans. As shown in Fig. 5, amla branch extract exhibited the greatest MMP-2 inhibition compared to sinapic acid, and vitamin C.
+
+The MMP deactivation is associated with specific zinc chelating agent at enzyme active site as well as non-specific inhibiting by natural substances, including plant polyphenols and terpenoids. The enzyme suppression of extract may be obtained from high phenolic content. The anti-inflammation and antioxidant of sinapic acid together with other phenolics, including quercetin, ferulic, p-coumaric, and gallic acids, are associated with the inhibition of MMP gene expression, resulting in prevention of enzyme substrate.
+
+## Topical gel formulations
+
+As amla branch extract exhibited several in vitro and cellular anti-skin aging effects, the topical gels, including base and PE gels, were prepared. For concentration of extract incorporated into topical formulation, it was the extrapolated value from the greatest noncytotoxic concentration. In cytotoxicity assay, the cells were directly exposed to the tested substance, but the percutaneous absorption would influence the topically applied formulation. Many factors affecting percutaneous absorption of substances, including base formulation, physicochemical properties, skin application sites, population variability, and skin surface conditions, are taken into consideration, thus, the extrapolated concentration of amla branch extract would be in the range of 0.05–0.1%. The previous study reported the extrapolated in vitro noncytotoxic concentration (0.1 mg/mL) to the relevant concentration (0.1 and 0.2%) added into cosmetic product is the safe concentration without induction of skin irritation in the clinical study. So, 0.1% was selected to add in the gel preparation.
+
+Base gel was a colorless and viscous formulation, whereas PE gel was a slightly turbid, light brown, and more viscous formulation. The pH of PE gel (5.10 ± 0.10) was slightly less than base formulation (6.40 ± 0.10), owing to acidic characteristics of amla branch extract. After the completion of heating-cooling cycle, both formulations were observed the slight changes in physicochemical properties but were stable without phase separation (data shown in Table C). The chemical stability of extract was performed in the aqueous solution by measurement of TPC at initial and after 7 cycles of heating-cooling cycle. The decreased TPC of extract was observed but appeared to be the non-significant change (p-value = 0.33) compared to the initial content (data not shown). This result indicated the stable phenolic contents in extract over time.
+
+## Clinical assays
+
+## Safety test
+
+The safety test was performed in 20 female volunteers by a single closed patch test. During 24 h of patch application and after patch removal, all volunteers did not report and show any sign accompanied by skin erythema and edema on all treated areas. The results indicated that base and PE gels were nonirritating products with MII value of 0.
+
+## Analysis of clinical anti-skin aging efficacy
+
+To investigate clinical efficacy, 20 female volunteers aged 25–50 years were enrolled in the study. According to the different ages of included volunteers, the analysis of clinical data was classified into 2 groups, including mild aging and moderate aging. The mild aging group was recruited 10 volunteers aged 25–29 years (average age 25.60 ± 0.64 years), whereas the moderate aging group was included 10 volunteers aged 30–50 years (average age 40.20 ± 2.34 years). The non-invasive instruments were employed to determine effects of gel application at baseline, and post-application at 14, 28, 42, 56, 70, and 84 days. Throughout the study, all volunteers did not report any adverse events, confirming the safety of base and PE gel. Clinical efficacy and subjective satisfaction assessment after base and PE gel treatment in the mild and moderate aging groups are shown as percent change in Fig. 6. The skin measurement in clinical anti-skin aging efficacy presents in Table D.
+
+## Skin color
+
+Chromameter® CR 400 was used for skin color assessment. The measured L∗a∗b∗ values, which indicated the skin lightness, red/green component, and blue/yellow component, respectively, were converted into the individual typology angle (ITA°), an index for determining overall skin color degree of a subject. The ITA° values in both mild and moderate aging groups at baseline were not different. The ITA° values indicated the tan to intermediate skin color in the included volunteers. The greater ITA° value, showing the lighter skin color, was observed after treatment with base and PE gels for 14 days in both mild and moderate aging groups. At the completion of study, the increased ITA° was greater when treated with PE gel in both aging groups, but there was no statistical difference.
+
+## Skin pigment
+
+The baseline melanin indexes of volunteers included in the mild and moderate aging groups were not different. According to Fitzpatrick skin type, the skin color of volunteers was classified as skin type III. After application of base and PE gels, a decrease in melanin indexes was observed in the mild and moderate aging groups. Compared to baseline, PE gel significantly reduced the skin pigment in both aging groups, but the effect was found in the moderate aging group in the shorter time of application (28 days, p = 0.031) compared with the mild aging group (84 days, p = 0.018). At the completion of study, PE gel significantly decreased skin pigment greater than base gel (p = 0.048).
+
+## Skin elasticity
+
+The skin elasticity analyzed by Dermalab® USB elasticity probe measures the retraction time after skin stretched by pressure within the vacuum chamber in the device. The improved skin elasticity corresponds to the shorter retraction time. Among mild and moderate aging groups, the retraction times at baseline were significantly different, owing the aging characteristics of volunteers. Compared to baseline, PE gel significantly shortened the retraction times, resulting in the enhanced skin elasticity after 14 (p = 0.036) and 70 (p = 0.019) days of application in the mild and moderate aging groups, respectively. Base gel demonstrated the change in retraction times, but there was no significant difference. The significant improvement in skin elasticity after PE gel treatment was found after 28 days of application in both mild (p = 0.016) and moderate (p = 0.035) aging groups.
+
+## Skin wrinkle reduction
+
+Skin wrinkle (SEw) values determined by Visioscan® VC 98 in mild and moderate aging groups at baseline were not different. After treatment with base and PE gels, the decrease in skin wrinkles was observed. The significant skin wrinkle reduction was found after 84 days of PE gel treatment in the mild aging group. At the completion of study, the skin wrinkle reduction in PE gel were greater than base gel, but there was no significant difference.
+
+## Skin hydration
+
+Skin hydration values measured by Corneometer® CM 825 in the mild and moderate aging groups at baseline were not different. The improved skin hydration in both mild and moderate aging groups were observed when treated with base and PE gels. The significantly increased skin hydration was found only in the moderate aging group after treatment with base and PE gels for 28 (p = 0.032) and 14 (p = 0.002) days, respectively. There was no significant difference in skin hydration among two formulations.
+
+## Subjective satisfaction assessment
+
+After completion of study, the 5-point scale questionnaires of subjective assessment were completed by volunteers to compare the satisfaction on base and PE gels. The results showed that the overall satisfaction scores for PE gel were 4.00 ± 0.26 and 4.30 ± 0.21 in the mild and moderate aging groups, respectively. The satisfaction scores for base and PE gels were comparable in the mild aging group, whereas those were different in the moderate aging group. The skin brightening score for PE gel in this group was significantly greater than base gel (p = 0.026). The satisfaction scores for other parameters after PE gel treatment were greater than that of base gel treatment, but there was no significant difference. However, the slight difference in the overall satisfaction score among base and PE gels may be due to the slight changes in skin conditions that were unnoticeable by volunteers’ perception.
+
+According to clinical assessment, several non-invasive instruments were employed to evaluate the anti-skin aging efficacy of prepared formulations. Skin color was determined by 2 devices, including Chromameter® CR 400 measured by the CIE L∗a∗b∗ color system and Mexameter® MX 18 measured by the narrow-band simple reflectance meter. The strong correlation between ITA° and melanin indexes have been reported to assess the skin pigmentation. The greater ITA° and less melanin indexes than baseline after application of PE gel in both mild and moderate aging groups indicated the lightening skin color. Additionally, volunteers in the moderate aging group significantly noted the change in skin color after PE gel application, thereby leading to the greater skin brightening score than base gel in the subjective assessment. The skin lightening effect in clinical study was in accordance with in vitro anti-tyrosinase and cellular anti-melanogenesis effects. According to literature, the aging skin is associated with the loss of skin hydration and elasticity as well as the appearance of skin wrinkles and deep furrows. The determination of skin elasticity, wrinkles and hydration in clinical study was performed to investigate the anti-skin aging efficacy of PE gel compared to base gel. The improvement in skin elasticity, wrinkles and hydration after PE gel treatment was observed, indicating the younger skin properties. The clinically relevant improvement of skin elasticity and wrinkles were associated with the strong antioxidant and the MMP inhibitory activities of extract in vitro and cellular assays. Sinapic acid, a major component, together with other phenolic acids in extract may synergistically act on the anti-skin aging effects. The significantly increased skin hydration after treatment with base and PE gels was found only in the moderate aging group. Since dry skin is a prominent clinical manifestation of skin aging, the application of moisturizing product would make an effort to moisturize the skin. The similar skin hydration effect after treatment with base and PE gels may be attributed to the incorporation of humectants, including propylene glycol and glycerin, in the formulation.
+
+## Conclusions
+
+Amla branch extract consisted of a variety of phenolics, mainly sinapic and ferulic acids, demonstrated the biological activities in vitro, cellular, and clinical assays against skin aging. The viabilities of cells treated with 0.1 mg/mL extract, the greatest noncytotoxic concentration, were 91.21 ± 3.33 and 89.98 ± 2.11% in B16F10 melanoma cells and human skin fibroblasts, respectively. The in vitro and cellular anti-skin aging results, including antioxidant, anti-melanogenesis, and MMP-2 inhibitory activities, were strongly associated with the improved skin conditions in clinical trial. The lightening skin color, the enhanced skin elasticity and hydration, and the reduced skin wrinkles after PE gel application were correlated to younger skin properties. The study results suggested that amla branch can be a potential ingredient for utilization in anti-skin aging products.

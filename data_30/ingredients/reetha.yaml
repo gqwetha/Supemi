@@ -1,0 +1,54 @@
+id: reetha
+common_names: [Reetha, Soapnut]
+botanical_name: Sapindus mukorossi
+ingredient_type: cleanser_clay
+traditions:
+  - people_or_region: Sri Lanka, traditional and Ayurveda practitioners
+    practice: Soapnut fruit made into a paste to cleanse the scalp and hair.
+    source_id: shared_gamage-sri-lanka-survey_2021
+claims:
+  - goal: cleansing
+    finding: A review describes the saponins in the soapnut fruit as natural surfactants that remove sebum and oil from hair as well as synthetic surfactants do.
+    evidence: lab_or_animal_only
+    source_id: reetha_sang-tropical-herbs_2023
+preparation:
+  - Mix soapnut powder with warm water into a smooth paste.
+  - Work the paste into wet scalp and hair, then rinse it out well.
+rules:
+  routine_steps: [cleanse]
+  max_per_week: 1
+  minutes: 10
+  note: Wash once a week or every other week.
+  source_ids: [shared_aad-black-hair-tips]
+cautions:
+  patch_test: true
+  notes:
+    - text: Keep out of eyes.
+    - text: Do not breathe in the powder. A worker who ground soapnut at work developed an allergy to it.
+      source_id: reetha_merget-occupational-allergy_2021
+    - text: The search found no skin safety study of soapnut with a free full text. Do a patch test first.
+sources:
+  - source_id: shared_gamage-sri-lanka-survey_2021
+    used_for: [tradition]
+    passages:
+      - |-
+        Table 2 row: Sapindus mukorossi, "Soap nut", Sinhala name "Gas penela", part used "Fruit", category H, use HCL (scalp and hair cleansing), prepared as PA (paste).
+  - source_id: reetha_sang-tropical-herbs_2023
+    used_for: [research]
+    passages:
+      - |-
+        Acacia concinna, Camellia oleifera, and Sapindus mukorossi consist of natural surfactants. These natural surfactants can cleanse and remove sebum and oil from hair as effectively as synthetic surfactants.
+      - |-
+        The fruit pericarp is rich in saponins (10–11 %) [17], which are well known for surface activity, detergency, and lathering effect.
+  - source_id: reetha_merget-occupational-allergy_2021
+    used_for: [safety]
+    passages:
+      - |-
+        The oil fruits (soapnuts) were delivered pressed (so-called mocha, saponin crude) and ground by the worker.
+      - |-
+        A diagnosis of occupational allergy due to quillaja bark and soapnut was made.
+  - source_id: shared_aad-black-hair-tips
+    used_for: [frequency]
+    passages:
+      - |-
+        Wash your hair once a week or every other week. This will help prevent build-up of hair care products, which can be drying to the hair.

@@ -1,0 +1,20 @@
+id: rice_water_rinse
+name: Rice water rinse
+routine_steps: [hydrate]
+ingredients:
+  - {entry_id: rice_water, label: uncooked rice, amount: 0.25, unit: cups}
+  - {entry_id: water, label: water, amount: 1.25, unit: cups}
+measure: {amount: 0.25, unit: cups}
+equipment: [measuring_cup, mixing_bowl_and_spoon, strainer_or_cloth, glass_jars_with_lids]
+method:
+  - Measure 1 quarter cup of rice and 5 quarter cups of water into the bowl.
+  - Stir the rice in the water for 3 minutes.
+  - Strain the water into a jar, and keep the rice for cooking.
+  - After washing, pour the rice water over the hair, work it through, then rinse it out well.
+prep_minutes: 5
+use_minutes: 5
+shelf_life_days: 3
+storage: Keeps up to 3 days in the fridge in a closed jar. Throw it out if it smells sour or looks cloudy.
+max_per_week: 1
+amount_basis: sourced
+source_ids: [rice_inamasu_2010, shared_aad-black-hair-tips]

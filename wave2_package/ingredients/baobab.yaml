@@ -1,0 +1,29 @@
+id: baobab
+common_names:
+- baobab oil
+botanical_name: Adansonia digitata
+ingredient_type: carrier_oil
+preparation:
+- Smooth a few drops over damp hair after washing to seal in moisture.
+rules:
+  routine_steps:
+  - seal
+  max_per_week: 7
+  minutes: 5
+  note: As needed between washes (Mayo 2021, community practice).
+  source_ids:
+  - shared_mayo-callender-traction_2021
+cautions:
+  patch_test: true
+sources:
+- source_id: almond_cir_2017
+  used_for:
+  - safety
+  passages:
+  - 'Table row: 100% Adansonia digitata seed oil, 107 subjects, HRIPT: Not a dermal irritant or sensitizer'
+  - The Panel concluded that the 244 plant-derived fatty acid oils included in this review are safe in the present practices of use and concentration described in this safety assessment.
+- source_id: shared_mayo-callender-traction_2021
+  used_for:
+  - frequency
+  passages:
+  - Process of applying a pomade or oil to the scalp after washing hair and throughout the week

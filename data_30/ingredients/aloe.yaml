@@ -1,0 +1,41 @@
+id: aloe
+common_names: [Aloe vera]
+botanical_name: Aloe barbadensis
+ingredient_type: herb
+traditions:
+  - people_or_region: Sri Lanka, traditional and Ayurveda practitioners
+    practice: Aloe leaf gel used against hair fall and dandruff.
+    source_id: shared_gamage-sri-lanka-survey_2021
+preparation:
+  - Cut a leaf and stand it cut side down until the yellow latex drains out.
+  - Scoop out only the clear inner gel.
+  - Smooth the gel onto damp hair, then seal with a carrier oil. Oil and gel separate. Mix them in the palm just before use, and never store them mixed in a jar.
+rules:
+  routine_steps: [condition]
+  max_per_week: 1
+  minutes: 10
+  note: On wash day, in place of or after a conditioner.
+  source_ids: [shared_aad-black-hair-tips]
+cautions:
+  patch_test: true
+  notes:
+    - text: The yellow latex just under the leaf skin contains anthraquinones, which react with sunlight on the skin. Use only the clear inner gel.
+      source_id: aloe_cir_2007
+sources:
+  - source_id: shared_gamage-sri-lanka-survey_2021
+    used_for: [tradition]
+    passages:
+      - |-
+        Table 2 row: Aloe vera, Sinhala name "Komarika", part used "Leaf gel", categories S and H, uses including HF (hair fallen) and DN (dandruff), prepared as GE (gel).
+  - source_id: aloe_cir_2007
+    used_for: [safety]
+    passages:
+      - |-
+        The pericyclic cells produce a bitter, yellow latex containing a number of anthraquinones, phototoxic compounds
+      - |-
+        The CIR Expert Panel concluded that Aloe Barbadensis Flower Extract, Aloe Barbadensis Leaf, Aloe Barbadensis Leaf Extract, Aloe Barbadensis Leaf Juice, Aloe Barbadensis Polysaccharides, and Aloe Barbadensis Leaf Water are safe as cosmetic ingredients in the practices of use and concentrations as described in this safety assessment, if anthraquinone levels in the ingredients do not exceed 50 ppm.
+  - source_id: shared_aad-black-hair-tips
+    used_for: [frequency]
+    passages:
+      - |-
+        Use conditioner. Use conditioner every time you wash your hair.

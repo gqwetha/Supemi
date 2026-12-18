@@ -1,0 +1,27 @@
+id: henna_paste
+name: Henna paste
+routine_steps:
+- condition
+ingredients:
+- entry_id: henna
+  label: pure henna leaf powder
+  amount: 0.5
+  unit: cups
+- entry_id: water
+  label: warm water
+  amount: 0.5
+  unit: cups
+equipment:
+- measuring_cup
+- mixing_bowl_and_spoon
+method:
+- Mix the powder with warm water into a thick paste.
+- Apply to clean hair, leave on, then wash out.
+prep_minutes: 5
+use_minutes: 30
+shelf_life_days: 0
+storage: make fresh, use the same day
+max_per_week: 1
+amount_basis: community_practice
+source_ids:
+- shared_zaid-west-bank-survey_2017

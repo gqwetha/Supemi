@@ -1,0 +1,142 @@
+Source: Dias MFRG et al. 2021. Hair Cosmetics for the Hair Loss Patient. Indian Journal of Plastic Surgery.
+Link: https://pmc.ncbi.nlm.nih.gov/articles/PMC8719955/
+
+Hair Cosmetics for the Hair Loss Patient
+
+Medical professionals that treat patients with alopecia usually lack knowledge about hair cosmetics. Trichologists focus on hair cycling and growth problems and not on the hair shaft integrity. This may lead to abandon of the use of the prescribed treatment, such as topical minoxidil or to inadequate traumatic grooming habits that may jeopardize hair follicle health. Shampoos, hair dyes, and hair-straightening products may alter hair fiber structure, remove lipids, and elude protein. Hair procedures such as hair dying and straightening have side effects and health concerns, especially for pregnant women or sensitive hair and scalp patients. Hair breakage, follicle traction, frizz, contact dermatitis, and mutagenicity are possible side effects of hair cosmetics misuse. The proper use of hair care products may help to increase patients' adherence to alopecia treatments and avoid health problems related to inadequate application of hair cosmetics and procedures.
+
+## Introduction
+
+Hair loss is a complex problem that causes great concern and emotional distress. The incorrect use of topical hair loss treatments may contribute to color fading and poor hair manageability that may lead to patients' dissatisfaction and loss to follow-up. Appropriate education about the correct use of hair care products and grooming is essential to help patients' adhere to alopecia treatment and posttransplantation hair care recommendations. This article aims to provide an overview of hair cosmetics to equip medical professionals better to advise alopecia patients on achieving the best possible hair and scalp health.
+
+## Hair Structure
+
+## The Cuticle
+
+Hair fibers contain a thick protective, chemically resistant cover called a cuticle. It consists of flat overlapping scale-like structures that surround the central fiber core with the function of protecting the cortex from external environmental damage. The human cuticle is around 6 to 8 layers thick and consists of keratin protein, structural lipids, and high sulfur keratin-associated proteins (KAP).  Caucasians and Asians have more layers than individuals of African descent.
+
+The 18-methyl eicosanoic (18-MEA) acid is located at the cuticle-cuticle cell (CMC), attached to ultrahigh sulfur protein. The 18-MEA is responsible for hair hydrophobicity which is important to hair manageability, integrity, and protein protection.  The loss of 18-MEA caused by alkaline chemical treatments, such as dying and hair straightening is the most common cause of hair damage.
+
+## The Cortex
+
+The cortex accounts for the majority of the hair fiber mass (75%) and plays a significant role in determining intrinsic strength. There is less cysteine in the cortex than in the cuticle. The α-helix is held coiled by chemical forces such as ionic forces, hydrogen bonds, Van der Waal forces, and disulfide bonds. The helical structure is responsible for elasticity and hair strength.
+
+## Hair Care and Products
+
+## Shampoos
+
+Shampoos are products that primarily aim to clean the scalp. Shampoos are often composed of 10 to 30 ingredients, including cleansing agents, also known as surfactants ( Table 1 ), conditioning agents, pH adjusters, fragrances, and other additives.
+
+Classification of surfactant and hair types
+
+Classification of the surfactants	 	Charge	Ingredients	Product type	Hair type	 	Anionic	Ammonium lauryl sulfate, sodium laureth sulfate, sodium lauryl sarcosinate, sodium myreth sulfate, sodium pareth sulfate, sodium stearte, sodium lauryl sulfate, α-olefin sulfonate, ammonium laureth sulfate	Sulfate shampoo and clarifying shampoo	Oily hair, Asian hair	 	Cationic	Trimethylalkylammonium chlorides and the chlorides or bromides of benzalkonium and alkylpyridinium ions	Used in combination with other surfactants as an antistatic agent	All types of hair	 	Nonionic	Fatty alcohols, cetyl alcohol, stearyl alcohol, cetostearyl alcohol, and oleyl alcohol	Cowash	African hair; severely damaged hair	 	Amphotheric	Alkyl iminopropionates and (amido) betaines and cocobetaine	Sulfate-free shampoo	Chemical treated hair; infants
+
+Sulfate free, cowash, and no poo are recently introduced concepts of hair washing, targeting sensitive hair regimens as well as hair of African descent.
+
+Cowashing refers to washing the hair with a nonionic surfactant. It is thought to gently cleanse the hair and scalp while maintaining moisture.  Sulfate-free (low-poo) and cowash products prevent the excessive removal of the natural lubrication of the hair shaft and excess water loss, but they do so via different mechanisms.  While the cowash uses nonionic surfactants, such as cetyl alcohol, low poo is the same as sulfate-free shampoo and uses amphoteric surfactants such as cocobetaine or quaternary ammonium salts.  An exclusively cowashing routine needs a clarifying (sulfate) shampoo every 15 days to avoid buildup.
+
+The “no poo” technique refers to washing the hair with baking soda, apple vinegar, or just water.   This technique does not provide a proper cleansing of the scalp and there are currently no reports of its efficacy.
+
+Extremely damaged hair or sensitive, dry post–hair-implantation scalp may also benefit from the hair routine previously detailed, especially the sulfate-free shampoos ( Fig. 1 ).
+
+## Antidandruff Shampoos
+
+Alopecia conditions may be associated with scalp bacterial and fungal dysbiosis and a medicated shampoo with ketoconazole, salicylic acid, climbazole, or coaltar may help to maintain a healthy scalp microbiome    and treat seborrheic dermatitis.  As most dermatologist-prescribed shampoos have a pH higher than baseline scalp (5.5) and hair shaft pH (3.67),  patients commonly complain of hair stiffening or drying when using them. If the prescription of an alkaline shampoo is necessary, the application of a low pH conditioner after shampooing may restore the net electrical charge and minimize frizz, stiffness, and dullness  ( Fig. 2 ).
+
+## Conditioning Agents
+
+The application of hair conditioners aims to reduce hair weathering and damage by lowering interfiber friction, reducing combing forces, neutralizing the negative charge of the hair fiber, and restoring hydrophobicity. Examples of conditioning agents include polymers, oils, hydrolyzed amino acids, and cationic molecules     ( Fig. 3 ).
+
+## Hydrolyzed Proteins
+
+Hydrolyzed amino acids are protein-derived substances that result in temporary increase in hair strength and hydrophobicity.      Hydrolyzed amino acids are derived from animal or vegetable sources and are efficient hair restorers and natural moisturizers.
+
+Protein hydrolysates consist of positively charged amino acids with low molecular weight, usually under 1,000 Da. These proteins are capable of reaching the deep cortex, neutralizing the negatively charged net on the entire fiber, and promoting surface coating.   The incorporation of hydrolyzed amino acids is more efficient with heat, leading to a more stable and complete deposition at the cuticle cell membrane complex.
+
+## Oils
+
+Vegetable oils have long been used to improve hair lubrication and manageability.   A recent study investigating the effect of mineral oil, sunflower oil, and coconut oil on preventing hair damage concluded that coconut oil was the only oil that reduced protein loss for both damaged and undamaged hair, when used as a pre- and postwash agent. Coconut oil contains lauric acid, which has a high affinity for hair proteins, and a low molecular weight, allowing the oil to penetrate to the cortex.   Another common oil in hair formulations is castor oil that is extracted from the seeds of the Ricinus communis plant. The oil is rich in ricinolein, a monounsaturated fatty acid that allows it to act as moisturizer. Argan oil has a high tocopherol and polyphenol content as well as a high antioxidant capacity; however, its use as Moroccan oil for hair conditioning lacks scientific data.   Silicone-free products use vegetable oils instead of silicones, with a minor hair smoothing effect.
+
+The application of virgin oil directly to hair requires caution as it may trigger a hair matting condition of unknown mechanism known as plica polonica.
+
+## Silicones
+
+Silicones are heat-resistant hybrid polymers derived from silicon dioxide present in beach sand.  Silicones are used in shampoos and conditioners and they differ on deposition and solubility in water.  These compounds can increase hair body, protect the hair shaft from chemical and environmental damage, and improve hair hydrophobicity and shine. Some silicones have positively charged polar sites to better attach to the negatively charged hair surface and enhance deposition on chemically treated hair.
+
+Water-insoluble silicones cannot be combined with cowash products due to their great deposition under the scales, resulting in accumulation of residues that impair hair manageability
+
+Silicone oils protect the hair by coating the shaft with easily-to-spread thin films. Silicones are globally referred to as thermoactive heat protectors and there is scientific evidence to confirm this statement.
+
+## Deep Conditioners and Leave-on Products
+
+Protein hydrolysates, silicones, vegetable oils, and cationic surfactants are frequently found in deep conditioners and leave-on products. Deep conditioners are usually left on the hair for at least 10 minutes and may include the additional application of heat with a hairdryer or hot towel.  The added heat helps to lift cuticle scales and causes swelling of the hair shaft, allowing deeper penetration of conditioning agents
+
+## Hair Cosmetics and Topical Minoxidil
+
+Though hair stiffness is a common complaint among patients using topical minoxidil, data about minimizing this cosmetic effect are lacking. The stiffening is possibly due to extraction of cuticle free lipids by the alcohol in minoxidil or by the deposition of the formula components themselves under the cuticle scales.
+
+In this author's experience, the application of leave-on products rich in vegetable oils and/or soluble silicones directly to the hair fiber surface prior to the use of topical minoxidil may provide a physical barrier that prevents the absorption of the topical agents by the fiber. The combination of both products can be easily shampooed off each morning. The combination of topical minoxidil with cowash and dry shampoos may increase residue deposition.
+
+Oral minoxidil is a possible substitute for topical minoxidil; however, additional studies are needed to ensure its benefit, safety, and efficacy.
+
+## Hair Dyes
+
+Many patients with alopecia have a desire to dye their hair.  Hair dyes can be classified as temporary, semipermanent, demipermanent, or permanent.
+
+Temporary dyes are water-soluble high-molecular-weight products available as gels, mousses, and sprays that are easily removed by shampooing. Because they do not penetrate the cuticle layer they are safer for sensitive hair.
+
+Semipermanent dyes are low-molecular-weight products that do not require any oxidation for their coloring action. They last for around eight washes and are minimally damaging to the hair shaft. Of note, they can only darken the hair to up to 3 shades.
+
+Demipermanent hair dyes are similar to semipermanent dyes as they do not contain ammonia or ethanolamine, but have a low concentration of hydrogen peroxide (2%). These products usually remain present for 10 to 12 shampoos.
+
+Permanent dyes are the most effective for coloring gray hair.  Permanent dyes cannot be washed out by shampoos or topical minoxidil, but slowly fade from weather oxidation. The permanent dyeing is an oxidation reaction that allows the pigments to get inside the cortex and add color to each hair shaft. The oxidation reaction requires the combination of para dyes, including paraphenylenediamine (PPD), paratoluenediamine, and paraaminophenol, known as the primary intermediaries, with hydrogen peroxide.  PPD is responsible for pale shades and aminophenol is responsible for dark shades.
+
+To overcome the cuticle and reach the cortex, the product must have an alkaline pH able to open the scales. Most often, the permanent dyes use ammonia or ethanolamine to increase the pH. Both substances remove the natural cuticle lipid, 18-metil eicosanoic acid, which confers hydrophobicity to the fiber. Therefore, although permanent dye provides a desired long-lasting effect, it also causes more hair damage compared with nonpermanent dyes.
+
+## Hair Bleaching
+
+The primary purpose of bleaching human hair is to lighten the natural color of the hair. The bleaching process occurs in the pH range of 8 to 10 and needs ammonia or ethanolamine and hydrogen peroxide to occur. This process causes significant damage to hair.
+
+The lighter the shade of hair, the higher the levels of ammonia and hydrogen peroxide needed. Bleaching is also required for permanent hair dyes, even when only small color increment changes are desired. The process of bleaching removes the 18-MEA and the hydrophobic surface barrier, lowering the isoelectric point of hair. Chemical bleaches weaken the cell membrane complex and oxidize cysteine residues, effectively dissolving proteins in regions rich in cysteine and leading to cuticle scale lifting as well as protein loss.
+
+Patients with alopecia or sensitive hair should be counseled to avoid bleaching.
+
+## Hair Straightening
+
+The hair keratin molecule is held together by weak forces like hydrogen bonds, strong forces like disulfide bonds, and Van der Waals forces.  Each cysteine amino acid is connected to another cysteine of the neighboring keratin molecule forming a disulfide bond (S-S).  Ammonium thioglycolate can break disulfide bonds (S-S) of the cysteine amino acid in the keratin molecule, separating the two strands of keratin and weakening the hair. The hair is then rebounded to a straight shape by firmly pressing it with a flat-iron. To stop the reaction, a lotion containing hydrogen peroxide is added to the hair to reconstitute the S-S.
+
+Hydroxide relaxers act differently, though also at the same S-S of the cysteine residue. They break S-S by removing one atom of sulfur from the S-S, thereby converting it into a lanthionine bond in a process called lanthionization.   Side effects of chemical relaxers are protein loss and decreased hydrophobicity   ( Figs. 4 and 5 ).
+
+Formaldehyde is a chemically organic product, most used in the cosmetic industry in a concentration of 0.2% as a preservative and 5% as a nail hardener with no hair smoothing effect.   Although forbidden by global health agencies, application of high levels of formaldehyde is a popular hair smoothing procedure known as the Brazilian keratin treatment (BKT).  In BKT products, the formaldehyde binds to the keratin molecule at the water-hydrogen-broken-bridge sites, promoting crosslinking of the molecules. The procedure provides smoothing of the cuticles, shine, and frizz control. It is distinct from the chemical relaxers discussed earlier and is compatible with highlighted hair.  Newer products that contain formaldehyde releasers, such as methylene glycol and glyoxylic acid, are still not authorized by global health agencies. The formaldehyde releasers are activated by heat, usually from a flat iron, which causes dehydration of the molecule and formation of formaldehyde, glyoxylic acid, and glyoxiloyl carbocysteine.  The flat iron is applied at a temperature of 230° 15 to 20 times on the same hair strand and may cause protein loss and hair degradation if the hair is already damaged.
+
+## Hair Cosmetic Adverse Reactions
+
+Lucca et al  described that 27% of adverse reactions related to cosmetics are due specifically to hair cosmetics. Hair sprays and hair coloring products are associated with lung damage, while shampoos are related to hair frizz and dryness with no scalp symptoms reported.  Malkani et al concluded that long-term use of hairstyling procedures is related to hair damage, but not to hair loss.  Shetty at al reported that women who underwent repeated chemical hair relaxing were more prone to present with frizzy hair, dandruff, thinning and weakening of the hair, hair loss, greying of hair, and split ends.
+
+There is a concern regarding the relationship between the use of hair coloring and hair straightening and a higher risk of malignancy.  Personal use of hair dyes was associated with a nonstatistically significant risk of leukemia.  The authors found that increased risk was associated with the use of dark shade hair pigments for 15 years or more, as well as with cigarette smoking.  Takkouche et al did not find any association between breast cancer and the use of hair dyes, but Gere et al reported an 18.8% increased risk of future development of breast cancer among hair dye users. The authors suggest a maximum concentration of 2% of PPD, as recommended by the Scientific Committee on Consumer Safety of the European Commission.   Contact dermatitis is another possible side effect of the hair dyes  and PPD is the most common contact sensitizer.   Alternative hair-dye products may contain paratoluenediamine sulfate (PTDS) as a PPD substitute (PPD-free products). Only around 57% of patients allergic to PPD are able to tolerate PTDS.
+
+Kraeling et al reported that lawsone could be absorbed through the skin with mutagenic concerns and should be avoided during pregnancy and lactation.
+
+In 2010, aromatic amines and organic dyes were evaluated by the International Agency of Research on Cancer (IARC). They concluded that there is a higher carcinogenic risk to hairdressers, but not to personal users.
+
+Parabens, phthalates, and toluene are considered possible endocrine-disrupting chemicals associated with precocious puberty, higher risk of breast cancer, and obesity. Therefore, the use of hair dyes in children or pregnant women is not recommended.
+
+Cases of neonatal medulloblastoma and cardiac malformations were also associated with the use of maternal hair dyes.    A Brazilian study, in 2013, associated the development of early-age leukemia to exposure to hair dyes and hair-straightening cosmetics by the pregnant women.
+
+Formaldehyde is a possible carcinogenic substance that can cause contact dermatitis, eye irritation, pain, tearing, blurred vision, and asphyxiation.  Long-term inhalation can cause respiratory tract and central nervous system malignancies.  Gavazzoni et al reported the development of eczema-like psoriasiform lesions, located on the scalp of BKT users, suggesting a drug reaction phenomenon possibly from formaldehyde absorption.
+
+## Post–Hair Transplantation Recommendations
+
+After hair transplantation, it is essential to follow the surgeon's postoperative instructions to promote the fastest healing possible. Recommendations for washing the hair for the first time may vary from 2 to 4 days after surgery and may include instructions to avoid direct exposure of the scalp to pressurized water. Following hair transplantation, regular use of the proper shampoo may result in reduction of scabbing and erythema. After the swelling and redness of the acute postoperative phase have subsided, the patient should be prepared to initiate a new routine of hair care. During washing, the use of sulfate-free shampoos with caution is recommended. The frequency of shampooing can be daily or every other day, depending on scalp oil content and amount of sweating. Schweiger et al described and encourage the use of a mild surfactant shampooing regimen.
+
+Traction alopecia is a possible complication of a long-term use of inflammatory hair grooming habits such as braids, extensions, dreadlocks, ballerinas' buns, and religious practices, such as those in Sikhism. It is recommended that newly transplanted hair be handled with extreme care, avoiding traction and excess of rubbing while washing and combing ( Table 2 ).
+
+Recommended routine for post hair transplant
+
+Post hair transplant care	 	• The use of sulfate-free shampoo is recommended.• Avoid direct exposure of the scalp to pressurized water and do gently apply shampoo and conditioner.• Prefer nonpermanent hair dyes.• Avoid BKT or hair-straightening procedure.• Avoid hair bleaching.• For sebderm (dandruff) treatment, use low-pH sulfate-free shampoo associated with antifungal agent.• Before applying topical minoxidil, protect the hair shaft with leave-on product containing vegetable oils, soluble silicones, and hydrolyzed amino acids.• Shampoo every day or every other day.• Use deep cleansing shampoo every 15 days.• Virgin vegetable oils should not be applied directly to the scalp.• Hair dryers and hot iron should be avoided at the site of the transplant or applied with caution.
+
+## Conclusions
+
+Among the available hair relaxers, thioglycolate is the best option as it minimizes protein loss. Hairdryers and flat irons should be used with care as far as possible from the scalp skin. Hair stiffness caused by the use of topical lotions, such as minoxidil, can be mitigated if applied directly to the scalp and in combination with a leave-on product containing soluble silicones and vegetable oils. If the hair becomes dull with excessive residue, a clarifying shampoo should be used every 15 days. It is important that clinicians educate hair-transplant patients about the safe hair care routine that will follow the surgery. In the authors' experience, a safe routine consists of daily shampooing with sulfate-free products, followed by conditioning rinsing creams rich in hydrolyzed amino acids, vegetable oils, and water-soluble silicones. If dying the new hair is necessary, we recommend the use of nonpermanent dyes. Bleaching, hair relaxers, and BKT should be avoided. Traction grooming habits should be avoided at the site of the transplantation.
+
+Conflict of Interest None declared.

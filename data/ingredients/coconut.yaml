@@ -1,0 +1,52 @@
+id: coconut
+common_names: [Coconut oil]
+botanical_name: Cocos nucifera
+ingredient_type: carrier_oil
+traditions:
+  - people_or_region: Sri Lanka, traditional and Ayurveda practitioners
+    practice: Oil from the coconut kernel used for healthy hair.
+    source_id: shared_gamage-sri-lanka-survey_2021
+claims:
+  - goal: strength
+    finding: In a lab study on hair samples, coconut oil used before and after washing was the only 1 of 3 oils tested that reduced protein loss, in both damaged and undamaged hair. The study tested hair samples, not people.
+    evidence: lab_or_animal_only
+    source_id: shared_dias-hair-cosmetics-hair-loss_2021
+preparation:
+  - Melt the oil by setting its closed jar in a bowl of warm water.
+  - Work the oil through the hair before washing, or smooth a little over the ends to seal.
+rules:
+  routine_steps: [pre_wash, seal]
+  max_per_week: 7
+  minutes: 10
+  note: As a pre-wash oil treatment, twice a month. To seal, as needed between washes.
+  source_ids: [shared_aad-black-hair-tips, shared_mayo-callender-traction_2021]
+cautions:
+  patch_test: true
+sources:
+  - source_id: shared_gamage-sri-lanka-survey_2021
+    used_for: [tradition]
+    passages:
+      - |-
+        Table 2 row: Cocos nucifera, "King coconut/Pol", part used "Fruit kernel", category H, use HH (healthy hair), prepared as OI (oil).
+  - source_id: shared_dias-hair-cosmetics-hair-loss_2021
+    used_for: [research]
+    passages:
+      - |-
+        A recent study investigating the effect of mineral oil, sunflower oil, and coconut oil on preventing hair damage concluded that coconut oil was the only oil that reduced protein loss for both damaged and undamaged hair, when used as a pre- and postwash agent.
+  - source_id: coconut_cir_2011
+    used_for: [safety]
+    passages:
+      - |-
+        It may function as a fragrance ingredient, hair conditioning agent, or skin-conditioning agent and is reported in 626 cosmetics at concentrations from 0.0001% to 70%.
+      - |-
+        It is concluded that coconut oil, coconut acid, hydrogenated coconut oil, and hydrogenated coconut acid are safe for use as cosmetic ingredients.
+  - source_id: shared_aad-black-hair-tips
+    used_for: [frequency]
+    passages:
+      - |-
+        Use a hot oil treatment twice a month. This adds additional moisture and elasticity to your hair.
+  - source_id: shared_mayo-callender-traction_2021
+    used_for: [frequency]
+    passages:
+      - |-
+        Glossary row "Greasing scalp": "Process of applying a pomade or oil to the scalp after washing hair and throughout the week"

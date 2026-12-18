@@ -1,0 +1,53 @@
+id: ginseng
+common_names:
+- ginseng
+- Korean ginseng
+botanical_name: Panax ginseng
+ingredient_type: herb
+traditions:
+- people_or_region: China (Traditional Chinese Medicine)
+  practice: Root applied to the scalp or taken by mouth
+  source_id: shared_allam-herbal-hair-review_2025
+claims:
+- finding: A 70% ethanol root extract was tested on human hair follicles in the lab and in animals; not tested on people.
+  evidence: lab_or_animal_only
+  card_only: true
+  source_id: shared_allam-herbal-hair-review_2025
+preparation:
+- Steep dried ginseng root slices in hot water, cool and strain.
+- Use as a final rinse on wash day.
+rules:
+  routine_steps:
+  - condition
+  - scalp_care
+  max_per_week: 1
+  minutes: 10
+  note: 'Wash-day rinse (AAD: conditioner every wash).'
+  source_ids:
+  - shared_aad-black-hair-tips
+cautions:
+  patch_test: true
+  notes:
+  - text: Safety tests used standardized extracts at 0.1% and 1%, and hair products use up to 0.3%; a home rinse is not the same material.
+    source_id: ginseng_cir_2015
+sources:
+- source_id: shared_allam-herbal-hair-review_2025
+  used_for:
+  - tradition
+  - research
+  passages:
+  - 'Ginseng : Applied topically or taken orally'
+  - 'Table row: Panax ginseng, Araliaceae, 70% ethanol extract, Root, In vivo, In vitro, Promote human follicles growth, Lee et al. 2017'
+- source_id: ginseng_cir_2015
+  used_for:
+  - safety
+  passages:
+  - The Panel concluded that these Panax spp root-derived ingredients are safe in the practices of use and concentration as given in this safety assessment.
+  - A human repeated insult patch test (HRIPT; n=99) of a cuticle serum containing Panax ginseng root extract (0.1%; 0.2 g) resulted in no dermal irritation or allergic contact sensitization.
+  - In an HRIPT (n=219) of a lipstick containing Panax ginseng root extract (1%; 0.2 g), there were no adverse effects or signs of sensitivity.
+  - 0.3% in hair products
+- source_id: shared_aad-black-hair-tips
+  used_for:
+  - frequency
+  passages:
+  - Use conditioner. Use conditioner every time you wash your hair.

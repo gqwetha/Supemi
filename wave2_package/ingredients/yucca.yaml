@@ -1,0 +1,56 @@
+id: yucca
+common_names:
+- yucca root
+botanical_name: Yucca species
+ingredient_type: cleanser_clay
+traditions:
+- people_or_region: Native Americans
+  practice: Root used as a natural cleanser
+  source_id: shared_allam-herbal-hair-review_2025
+- people_or_region: Cheyenne
+  practice: Yucca glauca used for the hair and for skin conditions
+  source_id: yucca_culhuac-review_2023
+preparation:
+- Mix yucca root powder with warm water and work it into the wet scalp and hair.
+- Rinse out well.
+rules:
+  routine_steps:
+  - cleanse
+  max_per_week: 1
+  minutes: 15
+  note: 'Wash day (AAD: once a week or every other week).'
+  source_ids:
+  - shared_aad-black-hair-tips
+cautions:
+  patch_test: true
+  notes:
+  - text: Safety data are for yucca taken by mouth in dietary supplements; no skin safety study found.
+    route: oral
+    source_id: yucca_culhuac-review_2023
+  - text: 'Don''t breathe in the root powder: a worker became allergic to two other saponin powders, soapnut and quillaja. A general caution, not a yucca study.'
+    source_id: reetha_merget-occupational-allergy_2021
+sources:
+- source_id: shared_allam-herbal-hair-review_2025
+  used_for:
+  - tradition
+  passages:
+  - 'Yucca Root : Used as a natural cleanser'
+  - Yucca root cleanses while protecting scalp health.
+- source_id: yucca_culhuac-review_2023
+  used_for:
+  - tradition
+  - safety
+  passages:
+  - The Cheyenne cultures used Yucca glauca Nutt to stimulate hair growth, and in skin conditions
+  - These benefits led to the approval by the FDA (Food and Drug Administration) of the use of Yucca species in various products, especially in dietary supplements
+- source_id: reetha_merget-occupational-allergy_2021
+  used_for:
+  - safety
+  passages:
+  - The oil fruits (soapnuts) were delivered pressed (so-called mocha, saponin crude) and ground by the worker.
+  - A diagnosis of occupational allergy due to quillaja bark and soapnut was made.
+- source_id: shared_aad-black-hair-tips
+  used_for:
+  - frequency
+  passages:
+  - Wash your hair once a week or every other week. This will help prevent build-up of hair care products, which can be drying to the hair.

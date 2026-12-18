@@ -1,0 +1,55 @@
+id: olive
+common_names:
+- olive oil
+botanical_name: Olea europaea
+ingredient_type: carrier_oil
+traditions:
+- people_or_region: Mediterranean countries
+  practice: Used in hair cosmetics and as a skin product
+  source_id: shared_mysore-arghya_2022
+- people_or_region: West Bank, Palestine
+  practice: Oil rubbed into the hair
+  source_id: shared_zaid-west-bank-survey_2017
+preparation:
+- Warm a little oil between the palms and massage into the scalp and hair before washing, or smooth a few drops over damp hair to seal.
+rules:
+  routine_steps:
+  - pre_wash
+  - seal
+  max_per_week: 7
+  minutes: 20
+  note: Hot oil treatment twice a month (AAD); as a sealant, as needed between washes (Mayo 2021).
+  source_ids:
+  - shared_aad-black-hair-tips
+  - shared_mayo-callender-traction_2021
+cautions:
+  patch_test: true
+sources:
+- source_id: shared_mysore-arghya_2022
+  used_for:
+  - tradition
+  passages:
+  - It is extracted from the pericarp of fruits of Olea europoea from the plants native to Mediterranean countries.
+  - Unsurprisingly, olive oil has been used in hair cosmetics and as a skin product since a long time in several cultures.
+- source_id: shared_zaid-west-bank-survey_2017
+  used_for:
+  - tradition
+  - method
+  passages:
+  - 'Table 2 row: Olea europaea, Olive, 369 citations'
+  - Apply by rubbing.
+- source_id: almond_cir_2017
+  used_for:
+  - safety
+  passages:
+  - 'Table row: 58.7% Olea europaea (olive) fruit oil, 102 subjects, HRIPT: Not a dermal irritant or sensitizer'
+- source_id: shared_aad-black-hair-tips
+  used_for:
+  - frequency
+  passages:
+  - Use a hot oil treatment twice a month. This adds additional moisture and elasticity to your hair.
+- source_id: shared_mayo-callender-traction_2021
+  used_for:
+  - frequency
+  passages:
+  - Process of applying a pomade or oil to the scalp after washing hair and throughout the week

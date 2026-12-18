@@ -1,0 +1,45 @@
+id: nettle
+common_names:
+- stinging nettle
+- nettle leaf
+botanical_name: Urtica dioica
+ingredient_type: herb
+traditions:
+- people_or_region: Europe
+  practice: Leaf used in hair rinses or drunk as tea
+  source_id: shared_allam-herbal-hair-review_2025
+preparation:
+- Steep dried nettle leaf in hot water, cool and strain.
+- Pour over the hair as a final rinse on wash day.
+rules:
+  routine_steps:
+  - condition
+  max_per_week: 1
+  minutes: 10
+  note: 'Wash-day rinse (AAD: conditioner every wash).'
+  source_ids:
+  - shared_aad-black-hair-tips
+cautions:
+  patch_test: true
+  notes:
+  - text: Dried leaf only. The EMA covers drinking the tea; no skin safety data found.
+    route: oral
+    source_id: nettle_ema-leaf-monograph_2010
+sources:
+- source_id: shared_allam-herbal-hair-review_2025
+  used_for:
+  - tradition
+  passages:
+  - 'Nettle Leaf : Used in rinses or consumed as tea'
+- source_id: nettle_ema-leaf-monograph_2010
+  used_for:
+  - safety
+  passages:
+  - 2-4 g as single dose for preparation of an herbal tea, 3-6 times daily.
+  - Hypersensitivity to the active substance(s).
+  - The use in children under 12 years of age has not been established due to lack of adequate data.
+- source_id: shared_aad-black-hair-tips
+  used_for:
+  - frequency
+  passages:
+  - Use conditioner. Use conditioner every time you wash your hair.

@@ -1,0 +1,29 @@
+# Users never see raw errors: a wrong-key error from OpenAI prints part of the key
+[client]
+showErrorDetails = false
+toolbarMode = "minimal"
+
+# No usage data sent to Streamlit
+[browser]
+gatherUsageStats = false
+
+# Warm white page, cream side panel, dark brown text and a rust accent,
+# with Lora headings and Jost body text at 20 px
+[theme]
+base = "light"
+primaryColor = "#914D2A"
+backgroundColor = "#FFFDF9"
+secondaryBackgroundColor = "#F3EADC"
+textColor = "#3B3532"
+linkColor = "#914D2A"
+borderColor = "#E6DCCD"
+showWidgetBorder = true
+baseRadius = "0.75rem"
+buttonRadius = "full"
+font = "Jost:https://fonts.googleapis.com/css2?family=Jost:wght@400;500;600&display=swap"
+baseFontSize = 20
+headingFont = "Lora:https://fonts.googleapis.com/css2?family=Lora:wght@500;600&display=swap"
+
+[theme.sidebar]
+backgroundColor = "#F3EADC"
+secondaryBackgroundColor = "#EADFCD"

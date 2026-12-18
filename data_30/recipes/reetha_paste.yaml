@@ -1,0 +1,17 @@
+id: reetha_paste
+name: Reetha wash paste
+routine_steps: [cleanse]
+ingredients:
+  - {entry_id: reetha, label: reetha powder, amount: 2, unit: tbsp}
+  - {entry_id: water, label: water, amount: 4, unit: tbsp}
+equipment: [measuring_spoons, mixing_bowl_and_spoon]
+method:
+  - Mix the powder with warm water into a smooth paste.
+  - Work it into wet scalp and hair, then rinse it out well. Keep it out of the eyes.
+prep_minutes: 0
+use_minutes: 10
+shelf_life_days: 0
+storage: Mix just before use.
+max_per_week: 1
+amount_basis: community_practice
+source_ids: [shared_gamage-sri-lanka-survey_2021]

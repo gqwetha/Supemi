@@ -1,0 +1,16 @@
+id: coconut_prewash
+name: Coconut oil pre-wash treatment
+routine_steps: [pre_wash]
+ingredients:
+  - {entry_id: coconut, label: coconut oil, amount: 2, unit: tbsp}
+equipment: [measuring_spoons, mixing_bowl_and_spoon]
+method:
+  - Melt the oil by setting its closed jar in a bowl of warm water.
+  - Work the oil through the hair, then wash as usual.
+prep_minutes: 0
+use_minutes: 10
+shelf_life_days: 0
+storage: Keep the jar of oil closed, in a cool, dark place.
+max_per_week: 0.5
+amount_basis: community_practice
+source_ids: [shared_dias-hair-cosmetics-hair-loss_2021, shared_aad-black-hair-tips]

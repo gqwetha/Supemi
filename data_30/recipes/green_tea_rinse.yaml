@@ -1,0 +1,31 @@
+id: green_tea_rinse
+name: Green tea rinse
+routine_steps:
+- condition
+ingredients:
+- entry_id: green_tea
+  label: green tea leaves
+  amount: 2
+  unit: tbsp
+- entry_id: water
+  label: warm water
+  amount: 2
+  unit: cups
+equipment:
+- measuring_spoons
+- measuring_cup
+- small_pot_or_kettle
+- heatproof_jar_or_bowl
+- strainer_or_cloth
+method:
+- Soak the leaves in warm water for 10 minutes.
+- Strain and let it cool.
+- Apply to the hair on wash day.
+prep_minutes: 20
+use_minutes: 5
+shelf_life_days: 0
+storage: make fresh, use the same day
+max_per_week: 1
+amount_basis: community_practice
+source_ids:
+- shared_zaid-west-bank-survey_2017

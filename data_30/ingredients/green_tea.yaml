@@ -1,0 +1,40 @@
+id: green_tea
+common_names:
+- green tea
+botanical_name: Camellia sinensis
+ingredient_type: herb
+traditions:
+- people_or_region: West Bank, Palestine
+  practice: Leaves soaked in warm water and applied to the hair
+  source_id: shared_zaid-west-bank-survey_2017
+preparation:
+- Soak green tea leaves in warm water, cool and strain.
+- Apply to the hair on wash day.
+rules:
+  routine_steps:
+  - condition
+  max_per_week: 1
+  minutes: 10
+  note: 'Wash-day rinse (AAD: conditioner every wash).'
+  source_ids:
+  - shared_aad-black-hair-tips
+cautions:
+  patch_test: true
+sources:
+- source_id: shared_zaid-west-bank-survey_2017
+  used_for:
+  - tradition
+  - method
+  passages:
+  - 'Table 2 row: Camellia sinensis, Green tea, 32 citations'
+  - Soak in warm water and apply.
+- source_id: greentea_cir_2019
+  used_for:
+  - safety
+  passages:
+  - The Panel concluded that the C sinensis leaf-derived ingredients are safe in the present practices of use and concentration described in this safety assessment when formulated to be nonsensitizing.
+- source_id: shared_aad-black-hair-tips
+  used_for:
+  - frequency
+  passages:
+  - Use conditioner. Use conditioner every time you wash your hair.

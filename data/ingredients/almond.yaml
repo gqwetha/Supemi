@@ -1,0 +1,41 @@
+id: almond
+common_names: [Sweet almond oil]
+botanical_name: Prunus dulcis
+ingredient_type: carrier_oil
+traditions:
+  - people_or_region: India, a survey of hair oil users in Karnal
+    practice: Almond hair oil among the top choices of hair oil.
+    source_id: shared_mysore-arghya_2022
+preparation:
+  - Smooth a few drops over the hair ends.
+rules:
+  routine_steps: [seal]
+  max_per_week: 7
+  minutes: 2
+  note: As needed between washes.
+  source_ids: [shared_mayo-callender-traction_2021]
+cautions:
+  allergens: [almond, tree nut]
+  patch_test: true
+sources:
+  - source_id: shared_mysore-arghya_2022
+    used_for: [tradition]
+    passages:
+      - |-
+        A survey done on Indian hair oils in karnal city showed olive oil (® keo karpin, ® Brahmi Amla), coconut oil, almond hair oil, argan hair oil (® Vatika hair oil) where among the top preferences by Indian people.
+      - |-
+        It has emollient property, and hence can be used to soften and moisturize dry hair
+      - |-
+        The oil has no favorable impact on protein loss as it is not able to penetrate inside the hair shaft.
+  - source_id: almond_cir_2017
+    used_for: [safety]
+    passages:
+      - |-
+        Human test table row: 46% sweet almond oil in a cuticle softener, 106 subjects, modified Draize assay applied neat and occluded, result "Not a dermal irritant or sensitizer".
+      - |-
+        The Panel concluded that the 244 plant-derived fatty acid oils included in this review are safe in the present practices of use and concentration described in this safety assessment.
+  - source_id: shared_mayo-callender-traction_2021
+    used_for: [frequency]
+    passages:
+      - |-
+        Glossary row "Greasing scalp": "Process of applying a pomade or oil to the scalp after washing hair and throughout the week"

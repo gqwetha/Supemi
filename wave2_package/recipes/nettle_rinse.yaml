@@ -1,0 +1,31 @@
+id: nettle_rinse
+name: Nettle leaf rinse
+routine_steps:
+- condition
+ingredients:
+- entry_id: nettle
+  label: dried nettle leaf
+  amount: 2
+  unit: tbsp
+- entry_id: water
+  label: hot water
+  amount: 2
+  unit: cups
+equipment:
+- measuring_spoons
+- measuring_cup
+- small_pot_or_kettle
+- heatproof_jar_or_bowl
+- strainer_or_cloth
+method:
+- Pour hot water over the dried leaf and steep for 10 minutes.
+- Strain and let it cool.
+- Pour over the hair as a final rinse.
+prep_minutes: 25
+use_minutes: 5
+shelf_life_days: 0
+storage: make fresh, use the same day
+max_per_week: 1
+amount_basis: community_practice
+source_ids:
+- shared_allam-herbal-hair-review_2025

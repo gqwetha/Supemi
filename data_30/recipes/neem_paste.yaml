@@ -1,0 +1,17 @@
+id: neem_paste
+name: Neem leaf scalp paste
+routine_steps: [scalp_care]
+ingredients:
+  - {entry_id: neem, label: neem leaf powder, amount: 1, unit: tbsp}
+  - {entry_id: water, label: water, amount: 1, unit: tbsp}
+equipment: [measuring_spoons, mixing_bowl_and_spoon]
+method:
+  - Mix the neem powder with water into a smooth paste.
+  - Moisten the scalp, massage the paste in, leave it on for 15 minutes, then rinse it off with water.
+prep_minutes: 0
+use_minutes: 20
+shelf_life_days: 0
+storage: Mix just before use.
+max_per_week: 3
+amount_basis: community_practice
+source_ids: [neem_leaf-paste-dandruff_2025, neem_dubey-herbal-shampoo-powder_2004]

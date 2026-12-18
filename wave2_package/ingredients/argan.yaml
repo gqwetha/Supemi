@@ -1,0 +1,51 @@
+id: argan
+common_names:
+- argan oil
+botanical_name: Argania spinosa
+ingredient_type: carrier_oil
+traditions:
+- people_or_region: Morocco
+  practice: Kernel oil used in cooking, for skin infections and in skin and hair products
+  source_id: shared_mysore-arghya_2022
+claims:
+- goal: moisture
+  finding: Argan oil on the forearm every night for 60 days lowered skin water loss and raised skin hydration; this was skin, not scalp or hair.
+  evidence: studied_in_people
+  route: topical
+  population: 60 postmenopausal women (forearm skin)
+  source_id: oils_vegetable-butters-review_2022
+preparation:
+- Smooth a few drops over damp hair after washing to seal in moisture.
+rules:
+  routine_steps:
+  - seal
+  max_per_week: 7
+  minutes: 5
+  note: As needed between washes (Mayo 2021, community practice).
+  source_ids:
+  - shared_mayo-callender-traction_2021
+cautions:
+  patch_test: true
+sources:
+- source_id: shared_mysore-arghya_2022
+  used_for:
+  - tradition
+  passages:
+  - The oil is obtained from the kernels of Argania spinose found in the desert regions of Morocco.
+  - Conventionally, it has been used in cooking, in the treatment of skin infections and in skin and hair products.
+- source_id: oils_vegetable-butters-review_2022
+  used_for:
+  - research
+  passages:
+  - 'Table row: Boucetta et al. (2014), 60 postmenopausal women, every night about 240 mg (2 mg/cm 2) of argan oil, corresponding to 10 drops, on the left volar forearm for 60 days'
+  - The application of argan oil led to a significant decrease in TEWL and a significant increase in SC water content.
+- source_id: almond_cir_2017
+  used_for:
+  - safety
+  passages:
+  - 'Table row: 5% Argania spinosa kernel oil, 108 subjects, HRIPT applied neat: Not an irritant or a sensitizer'
+- source_id: shared_mayo-callender-traction_2021
+  used_for:
+  - frequency
+  passages:
+  - Process of applying a pomade or oil to the scalp after washing hair and throughout the week

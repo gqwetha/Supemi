@@ -1,0 +1,30 @@
+id: okra_slip
+name: Okra slip for detangling
+routine_steps:
+- condition
+ingredients:
+- entry_id: okra
+  label: sliced fresh okra
+  amount: 1
+  unit: cups
+- entry_id: water
+  label: water
+  amount: 2
+  unit: cups
+equipment:
+- measuring_cup
+- small_pot_or_kettle
+- strainer_or_cloth
+- heatproof_jar_or_bowl
+method:
+- Boil the okra in the water for 10 minutes.
+- Strain out the slippery liquid and let it cool.
+- Work through wet hair while detangling, then rinse.
+prep_minutes: 30
+use_minutes: 10
+shelf_life_days: 0
+storage: make fresh, use the same day
+max_per_week: 1
+amount_basis: community_practice
+source_ids:
+- shared_zaid-west-bank-survey_2017

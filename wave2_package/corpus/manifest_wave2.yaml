@@ -1,0 +1,118 @@
+# Wave 2 rows for data/corpus/manifest.yaml: 1 row per frozen text in data/corpus/.
+# sha256 is the fingerprint of the .txt file; it changes if the file ever changes.
+# Copyright sources (CIR reports, AAD pages) are cited by link only and have no row here.
+
+- source_id: shared_zaid-west-bank-survey_2017
+  file: shared_zaid-west-bank-survey_2017.txt
+  citation: Zaid et al. 2017, BMC Complement Altern Med, home remedies for hair and scalp in the West Bank, Palestine (PMC5499037)
+  url: https://pmc.ncbi.nlm.nih.gov/articles/PMC5499037/
+  licence: CC BY 4.0
+  licence_url: https://creativecommons.org/licenses/by/4.0/
+  used_for:
+  - method
+  - tradition
+  downloaded: '2026-12-17'
+  sha256: b3cbc4b8e155e0d04c43aad522dc4986cbed3ed2ddb12c9d08bbfcfd37e09846
+- source_id: bhringraj_timalsina-review_2021
+  file: bhringraj_timalsina-review_2021.txt
+  citation: Timalsina and Devkota 2021, Biomolecules, Eclipta prostrata review (PMC8615741)
+  url: https://pmc.ncbi.nlm.nih.gov/articles/PMC8615741/
+  licence: CC BY 4.0
+  licence_url: https://creativecommons.org/licenses/by/4.0/
+  used_for:
+  - tradition
+  downloaded: '2026-12-17'
+  sha256: f24613249a19a926c59d78c01368fcd5a95512e5f34de351eba00960dacfbc50
+- source_id: bhringraj_eclipta-anagen-mice_2019
+  file: bhringraj_eclipta-anagen-mice_2019.txt
+  citation: Lee et al. 2019, Pharm Biol, Eclipta prostrata and the anagen phase in mice (PMC6374973)
+  url: https://pmc.ncbi.nlm.nih.gov/articles/PMC6374973/
+  licence: CC BY-NC 4.0
+  licence_url: https://creativecommons.org/licenses/by-nc/4.0/
+  used_for:
+  - research
+  downloaded: '2026-12-17'
+  sha256: 1a8ac16ca2b78df3a693ba98253d98031b7ad55c4cbd2cc8592ed1c56f32f7c6
+- source_id: bhringraj_yadav-toxicity_2017
+  file: bhringraj_yadav-toxicity_2017.txt
+  citation: Yadav et al. 2017, Oxid Med Cell Longev, Eclipta alba extract toxicity in rats (PMC5307245)
+  url: https://pmc.ncbi.nlm.nih.gov/articles/PMC5307245/
+  licence: CC BY 4.0
+  licence_url: https://creativecommons.org/licenses/by/4.0/
+  used_for:
+  - safety
+  downloaded: '2026-12-17'
+  sha256: 77e0ab3d533cffcdf41efb0450af27cc9e43644e2d0cd233c4494837a5902109
+- source_id: henna_gupta-indian-dermatoses_2015
+  file: henna_gupta-indian-dermatoses_2015.txt
+  citation: Gupta et al. 2015, Indian J Dermatol, dermatoses due to Indian cultural practices (PMC4318059)
+  url: https://pmc.ncbi.nlm.nih.gov/articles/PMC4318059/
+  licence: CC BY-NC-SA 3.0
+  licence_url: https://creativecommons.org/licenses/by-nc-sa/3.0/
+  used_for:
+  - safety
+  downloaded: '2026-12-17'
+  sha256: 451885d25e0ddc31e58ad63573d58b032a853dd0fca945844e51a5efaa5a5904
+- source_id: yucca_culhuac-review_2023
+  file: yucca_culhuac-review_2023.txt
+  citation: Culhuac et al. 2023, Antioxidants, phytochemicals of the Yucca genus (PMC10044844)
+  url: https://pmc.ncbi.nlm.nih.gov/articles/PMC10044844/
+  licence: CC BY 4.0
+  licence_url: https://creativecommons.org/licenses/by/4.0/
+  used_for:
+  - safety
+  - tradition
+  downloaded: '2026-12-17'
+  sha256: 5acbf7c855af1b7f2d77f3cc31e55b418967e76c5375393a31dcc7b5a8966eec
+- source_id: okra_mucilage-review_2021
+  file: okra_mucilage-review_2021.txt
+  citation: Dantas et al. 2021, Plants, okra as a source of mucilage (PMC8399980)
+  url: https://pmc.ncbi.nlm.nih.gov/articles/PMC8399980/
+  licence: CC BY 4.0
+  licence_url: https://creativecommons.org/licenses/by/4.0/
+  used_for:
+  - safety
+  downloaded: '2026-12-17'
+  sha256: f65a32b5a8a3d300c47a5f63160daa8aee18a3255217952b7328a76323c89373
+- source_id: oils_vegetable-butters-review_2022
+  file: oils_vegetable-butters-review_2022.txt
+  citation: Poljšak and Kočevar Glavač 2022, Front Pharmacol, vegetable butters and oils for dermal use (PMC9083541)
+  url: https://pmc.ncbi.nlm.nih.gov/articles/PMC9083541/
+  licence: CC BY 4.0
+  licence_url: https://creativecommons.org/licenses/by/4.0/
+  used_for:
+  - research
+  - safety
+  downloaded: '2026-12-17'
+  sha256: 896f5ff1f37d17911d95a3bf194d386ce509098ec3ae3256729e7d1c13734483
+- source_id: shared_ajao-sadgrove_2024
+  file: shared_ajao-sadgrove_2024.txt
+  citation: 'Ajao AA, Sadgrove NJ. 2024. Cosmetopoeia of African Plants in Hair Treatment and Care: Topical Nutrition and the Antidiabetic Connection? Diversity 16(2):96.'
+  url: https://www.mdpi.com/1424-2818/16/2/96
+  licence: CC BY 4.0
+  licence_url: https://creativecommons.org/licenses/by/4.0/
+  used_for:
+  - tradition
+  downloaded: '2026-12-17'
+  sha256: f55b4d69b8d4fb8ff67c285be01935639010b78644eddd90a96e3812e86415d6
+- source_id: nettle_ema-leaf-monograph_2010
+  file: nettle_ema-leaf-monograph_2010.txt
+  citation: EMA, Community herbal monograph on Urtica dioica L.; Urtica urens L., folium (EMA/HMPC/508015/2007)
+  url: https://www.ema.europa.eu/en/medicines/herbal/urticae-folium
+  licence: 'EMA: reproduction authorised with acknowledgement'
+  licence_url: null
+  used_for:
+  - safety
+  downloaded: '2026-12-17'
+  sha256: fbe298838957fb00fc6f6bb64b482b1902fc6b375a7b965dad96e77fc19f54b3
+- source_id: teatree_ema-monograph_2015
+  file: teatree_ema-monograph_2015.txt
+  citation: EMA, European Union herbal monograph on Melaleuca aetheroleum (EMA/HMPC/320930/2012)
+  url: https://www.ema.europa.eu/en/medicines/herbal/melaleucae-aetheroleum
+  licence: 'EMA: reproduction authorised with acknowledgement'
+  licence_url: null
+  used_for:
+  - frequency
+  - safety
+  downloaded: '2026-12-17'
+  sha256: da357d1920e7be2b6612d56e4a75aee1b7b90bc34134381fd3f9df87200f37ab

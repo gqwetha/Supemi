@@ -1,0 +1,15 @@
+id: almond_seal
+name: Sweet almond oil seal
+routine_steps: [seal]
+ingredients:
+  - {entry_id: almond, label: sweet almond oil, amount: 0.25, unit: tsp}
+equipment: [measuring_spoons]
+method:
+  - Smooth the oil over the hair ends.
+prep_minutes: 0
+use_minutes: 2
+shelf_life_days: 0
+storage: Keep the oil in its closed bottle, in a cool, dark place.
+max_per_week: 7
+amount_basis: community_practice
+source_ids: [shared_mayo-callender-traction_2021]

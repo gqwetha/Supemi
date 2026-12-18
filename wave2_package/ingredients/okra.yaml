@@ -1,0 +1,44 @@
+id: okra
+common_names:
+- okra
+botanical_name: Abelmoschus esculentus
+ingredient_type: herb
+traditions:
+- people_or_region: West Bank, Palestine
+  practice: Fruit boiled in water and applied to the hair
+  source_id: shared_zaid-west-bank-survey_2017
+preparation:
+- Boil sliced okra in water, cool and strain out the slippery liquid.
+- Work it through wet hair to help detangle; rinse.
+rules:
+  routine_steps:
+  - condition
+  max_per_week: 1
+  minutes: 20
+  note: 'Wash day, for slip while detangling (AAD: comb with conditioner on wash day).'
+  source_ids:
+  - shared_aad-black-hair-tips
+cautions:
+  patch_test: true
+  notes:
+  - text: No skin patch test found; general statements that okra mucilage is non-toxic are not skin evidence.
+    source_id: okra_mucilage-review_2021
+sources:
+- source_id: shared_zaid-west-bank-survey_2017
+  used_for:
+  - tradition
+  - method
+  passages:
+  - 'Table 2 row: Abelmoschus esculentus, Okra, 10 citations'
+  - Boil in water and apply to the hair
+- source_id: okra_mucilage-review_2021
+  used_for:
+  - safety
+  passages:
+  - Features such as low cost, non-toxicity, biocompatibility, and high availability in nature arouse the interest of researchers for the study of okra mucilage.
+  - Mane et al. [ 111 ] concluded that okra mucilage is an alternative to enrich the formulation of hair products, since it is an accessible source of proteins, carbohydrates, minerals, and vitamins.
+- source_id: shared_aad-black-hair-tips
+  used_for:
+  - frequency
+  passages:
+  - Use conditioner. Use conditioner every time you wash your hair.

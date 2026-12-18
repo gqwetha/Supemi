@@ -1,0 +1,17 @@
+id: aloe_gel
+name: Aloe inner gel
+routine_steps: [condition]
+ingredients:
+  - {entry_id: aloe, label: aloe inner gel, amount: 3, unit: tbsp}
+equipment: [measuring_spoons, mixing_bowl_and_spoon, glass_jars_with_lids]
+method:
+  - Cut a leaf and stand it cut side down until the yellow latex drains out.
+  - Scoop out only the clear inner gel.
+  - After washing, smooth the gel over damp hair, leave it on for 10 minutes, then rinse with plain water.
+prep_minutes: 15
+use_minutes: 15
+shelf_life_days: 3
+storage: Keeps up to 3 days in the fridge in a closed jar. Throw it out if it smells sour or looks cloudy.
+max_per_week: 1
+amount_basis: community_practice
+source_ids: [aloe_cir_2007]

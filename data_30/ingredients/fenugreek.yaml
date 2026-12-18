@@ -1,0 +1,62 @@
+id: fenugreek
+common_names: [Fenugreek, Methi]
+botanical_name: Trigonella foenum-graecum
+ingredient_type: herb
+traditions:
+  - people_or_region: Sri Lanka, traditional and Ayurveda practitioners
+    practice: Fenugreek seeds steeped in water and used against dandruff.
+    source_id: shared_gamage-sri-lanka-survey_2021
+claims:
+  - goal: scalp_care
+    finding: In a lab test, fenugreek extract mixed 1 part to 4 parts water reduced the yeast Malassezia furfur.
+    evidence: lab_or_animal_only
+    source_id: shared_mysore-arghya_2022
+preparation:
+  - Steep the seeds in just-boiled water, strain, and let the liquid cool before use.
+rules:
+  routine_steps: [condition]
+  max_per_week: 1
+  minutes: 15
+  note: On wash day, in place of or after a conditioner.
+  source_ids: [shared_aad-black-hair-tips]
+cautions:
+  allergens: [peanut, soy, legumes]
+  avoid_if: [pregnancy, breastfeeding]
+  patch_test: true
+  notes:
+    - text: Fenugreek is a legume. Anyone allergic to peanut, soy or other legumes should avoid it.
+      source_id: fenugreek_ema_monograph
+    - text: The EMA lists allergic reactions, including facial swelling and wheezing, after use on the skin.
+      source_id: fenugreek_ema_monograph
+    - text: The EMA advises against use during pregnancy or breastfeeding, because data are limited and animal studies found effects on fertility.
+      source_id: fenugreek_ema_monograph
+scent: A maple-like smell that can linger in the hair.
+sources:
+  - source_id: shared_gamage-sri-lanka-survey_2021
+    used_for: [tradition]
+    passages:
+      - |-
+        Table 2 row: Trigonella foenum-graecum, "Fenugreek", Sinhala name "Uluhal", part used "Seeds", category H, use DN (dandruff), prepared as IN (infusion).
+  - source_id: shared_mysore-arghya_2022
+    used_for: [research]
+    passages:
+      - |-
+        A study done by Verma et al., demonstrated that the 1 ml of fenugreek extract with 3 ml of water (1:4) was found to be effective in declining the Malassezia furfur
+  - source_id: fenugreek_ema_monograph
+    used_for: [safety, method]
+    passages:
+      - |-
+        Traditional herbal medicinal product used for the symptomatic treatment of minor inflammations of the skin.
+      - |-
+        Herbal substance or powdered herbal substance for infusion for cutaneous use: 50 g in 250 ml of water, 2-3 times daily.
+      - |-
+        Hypersensitivity to the active substance, peanut, soya, and to other plants of the Fabaceae (legume) family
+      - |-
+        Allergic reactions have been reported after local application (facial angioedema, wheezing)
+      - |-
+        There are no or limited data from use during pregnancy and lactation. Studies in animals have shown reproductive toxicity including male and female fertility
+  - source_id: shared_aad-black-hair-tips
+    used_for: [frequency]
+    passages:
+      - |-
+        Use conditioner. Use conditioner every time you wash your hair.

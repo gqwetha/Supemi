@@ -1,0 +1,33 @@
+id: marula
+common_names:
+- marula oil
+botanical_name: Sclerocarya birrea
+ingredient_type: carrier_oil
+preparation:
+- Smooth a few drops over damp hair after washing to seal in moisture.
+rules:
+  routine_steps:
+  - seal
+  max_per_week: 7
+  minutes: 5
+  note: As needed between washes (Mayo 2021, community practice).
+  source_ids:
+  - shared_mayo-callender-traction_2021
+cautions:
+  patch_test: true
+sources:
+- source_id: oils_vegetable-butters-review_2022
+  used_for:
+  - safety
+  passages:
+  - 'Table row: Komane et al. (2015), 20 females 18-65 years, marula oil on the volar forearm for 96 h: No irritation.'
+- source_id: almond_cir_2017
+  used_for:
+  - safety
+  passages:
+  - The Panel concluded that the 244 plant-derived fatty acid oils included in this review are safe in the present practices of use and concentration described in this safety assessment.
+- source_id: shared_mayo-callender-traction_2021
+  used_for:
+  - frequency
+  passages:
+  - Process of applying a pomade or oil to the scalp after washing hair and throughout the week

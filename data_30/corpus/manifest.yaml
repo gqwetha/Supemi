@@ -1,0 +1,719 @@
+- source_id: shared_gamage-sri-lanka-survey_2021
+  ingredient_ids:
+  - aloe
+  - amla
+  - bhringraj
+  - coconut
+  - fenugreek
+  - henna
+  - hibiscus
+  - reetha
+  - sesame
+  recipe_ids:
+  - bhringraj_infused_oil
+  - hibiscus_oil
+  - reetha_paste
+  citation: Gamage DGNG et al. 2021. Evidence-Based Complementary and Alternative Medicine. Survey of cosmetic plants in Sri
+    Lankan traditional and Ayurveda medicine.
+  url: https://pmc.ncbi.nlm.nih.gov/articles/PMC8257331/
+  retrieved_from: PMC PMC8257331
+  kind: full_text
+  license: CC BY
+  characters: 44815
+  retrieved: '2026-12-18'
+- source_id: shared_mysore-arghya_2022
+  ingredient_ids:
+  - almond
+  - amla
+  - argan
+  - fenugreek
+  - olive
+  - sesame
+  recipe_ids: []
+  citation: 'Mysore V, Arghya A. 2022. Hair Oils: Indigenous Knowledge Revisited. International Journal of Trichology.'
+  url: https://pmc.ncbi.nlm.nih.gov/articles/PMC9231528/
+  retrieved_from: PMC PMC9231528
+  kind: full_text
+  license: CC BY-NC-SA
+  characters: 22404
+  retrieved: '2026-12-18'
+- source_id: shared_dias-hair-cosmetics-hair-loss_2021
+  ingredient_ids:
+  - coconut
+  recipe_ids:
+  - coconut_prewash
+  citation: Dias MFRG et al. 2021. Hair Cosmetics for the Hair Loss Patient. Indian Journal of Plastic Surgery.
+  url: https://pmc.ncbi.nlm.nih.gov/articles/PMC8719955/
+  retrieved_from: PMC PMC8719955
+  kind: full_text
+  license: CC BY-NC-ND
+  characters: 21779
+  retrieved: '2026-12-18'
+- source_id: shared_allam-herbal-hair-review_2025
+  ingredient_ids:
+  - amla
+  - ginseng
+  - henna
+  - horsetail
+  - nettle
+  - rosemary_eo
+  - yucca
+  recipe_ids:
+  - ginseng_rinse
+  - horsetail_rinse
+  - nettle_rinse
+  - yucca_wash
+  citation: Allam et al. 2025. Systematic review of controlled clinical trials of herbal remedies for hair loss. Naunyn-Schmiedeberg's
+    Archives of Pharmacology.
+  url: https://pmc.ncbi.nlm.nih.gov/articles/PMC12678491/
+  retrieved_from: PMC PMC12678491
+  kind: full_text
+  license: CC BY
+  characters: 152751
+  retrieved: '2026-12-18'
+- source_id: shared_aad-black-hair-tips
+  ingredient_ids:
+  - aloe
+  - amla
+  - avocado
+  - bhringraj
+  - coconut
+  - fenugreek
+  - flaxseed
+  - ginseng
+  - green_tea
+  - henna
+  - hibiscus
+  - horsetail
+  - nettle
+  - okra
+  - olive
+  - reetha
+  - rice_water
+  - sesame
+  - yucca
+  recipe_ids:
+  - amla_oil
+  - coconut_prewash
+  - hibiscus_oil
+  - rice_water_rinse
+  citation: 'American Academy of Dermatology. Black hair: Tips for everyday care.'
+  url: https://www.aad.org/public/everyday-care/hair-scalp-care/hair/care-african-american
+  retrieved_from: the library cards
+  kind: card_quotes
+  license: no open license; only the card's own short quotes
+  characters: 339
+  retrieved: '2026-12-18'
+- source_id: shared_mayo-callender-traction_2021
+  ingredient_ids:
+  - almond
+  - argan
+  - avocado
+  - baobab
+  - castor
+  - coconut
+  - jojoba
+  - marula
+  - olive
+  - sesame
+  - shea
+  recipe_ids:
+  - almond_seal
+  - argan_sealing_drops
+  - baobab_sealing_drops
+  - castor_jojoba_seal
+  - marula_sealing_drops
+  - shea_seal
+  citation: 'Mayo TT, Callender VD. 2021. The art of prevention: It''s too tight. International Journal of Women''s Dermatology
+    7(2).'
+  url: https://pmc.ncbi.nlm.nih.gov/articles/PMC8072502/
+  retrieved_from: PMC PMC8072502
+  kind: full_text
+  license: CC BY-NC-ND
+  characters: 17238
+  retrieved: '2026-12-18'
+- source_id: shared_tisserand-drop-size
+  ingredient_ids: []
+  recipe_ids: []
+  citation: Tisserand H. How big is a drop? Tisserand Institute.
+  url: https://tisserandinstitute.org/learn-more/drop-size/
+  retrieved_from: nothing stored
+  kind: link_only
+  license: no open license and no card quote
+  characters: 0
+  retrieved: '2026-12-18'
+- source_id: shared_tisserand-safety-guidelines
+  ingredient_ids:
+  - peppermint_eo
+  - rosemary_eo
+  - tea_tree_eo
+  recipe_ids: []
+  citation: Tisserand Institute. Safety guidelines.
+  url: https://tisserandinstitute.org/safety/safety-guidelines/
+  retrieved_from: the library cards
+  kind: card_quotes
+  license: no open license; only the card's own short quotes
+  characters: 288
+  retrieved: '2026-12-18'
+- source_id: infused-oil_olive-herbs-6-months_2023
+  ingredient_ids: []
+  recipe_ids:
+  - amla_oil
+  - bhringraj_infused_oil
+  - hibiscus_oil
+  citation: Flavored virgin olive oil with rosemary and basil, 6-month storage study. Antioxidants 2023.
+  url: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9952243/
+  retrieved_from: PMC PMC9952243
+  kind: full_text
+  license: CC BY
+  characters: 43519
+  retrieved: '2026-12-18'
+- source_id: infused-oil_flaxseed-herbs-6-months_2021
+  ingredient_ids: []
+  recipe_ids:
+  - amla_oil
+  - bhringraj_infused_oil
+  - hibiscus_oil
+  citation: Flaxseed oil infused with spices and herbs, 6-month storage study. 2021.
+  url: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8156761/
+  retrieved_from: PMC PMC8156761
+  kind: full_text
+  license: CC BY
+  characters: 49097
+  retrieved: '2026-12-18'
+- source_id: reetha_sang-tropical-herbs_2023
+  ingredient_ids:
+  - amla
+  - reetha
+  recipe_ids:
+  - amla_oil
+  citation: Sang et al. 2023. Tropical plants for hair care. Heliyon.
+  url: https://pmc.ncbi.nlm.nih.gov/articles/PMC10685248/
+  retrieved_from: PMC PMC10685248
+  kind: full_text
+  license: CC BY-NC-ND
+  characters: 48047
+  retrieved: '2026-12-18'
+- source_id: reetha_merget-occupational-allergy_2021
+  ingredient_ids:
+  - reetha
+  - yucca
+  recipe_ids: []
+  citation: Merget R et al. 2021. Occupational allergy due to quillaja bark and soapnut. Allergologie Select 5:77-81.
+  url: https://pmc.ncbi.nlm.nih.gov/articles/PMC7841414/
+  retrieved_from: PMC PMC7841414
+  kind: full_text
+  license: CC BY
+  characters: 12715
+  retrieved: '2026-12-18'
+- source_id: coconut_cir_2011
+  ingredient_ids:
+  - coconut
+  recipe_ids: []
+  citation: 'Burnett CL et al. 2011. Final report on plant-derived fatty acid oils: coconut oil and related ingredients. International
+    Journal of Toxicology 30(3 Suppl):5S-16S. Cosmetic Ingredient Review.'
+  url: https://pubmed.ncbi.nlm.nih.gov/21772024/
+  retrieved_from: PubMed 21772024
+  kind: abstract
+  license: abstract only; publisher copyright
+  characters: 1589
+  retrieved: '2026-12-18'
+- source_id: castor_cureus-review_2026
+  ingredient_ids:
+  - castor
+  recipe_ids: []
+  citation: Castor oil review. Cureus 2026.
+  url: https://pmc.ncbi.nlm.nih.gov/articles/PMC12978418/
+  retrieved_from: PMC PMC12978418
+  kind: full_text
+  license: CC BY
+  characters: 27831
+  retrieved: '2026-12-18'
+- source_id: castor_cir_2007
+  ingredient_ids:
+  - castor
+  recipe_ids: []
+  citation: Cosmetic Ingredient Review. 2007. Final report on Ricinus Communis (Castor) Seed Oil and related ingredients.
+    International Journal of Toxicology 26(Suppl 3):31-77.
+  url: https://pubmed.ncbi.nlm.nih.gov/18080873/
+  retrieved_from: PubMed 18080873
+  kind: abstract
+  license: abstract only; publisher copyright
+  characters: 5926
+  retrieved: '2026-12-18'
+- source_id: jojoba_ua-arboretum_web
+  ingredient_ids:
+  - jojoba
+  recipe_ids: []
+  citation: 'University of Arizona Campus Arboretum. Sonoran native virtual tour: jojoba.'
+  url: https://arboretum.arizona.edu/sonoran-native-virtual-tour-jojoba
+  retrieved_from: the library cards
+  kind: card_quotes
+  license: no open license; only the card's own short quotes
+  characters: 161
+  retrieved: '2026-12-18'
+- source_id: jojoba_review-toxicity_2021
+  ingredient_ids:
+  - jojoba
+  recipe_ids: []
+  citation: 'Gad HA et al. 2021. Jojoba oil: an updated comprehensive review on chemistry, pharmaceutical uses, and toxicity.
+    Polymers.'
+  url: https://pmc.ncbi.nlm.nih.gov/articles/PMC8197201/
+  retrieved_from: PMC PMC8197201
+  kind: full_text
+  license: CC BY
+  characters: 56344
+  retrieved: '2026-12-18'
+- source_id: amla_branch-patch-test_2021
+  ingredient_ids:
+  - amla
+  recipe_ids: []
+  citation: Chaikul P et al. 2021. Phyllanthus emblica branch extract gel, single closed patch test. Journal of Traditional
+    and Complementary Medicine.
+  url: https://pmc.ncbi.nlm.nih.gov/articles/PMC8427479/
+  retrieved_from: PMC PMC8427479
+  kind: full_text
+  license: CC BY-NC-ND
+  characters: 35428
+  retrieved: '2026-12-18'
+- source_id: fenugreek_ema_monograph
+  ingredient_ids:
+  - fenugreek
+  recipe_ids:
+  - fenugreek_rinse
+  citation: European Medicines Agency. European Union herbal monograph on Trigonella foenum-graecum L., semen. Revision 1,
+    EMA/HMPC/179591/2018, 24 Nov 2021.
+  url: https://www.ema.europa.eu/en/medicines/herbal/trigonellae-foenugraeci-semen
+  retrieved_from: https://www.ema.europa.eu/en/documents/herbal-monograph/european-union-herbal-monograph-trigonella-foenum-graecum-l-semen-revision-1_en.pdf
+  kind: full_text
+  license: 'EMA: reproduction authorised provided the source is acknowledged'
+  characters: 10462
+  retrieved: '2026-12-18'
+- source_id: hibiscus_leaf-toxicity-mice_2015
+  ingredient_ids:
+  - hibiscus
+  recipe_ids: []
+  citation: Nath P, Yadav AK. 2015. Acute and sub-acute oral toxicity assessment of Hibiscus rosa-sinensis leaf extract in
+    mice. Journal of Intercultural Ethnopharmacology.
+  url: https://pmc.ncbi.nlm.nih.gov/articles/PMC4566762/
+  retrieved_from: PMC PMC4566762
+  kind: full_text
+  license: CC BY-NC
+  characters: 14954
+  retrieved: '2026-12-18'
+- source_id: hibiscus_gunjal-review_2026
+  ingredient_ids:
+  - hibiscus
+  recipe_ids: []
+  citation: Gunjal et al. 2026. Review of hibiscus and hair. International Journal of Advanced Research in Science, Communication
+    and Technology 6(3). Student review.
+  url: https://ijarsct.co.in/Paper38908.pdf
+  retrieved_from: the library cards
+  kind: card_quotes
+  license: no open license; only the card's own short quotes
+  characters: 621
+  retrieved: '2026-12-18'
+- source_id: aloe_cir_2007
+  ingredient_ids:
+  - aloe
+  recipe_ids:
+  - aloe_gel
+  citation: Cosmetic Ingredient Review. 2007. Final report on Aloe Andongensis and related aloe ingredients. International
+    Journal of Toxicology 26(Suppl 2):1-50.
+  url: https://pubmed.ncbi.nlm.nih.gov/17613130/
+  retrieved_from: PubMed 17613130
+  kind: abstract
+  license: abstract only; publisher copyright
+  characters: 6868
+  retrieved: '2026-12-18'
+- source_id: flaxseed_ema_monograph
+  ingredient_ids:
+  - flaxseed
+  recipe_ids: []
+  citation: European Medicines Agency. Community herbal monograph on Linum usitatissimum L., semen. EMA/HMPC/377675/2014,
+    10 Mar 2015.
+  url: https://www.ema.europa.eu/en/medicines/herbal/lini-semen
+  retrieved_from: https://www.ema.europa.eu/en/documents/herbal-monograph/final-community-herbal-monograph-linum-usitatissimum-l-semen_en.pdf
+  kind: full_text
+  license: 'EMA: reproduction authorised provided the source is acknowledged'
+  characters: 13161
+  retrieved: '2026-12-18'
+- source_id: flaxseed_mucilage_2025
+  ingredient_ids:
+  - flaxseed
+  recipe_ids:
+  - flaxseed_gel
+  citation: Grant-Grant et al. 2025. Flaxseed mucilage composition. Frontiers in Plant Science.
+  url: https://pmc.ncbi.nlm.nih.gov/articles/PMC12424233/
+  retrieved_from: PMC PMC12424233
+  kind: full_text
+  license: CC BY
+  characters: 57263
+  retrieved: '2026-12-18'
+- source_id: neem_leaf-paste-dandruff_2025
+  ingredient_ids:
+  - neem
+  recipe_ids:
+  - neem_paste
+  citation: Neem leaf paste and dandruff, controlled study. Cureus 2025.
+  url: https://pmc.ncbi.nlm.nih.gov/articles/PMC11999905/
+  retrieved_from: PMC PMC11999905
+  kind: full_text
+  license: CC BY
+  characters: 24891
+  retrieved: '2026-12-18'
+- source_id: neem_dermocosmetic-review_2022
+  ingredient_ids:
+  - neem
+  recipe_ids: []
+  citation: Gopinath H, Karthikeyan K. 2022. Neem in dermatology. Indian Journal of Dermatology.
+  url: https://pmc.ncbi.nlm.nih.gov/articles/PMC8906293/
+  retrieved_from: PMC PMC8906293
+  kind: full_text
+  license: CC BY-NC-SA
+  characters: 14609
+  retrieved: '2026-12-18'
+- source_id: neem_dubey-herbal-shampoo-powder_2004
+  ingredient_ids:
+  - neem
+  recipe_ids:
+  - neem_paste
+  citation: Dubey NK, Nema NK, Nayak S. 2004. Herbal shampoo powder. Ancient Science of Life 24(1):38-44.
+  url: https://pmc.ncbi.nlm.nih.gov/articles/PMC3330909/
+  retrieved_from: PMC PMC3330909
+  kind: abstract
+  license: CC BY-NC-SA
+  characters: 831
+  retrieved: '2026-12-18'
+- source_id: rice_inamasu_2010
+  ingredient_ids:
+  - rice_water
+  recipe_ids:
+  - rice_water_rinse
+  citation: Inamasu S et al. 2010. Journal of the Society of Cosmetic Chemists of Japan 44(1):29-33. In Japanese; authors
+    at Kracie Home Products.
+  url: https://www.jstage.jst.go.jp/article/sccj/44/1/44_1_29/_article/-char/en
+  retrieved_from: the library cards
+  kind: card_quotes
+  license: no open license; only the card's own short quotes
+  characters: 821
+  retrieved: '2026-12-18'
+- source_id: rice_cir_2006
+  ingredient_ids:
+  - rice_water
+  recipe_ids: []
+  citation: Cosmetic Ingredient Review. 2006. Final report on rice-derived ingredients. International Journal of Toxicology
+    25(Suppl 2):91-120.
+  url: https://pubmed.ncbi.nlm.nih.gov/17090480/
+  retrieved_from: PubMed 17090480
+  kind: abstract
+  license: abstract only; publisher copyright
+  characters: 6131
+  retrieved: '2026-12-18'
+- source_id: shea_fao_web
+  ingredient_ids:
+  - shea
+  recipe_ids: []
+  citation: Food and Agriculture Organization of the United Nations. Shea tree.
+  url: https://www.fao.org/forestry/nwfp/statistics/shea-tree/en
+  retrieved_from: the library cards
+  kind: card_quotes
+  license: no open license; only the card's own short quotes
+  characters: 129
+  retrieved: '2026-12-18'
+- source_id: shea_cir_2024
+  ingredient_ids:
+  - shea
+  recipe_ids: []
+  citation: Cosmetic Ingredient Review. 2024. Safety assessment of Butyrospermum parkii (shea)-derived ingredients. International
+    Journal of Toxicology 43(Suppl 1):82-95.
+  url: https://pure.psu.edu/en/publications/safety-assessment-of-butyrospermum-parkii-shea-derived-ingredient/
+  retrieved_from: PubMed 38166445
+  kind: abstract
+  license: abstract only; publisher copyright
+  characters: 2187
+  retrieved: '2026-12-18'
+- source_id: almond_cir_2017
+  ingredient_ids:
+  - almond
+  - argan
+  - avocado
+  - baobab
+  - marula
+  - olive
+  - sesame
+  recipe_ids: []
+  citation: Cosmetic Ingredient Review. 2017. Safety assessment of plant-derived fatty acid oils. International Journal of
+    Toxicology 36(Suppl 3):51-129.
+  url: https://journals.sagepub.com/doi/10.1177/1091581817740569
+  retrieved_from: PubMed 29243540
+  kind: abstract
+  license: abstract only; publisher copyright
+  characters: 1711
+  retrieved: '2026-12-18'
+- source_id: rosemary_ema-monograph_2024
+  ingredient_ids:
+  - rosemary_eo
+  recipe_ids:
+  - rosemary_scalp_oil
+  citation: European Medicines Agency. European Union herbal monograph on Rosmarinus officinalis L., aetheroleum. Revision
+    1, EMA/HMPC/513893/2021, 29 May 2024.
+  url: https://www.ema.europa.eu/en/documents/herbal-monograph/final-european-union-herbal-monograph-rosmarinus-officinalis-l-aetheroleum-revision-1_en.pdf
+  retrieved_from: https://www.ema.europa.eu/en/documents/herbal-monograph/final-european-union-herbal-monograph-rosmarinus-officinalis-l-aetheroleum-revision-1_en.pdf
+  kind: full_text
+  license: 'EMA: reproduction authorised provided the source is acknowledged'
+  characters: 7696
+  retrieved: '2026-12-18'
+- source_id: rosemary_bin-rubaian-review_2024
+  ingredient_ids:
+  - rosemary_eo
+  recipe_ids: []
+  citation: Bin Rubaian et al. 2024. Clinical, Cosmetic and Investigational Dermatology 17.
+  url: https://pmc.ncbi.nlm.nih.gov/articles/PMC11549889/
+  retrieved_from: PMC PMC11549889
+  kind: full_text
+  license: CC BY-NC
+  characters: 31455
+  retrieved: '2026-12-18'
+- source_id: peppermint_ema-monograph_2020
+  ingredient_ids:
+  - peppermint_eo
+  recipe_ids:
+  - peppermint_scalp_oil
+  citation: European Medicines Agency. European Union herbal monograph on Mentha x piperita L., aetheroleum. Revision 1, EMA/HMPC/522410/2013,
+    15 Jan 2020.
+  url: https://www.ema.europa.eu/en/documents/herbal-monograph/european-union-herbal-monograph-mentha-x-piperita-l-aetheroleum-revision-1_en.pdf
+  retrieved_from: https://www.ema.europa.eu/en/documents/herbal-monograph/european-union-herbal-monograph-mentha-x-piperita-l-aetheroleum-revision-1_en.pdf
+  kind: full_text
+  license: 'EMA: reproduction authorised provided the source is acknowledged'
+  characters: 22145
+  retrieved: '2026-12-18'
+- source_id: peppermint_cir_2023
+  ingredient_ids:
+  - peppermint_eo
+  recipe_ids: []
+  citation: Cosmetic Ingredient Review. 2023. Safety assessment of Mentha piperita (peppermint)-derived ingredients. International
+    Journal of Toxicology 42(Suppl 3):117-143.
+  url: https://cir-reports.cir-safety.org/
+  retrieved_from: PubMed 37800357
+  kind: abstract
+  license: abstract only; publisher copyright
+  characters: 2253
+  retrieved: '2026-12-18'
+- source_id: shared_aad-healthy-hair-tips
+  ingredient_ids:
+  - flaxseed
+  recipe_ids:
+  - flaxseed_gel
+  citation: American Academy of Dermatology. Tips for healthy hair.
+  url: https://www.aad.org/public/everyday-care/hair-scalp-care/hair/healthy-hair-tips
+  retrieved_from: the library cards
+  kind: card_quotes
+  license: no open license; only the card's own short quotes
+  characters: 244
+  retrieved: '2026-12-18'
+- source_id: peppermint_oh-mice_2014
+  ingredient_ids:
+  - peppermint_eo
+  recipe_ids: []
+  citation: Oh JY, Park MA, Kim YC. Peppermint oil promotes hair growth without toxic signs. Toxicological Research 2014;30(4):297-304.
+  url: https://pmc.ncbi.nlm.nih.gov/articles/PMC4289931/
+  retrieved_from: PMC PMC4289931
+  kind: full_text
+  license: CC BY-NC
+  characters: 18166
+  retrieved: '2026-12-18'
+- source_id: shared_zaid-west-bank-survey_2017
+  ingredient_ids:
+  - avocado
+  - green_tea
+  - henna
+  - okra
+  - olive
+  - sesame
+  recipe_ids:
+  - green_tea_rinse
+  - henna_paste
+  - okra_slip
+  - olive_prewash_oil
+  - sesame_prewash_oil
+  citation: Zaid et al. 2017, BMC Complement Altern Med, home remedies for hair and scalp in the West Bank, Palestine (PMC5499037)
+  url: https://pmc.ncbi.nlm.nih.gov/articles/PMC5499037/
+  retrieved_from: https://pmc.ncbi.nlm.nih.gov/articles/PMC5499037/
+  kind: full_text
+  license: CC BY 4.0
+  characters: 44223
+  retrieved: '2026-12-17'
+- source_id: shared_aad-coloring-tips
+  ingredient_ids:
+  - henna
+  recipe_ids: []
+  citation: American Academy of Dermatology, Coloring and perming tips for healthier-looking hair
+  url: https://www.aad.org/public/everyday-care/hair-scalp-care/hair/coloring-perming-tips
+  retrieved_from: the library cards
+  kind: card_quotes
+  license: no open license; only the card's own short quotes
+  characters: 230
+  retrieved: '2026-12-18'
+- source_id: shared_ajao-sadgrove_2024
+  ingredient_ids:
+  - avocado
+  recipe_ids:
+  - avocado_prewash_oil
+  citation: 'Ajao AA, Sadgrove NJ. 2024. Cosmetopoeia of African Plants in Hair Treatment and Care: Topical Nutrition and
+    the Antidiabetic Connection? Diversity 16(2):96.'
+  url: https://www.mdpi.com/1424-2818/16/2/96
+  retrieved_from: https://www.mdpi.com/1424-2818/16/2/96
+  kind: full_text
+  license: CC BY 4.0
+  characters: 53568
+  retrieved: '2026-12-17'
+- source_id: bhringraj_timalsina-review_2021
+  ingredient_ids:
+  - bhringraj
+  recipe_ids: []
+  citation: Timalsina and Devkota 2021, Biomolecules, Eclipta prostrata review (PMC8615741)
+  url: https://pmc.ncbi.nlm.nih.gov/articles/PMC8615741/
+  retrieved_from: https://pmc.ncbi.nlm.nih.gov/articles/PMC8615741/
+  kind: full_text
+  license: CC BY 4.0
+  characters: 29940
+  retrieved: '2026-12-17'
+- source_id: bhringraj_eclipta-anagen-mice_2019
+  ingredient_ids:
+  - bhringraj
+  recipe_ids: []
+  citation: Lee et al. 2019, Pharm Biol, Eclipta prostrata and the anagen phase in mice (PMC6374973)
+  url: https://pmc.ncbi.nlm.nih.gov/articles/PMC6374973/
+  retrieved_from: https://pmc.ncbi.nlm.nih.gov/articles/PMC6374973/
+  kind: full_text
+  license: CC BY-NC 4.0
+  characters: 25019
+  retrieved: '2026-12-17'
+- source_id: bhringraj_yadav-toxicity_2017
+  ingredient_ids:
+  - bhringraj
+  recipe_ids: []
+  citation: Yadav et al. 2017, Oxid Med Cell Longev, Eclipta alba extract toxicity in rats (PMC5307245)
+  url: https://pmc.ncbi.nlm.nih.gov/articles/PMC5307245/
+  retrieved_from: https://pmc.ncbi.nlm.nih.gov/articles/PMC5307245/
+  kind: full_text
+  license: CC BY 4.0
+  characters: 45822
+  retrieved: '2026-12-17'
+- source_id: henna_gupta-indian-dermatoses_2015
+  ingredient_ids:
+  - henna
+  recipe_ids: []
+  citation: Gupta et al. 2015, Indian J Dermatol, dermatoses due to Indian cultural practices (PMC4318059)
+  url: https://pmc.ncbi.nlm.nih.gov/articles/PMC4318059/
+  retrieved_from: https://pmc.ncbi.nlm.nih.gov/articles/PMC4318059/
+  kind: full_text
+  license: CC BY-NC-SA 3.0
+  characters: 25658
+  retrieved: '2026-12-17'
+- source_id: nettle_ema-leaf-monograph_2010
+  ingredient_ids:
+  - nettle
+  recipe_ids: []
+  citation: EMA, Community herbal monograph on Urtica dioica L.; Urtica urens L., folium (EMA/HMPC/508015/2007)
+  url: https://www.ema.europa.eu/en/medicines/herbal/urticae-folium
+  retrieved_from: https://www.ema.europa.eu/en/medicines/herbal/urticae-folium
+  kind: full_text
+  license: 'EMA: reproduction authorised with acknowledgement'
+  characters: 18915
+  retrieved: '2026-12-17'
+- source_id: horsetail_cir_2026
+  ingredient_ids:
+  - horsetail
+  recipe_ids: []
+  citation: Cosmetic Ingredient Review 2026, Safety Assessment of Equisetum arvense-Derived Ingredients, Int J Toxicol 45(Suppl
+    1):106-121 (PMID 41069090)
+  url: https://pubmed.ncbi.nlm.nih.gov/41069090/
+  retrieved_from: the library cards
+  kind: card_quotes
+  license: no open license; only the card's own short quotes
+  characters: 408
+  retrieved: '2026-12-18'
+- source_id: yucca_culhuac-review_2023
+  ingredient_ids:
+  - yucca
+  recipe_ids: []
+  citation: Culhuac et al. 2023, Antioxidants, phytochemicals of the Yucca genus (PMC10044844)
+  url: https://pmc.ncbi.nlm.nih.gov/articles/PMC10044844/
+  retrieved_from: https://pmc.ncbi.nlm.nih.gov/articles/PMC10044844/
+  kind: full_text
+  license: CC BY 4.0
+  characters: 39940
+  retrieved: '2026-12-17'
+- source_id: ginseng_cir_2015
+  ingredient_ids:
+  - ginseng
+  recipe_ids: []
+  citation: Cosmetic Ingredient Review 2015, Safety Assessment of Panax spp Root-Derived Ingredients, Int J Toxicol 34(Suppl
+    3):5-42 (PMID 26684797)
+  url: https://pubmed.ncbi.nlm.nih.gov/26684797/
+  retrieved_from: the library cards
+  kind: card_quotes
+  license: no open license; only the card's own short quotes
+  characters: 545
+  retrieved: '2026-12-18'
+- source_id: greentea_cir_2019
+  ingredient_ids:
+  - green_tea
+  recipe_ids: []
+  citation: Cosmetic Ingredient Review 2019, Safety Assessment of Camellia sinensis-Derived Ingredients, Int J Toxicol 38(Suppl
+    3):48-70 (PMID 31840549)
+  url: https://pubmed.ncbi.nlm.nih.gov/31840549/
+  retrieved_from: the library cards
+  kind: card_quotes
+  license: no open license; only the card's own short quotes
+  characters: 237
+  retrieved: '2026-12-18'
+- source_id: okra_mucilage-review_2021
+  ingredient_ids:
+  - okra
+  recipe_ids: []
+  citation: Dantas et al. 2021, Plants, okra as a source of mucilage (PMC8399980)
+  url: https://pmc.ncbi.nlm.nih.gov/articles/PMC8399980/
+  retrieved_from: https://pmc.ncbi.nlm.nih.gov/articles/PMC8399980/
+  kind: full_text
+  license: CC BY 4.0
+  characters: 28488
+  retrieved: '2026-12-17'
+- source_id: oils_vegetable-butters-review_2022
+  ingredient_ids:
+  - argan
+  - marula
+  recipe_ids: []
+  citation: Poljšak and Kočevar Glavač 2022, Front Pharmacol, vegetable butters and oils for dermal use (PMC9083541)
+  url: https://pmc.ncbi.nlm.nih.gov/articles/PMC9083541/
+  retrieved_from: https://pmc.ncbi.nlm.nih.gov/articles/PMC9083541/
+  kind: full_text
+  license: CC BY 4.0
+  characters: 48519
+  retrieved: '2026-12-17'
+- source_id: teatree_ema-monograph_2015
+  ingredient_ids:
+  - tea_tree_eo
+  recipe_ids: []
+  citation: EMA, European Union herbal monograph on Melaleuca aetheroleum (EMA/HMPC/320930/2012)
+  url: https://www.ema.europa.eu/en/medicines/herbal/melaleucae-aetheroleum
+  retrieved_from: https://www.ema.europa.eu/en/medicines/herbal/melaleucae-aetheroleum
+  kind: full_text
+  license: 'EMA: reproduction authorised with acknowledgement'
+  characters: 25574
+  retrieved: '2026-12-17'
+- source_id: teatree_cir_2026
+  ingredient_ids:
+  - tea_tree_eo
+  recipe_ids:
+  - tea_tree_scalp_oil
+  citation: Cosmetic Ingredient Review 2026, Safety Assessment of Melaleuca alternifolia (Tea Tree)-Derived Ingredients, Int
+    J Toxicol 45(Suppl 3):5-64 (PMID 42389853)
+  url: https://pubmed.ncbi.nlm.nih.gov/42389853/
+  retrieved_from: the library cards
+  kind: card_quotes
+  license: no open license; only the card's own short quotes
+  characters: 605
+  retrieved: '2026-12-18'

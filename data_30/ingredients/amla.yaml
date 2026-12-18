@@ -1,0 +1,69 @@
+id: amla
+common_names: [Amla, Indian gooseberry]
+botanical_name: Phyllanthus emblica
+ingredient_type: herb
+traditions:
+  - people_or_region: Sri Lanka, traditional and Ayurveda practitioners
+    practice: Amla leaves and fruit used against hair fall and grey hair.
+    source_id: shared_gamage-sri-lanka-survey_2021
+  - people_or_region: India, Ayurveda
+    practice: Amla eaten or used in hair oils.
+    source_id: shared_allam-herbal-hair-review_2025
+claims:
+  - goal: scalp_care
+    finding: In lab tests, amla oil at a 0.5% concentration killed 3 fungi, Microsporum canis, Microsporum gypseum and Trichophyton rubrum.
+    evidence: lab_or_animal_only
+    source_id: shared_mysore-arghya_2022
+  - finding: In a 3-month trial, women took 10 ml of amla syrup 3 times a day by mouth, or a placebo. The amla group had more hairs in the growing phase compared with the resting phase, and no difference in hair count or hair thickness. Participants swallowed the syrup and did not put it on the hair.
+    evidence: studied_in_people
+    route: oral
+    population: 60 women aged 18 to 60 (27 finished in the amla group, 25 in the placebo group)
+    card_only: true
+    source_id: shared_allam-herbal-hair-review_2025
+preparation:
+  - Use dried amla powder in oil, never fresh fruit.
+  - Infuse the powder in coconut oil (see the amla-infused coconut oil recipe).
+rules:
+  routine_steps: [pre_wash]
+  max_per_week: 0.5
+  minutes: 15
+  note: As a hot oil treatment, twice a month.
+  source_ids: [shared_aad-black-hair-tips]
+cautions:
+  patch_test: true
+  notes:
+    - text: The only skin test found used a gel made from amla branch extract, not the fruit. None of the 20 women tested had a skin reaction.
+      source_id: amla_branch-patch-test_2021
+sources:
+  - source_id: shared_gamage-sri-lanka-survey_2021
+    used_for: [tradition]
+    passages:
+      - |-
+        Table 2 row: Phyllanthus emblica, "Emblic myrobalan", Sinhala name "Nelli", parts used "Leaves, fruit", categories S and H, uses including HF (hair fallen) and GH (grey hair).
+  - source_id: shared_allam-herbal-hair-review_2025
+    used_for: [tradition, research]
+    passages:
+      - |-
+        Table 2, "Ayurveda (India)": "Amla : Consumed or used in hair oils" and "Amla strengthens hair and combats dandruff."
+      - |-
+        This study, conducted by Akhbari, et al. ( 2024 ), involved 60 women aged 18 to 60, with 27 completing the intervention (10 mL of Amla syrup taken thrice daily) and 25 completing the placebo arm for 3 months. The results demonstrated a significant increase in the anagen-to-telogen ratio in the amla group compared to the placebo group ( P = 0.002) using TrichoScan for assessment without a significant improvement in the other hair growth parameters like the terminal-to-vellus hair ratio, hair count, and hair thickness ( P > 0.05).
+  - source_id: shared_mysore-arghya_2022
+    used_for: [research]
+    passages:
+      - |-
+        Antifungal effect – Amla oil is fungicidal to M. canis, M. gypseum, Trichophyton rubrum at 0.5% concentration.
+  - source_id: reetha_sang-tropical-herbs_2023
+    used_for: [method]
+    passages:
+      - |-
+        Amla fruit infused in coconut oil has been used as a home remedy for hair darkening and premature greying [127].
+  - source_id: amla_branch-patch-test_2021
+    used_for: [safety]
+    passages:
+      - |-
+        The safety test was performed in 20 female volunteers by a single closed patch test. During 24 h of patch application and after patch removal, all volunteers did not report and show any sign accompanied by skin erythema and edema on all treated areas. The results indicated that base and PE gels were nonirritating products with MII value of 0.
+  - source_id: shared_aad-black-hair-tips
+    used_for: [frequency]
+    passages:
+      - |-
+        Use a hot oil treatment twice a month. This adds additional moisture and elasticity to your hair.

@@ -1,0 +1,27 @@
+id: tea_tree_scalp_oil
+name: Tea tree scalp oil
+routine_steps:
+- scalp_care
+ingredients:
+- entry_id: jojoba
+  label: jojoba oil
+  amount: 1
+  unit: tbsp
+- entry_id: tea_tree_eo
+  label: tea tree oil
+  amount: 1
+  unit: drops
+equipment:
+- measuring_spoons
+- glass_jars_with_lids
+method:
+- Mix 1 drop of tea tree oil into the jojoba oil.
+- Massage a little into the scalp.
+prep_minutes: 3
+use_minutes: 5
+shelf_life_days: 0
+storage: make fresh, use the same day
+max_per_week: 7
+amount_basis: community_practice
+source_ids:
+- teatree_cir_2026

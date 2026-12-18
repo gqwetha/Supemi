@@ -1,0 +1,52 @@
+id: hibiscus
+common_names: [Hibiscus, Chinese hibiscus]
+botanical_name: Hibiscus rosa-sinensis
+ingredient_type: herb
+traditions:
+  - people_or_region: Sri Lanka, traditional and Ayurveda practitioners
+    practice: Leaves and flowers boiled in coconut or sesame oil and applied for healthy hair.
+    source_id: shared_gamage-sri-lanka-survey_2021
+claims:
+  - finding: In rats, a 1% extract of hibiscus leaves applied to shaved skin for 30 days had more hair-growth activity than an extract of the flowers. The review that reports it says the result cannot be applied directly to people or to home preparations.
+    evidence: lab_or_animal_only
+    card_only: true
+    source_id: hibiscus_gunjal-review_2026
+preparation:
+  - Use dried leaves and flowers.
+  - Infuse them in coconut oil for an oil treatment, or steep them in just-boiled water for a rinse (see the 2 hibiscus recipes).
+rules:
+  routine_steps: [pre_wash, condition]
+  max_per_week: 1
+  minutes: 15
+  note: As an oil treatment, twice a month. As a rinse, once a week on wash day.
+  source_ids: [shared_aad-black-hair-tips]
+cautions:
+  patch_test: true
+  notes:
+    - text: The search found no skin safety study. The only safety study gave leaf extract to mice by mouth.
+      source_id: hibiscus_leaf-toxicity-mice_2015
+sources:
+  - source_id: shared_gamage-sri-lanka-survey_2021
+    used_for: [tradition, method]
+    passages:
+      - |-
+        oil prepared by boiling leaves and flowers of Hibiscus rosa-sinensis L. with coconut oil or sesame oil is popular application for promoting healthy hair growth, preventing early grey hair, hair fall, and dandruff.
+  - source_id: hibiscus_gunjal-review_2026
+    used_for: [research]
+    passages:
+      - |-
+        The researchers tested petroleum-ether extracts prepared from hibiscus leaves and flowers. In their animal experiment, a 1% extract preparation was applied to shaved skin of albino rats for 30 days. They also tested extracts using isolated hair follicles in a laboratory setting. The authors reported that the leaf extract showed greater hair-growth activity than the flower extract in those experimental conditions.
+      - |-
+        The result is interesting, but it cannot be directly translated into a recommendation for people or into a claim that any home-made hibiscus preparation will work.
+  - source_id: hibiscus_leaf-toxicity-mice_2015
+    used_for: [safety]
+    passages:
+      - |-
+        The results of this study suggest that for traditional medicinal purpose, only a low dose of H. rosa-sinensis leaf extract (i.e., 400 mg/kg) should be considered as safe.
+  - source_id: shared_aad-black-hair-tips
+    used_for: [frequency]
+    passages:
+      - |-
+        Use a hot oil treatment twice a month. This adds additional moisture and elasticity to your hair.
+      - |-
+        Use conditioner. Use conditioner every time you wash your hair.

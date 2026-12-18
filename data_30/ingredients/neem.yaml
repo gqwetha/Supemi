@@ -1,0 +1,65 @@
+id: neem
+common_names: [Neem leaf]
+botanical_name: Azadirachta indica
+ingredient_type: herb
+traditions:
+  - people_or_region: India, Ayurveda
+    practice: Neem appears in ancient Ayurvedic texts dated 1500 BCE to 400 BCE.
+    source_id: neem_dermocosmetic-review_2022
+  - people_or_region: Kiswahili-speaking communities of East Africa
+    practice: The neem tree is called mwarubaini, "40 cures", in Kiswahili.
+    source_id: neem_dermocosmetic-review_2022
+claims:
+  - goal: scalp_care
+    finding: In a 2-week study, the group that put neem leaf paste on the scalp 3 times a week had more people free of dandruff afterwards (44%) than the control group (4%).
+    evidence: studied_in_people
+    population: 100 female students aged 18 to 24 with dandruff, 50 per group, chosen by purposive sampling (not randomized)
+    source_id: neem_leaf-paste-dandruff_2025
+preparation:
+  - Mix neem leaf powder with water into a smooth paste. The study used fresh leaves ground with water; fresh leaves are hard to find in the US, and the powder was not tested.
+  - Moisten the scalp, massage the paste in, leave it on for 15 minutes, then rinse it off with water.
+rules:
+  routine_steps: [scalp_care]
+  max_per_week: 3
+  minutes: 20
+  note: 3 times a week, as in the study, which ran for 2 weeks.
+  source_ids: [neem_leaf-paste-dandruff_2025]
+cautions:
+  patch_test: true
+  notes:
+    - text: This card is for the scalp only. Do not swallow neem oil; it has caused serious poisoning, mostly in young children.
+      route: oral
+      source_id: neem_dermocosmetic-review_2022
+    - text: Some reports describe allergic skin reactions to neem oil. This card uses the leaf, not the oil.
+      source_id: neem_dermocosmetic-review_2022
+scent: Strong and bitter.
+sources:
+  - source_id: neem_leaf-paste-dandruff_2025
+    used_for: [research, method, frequency]
+    passages:
+      - |-
+        A quasi-experimental study with a pre-test and post-test control group design was conducted to evaluate the effectiveness of neem leaf paste in reducing dandruff severity among female students aged 18 to 24 years with mild, moderate, to severe dandruff. Participants were selected using a non-probability purposive sampling technique, resulting in a total sample size of 100.
+      - |-
+        After the intervention, 44% (n=22) in the experimental group had no dandruff, compared to just 4% (n=2) in the control group.
+      - |-
+        The application of neem leaf paste was effective in managing dandruff among the participants.
+      - |-
+        To apply neem leaf paste, fresh neem leaves were washed and ground into a smooth paste with water.
+      - |-
+        Participants in the experimental group were instructed to moisten their scalps before applying 15 millilitres (about three tablespoons) of freshly prepared neem leaf paste. They were guided to massage it thoroughly into their scalp, leave it on for 15 minutes, and then rinse it off with water. This process was repeated three times a week for two weeks under supervision to ensure protocol adherence.
+  - source_id: neem_dermocosmetic-review_2022
+    used_for: [tradition, safety]
+    passages:
+      - |-
+        Neem is mentioned in ancient Ayurvedic texts (1500 BCE–400 BCE).
+      - |-
+        In the African Kiswahili language, the neem tree is known as 'mwarubaini' or 40 cures
+      - |-
+        There have been some reports of allergic contact dermatitis to neem oil.
+      - |-
+        Neem oil ingestion has resulted in the death of several children.
+  - source_id: neem_dubey-herbal-shampoo-powder_2004
+    used_for: [method]
+    passages:
+      - |-
+        Selected herbal drugs in dried form were purchased from the authenticated agencies

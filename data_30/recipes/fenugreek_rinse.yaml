@@ -1,0 +1,20 @@
+id: fenugreek_rinse
+name: Fenugreek rinse
+routine_steps: [condition]
+ingredients:
+  - {entry_id: fenugreek, label: fenugreek seeds, amount: 0.25, unit: cups}
+  - {entry_id: water, label: water, amount: 1.25, unit: cups}
+measure: {amount: 0.25, unit: cups}
+equipment: [measuring_cup, small_pot_or_kettle, heatproof_jar_or_bowl, strainer_or_cloth, glass_jars_with_lids]
+method:
+  - Measure 1 quarter cup of seeds into a heatproof jar and 5 quarter cups of water into the pot.
+  - Bring the water to a boil, pour it over the seeds and let them steep for 15 minutes.
+  - Strain, and let the liquid cool.
+  - After washing, work it through the hair and scalp, leave it on for 10 minutes, then rinse with plain water.
+prep_minutes: 20
+use_minutes: 15
+shelf_life_days: 3
+storage: Keeps up to 3 days in the fridge in a closed jar. Throw it out if it smells sour or looks cloudy.
+max_per_week: 1
+amount_basis: community_practice
+source_ids: [fenugreek_ema_monograph]

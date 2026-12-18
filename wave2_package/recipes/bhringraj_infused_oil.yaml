@@ -1,0 +1,36 @@
+id: bhringraj_infused_oil
+name: Bhringraj infused oil
+routine_steps:
+- pre_wash
+ingredients:
+- entry_id: bhringraj
+  label: dried bhringraj leaf
+  amount: 2
+  unit: tbsp
+- entry_id: sesame
+  label: sesame oil
+  amount: 0.5
+  unit: cups
+equipment:
+- measuring_spoons
+- measuring_cup
+- small_pot_or_kettle
+- heatproof_jar_or_bowl
+- strainer_or_cloth
+- glass_jars_with_lids
+method:
+- Put the dried leaf and oil in a heatproof jar.
+- Set the jar in a pot of warm water and keep it gently warm for 1 hour.
+- Strain into a clean, dry jar.
+- Massage into the scalp before washing.
+prep_minutes: 75
+use_minutes: 20
+shelf_life_days: 180
+shelf_life_source_ids:
+- infused-oil_olive-herbs-6-months_2023
+- infused-oil_flaxseed-herbs-6-months_2021
+storage: closed glass jar, cool and dark; up to 6 months
+max_per_week: 0.5
+amount_basis: community_practice
+source_ids:
+- shared_gamage-sri-lanka-survey_2021
