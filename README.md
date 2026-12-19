@@ -10,6 +10,10 @@ Final project for DADS 5250, Generative AI in Practice, Northeastern University.
 
 The app is live at https://supemi.streamlit.app.
 
+## Demo Video
+
+A walkthrough of the app is in the [demo video](https://northeastern-my.sharepoint.com/:v:/g/personal/ncube_g_northeastern_edu/IQBk7Ls0AqRCTLzes-LjW88IAQR7VdcOkp5HFsYAEi4lAYQ?e=3bNb3c).
+
 ## What the App Does
 
 | Tab | What it does |
@@ -52,6 +56,7 @@ Each visit to the app has a limit on AI calls, and each call has a timeout. When
 | `scripts/` | `fetch_corpus.py` downloads the source texts once, before the library is frozen, `scan_secrets.py` checks the files for an API key before a push, and `draw_architecture.py` draws the diagram in `images/architecture.png`. |
 | `images/` | The architecture diagram and the 3 app screenshots in section 10 of the notebook. |
 | `.streamlit/` | `config.toml` for the colours and fonts, and `secrets.toml.example`. |
+| `report/` | The final project report as a PDF. |
 
 **Wave 1 and Wave 2.** I built the library in 2 rounds. Wave 1 is the first 15 cards, which the notebook uses to build and test every part of the app. Wave 2 adds 15 more cards as data files, with no code changes, to make the full library of 30 that the app and the evaluation use.
 
